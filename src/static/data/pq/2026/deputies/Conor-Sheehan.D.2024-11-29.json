@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Conor-Sheehan.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 558,
+      "count": 570,
       "headingOptions": [
         "Addiction Treatment Services",
         "Air Safety",
@@ -140,6 +140,7 @@
         "Primary Care Centres",
         "Prison Service",
         "Proposed Legislation",
+        "Protected Disclosures",
         "Public Sector Pay",
         "Public Sector Pensions",
         "Public Transport",
@@ -162,6 +163,7 @@
         "Semi-State Bodies",
         "Social Welfare Benefits",
         "Social Welfare Code",
+        "Social Welfare Offices",
         "Social Welfare Schemes",
         "Special Educational Needs",
         "Sports Events",
@@ -725,6 +727,10 @@
                 "value": 2
               },
               {
+                "name": "National Transport Authority",
+                "value": 2
+              },
+              {
                 "name": "Public Transport",
                 "value": 2
               },
@@ -733,15 +739,48 @@
                 "value": 1
               },
               {
-                "name": "National Transport Authority",
-                "value": 1
-              },
-              {
                 "name": "Transport of Animals",
                 "value": 1
               },
               {
                 "name": "Park-and-Ride Facilities",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Foreign",
+            "children": [
+              {
+                "name": "Foreign Policy",
+                "value": 18
+              },
+              {
+                "name": "Middle East",
+                "value": 3
+              },
+              {
+                "name": "Passport Services",
+                "value": 1
+              },
+              {
+                "name": "Third Level Admissions",
+                "value": 1
+              },
+              {
+                "name": "Overseas Study Placements",
+                "value": 1
+              },
+              {
+                "name": "Consular Services",
+                "value": 1
+              },
+              {
+                "name": "Visa Applications",
+                "value": 1
+              },
+              {
+                "name": "Departmental Meetings",
                 "value": 1
               }
             ]
@@ -762,6 +801,10 @@
                 "value": 3
               },
               {
+                "name": "Tax Reliefs",
+                "value": 2
+              },
+              {
                 "name": "Housing Provision",
                 "value": 2
               },
@@ -771,10 +814,6 @@
               },
               {
                 "name": "Urban Development",
-                "value": 1
-              },
-              {
-                "name": "Tax Reliefs",
                 "value": 1
               },
               {
@@ -803,43 +842,6 @@
               },
               {
                 "name": "Tax Data",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Foreign",
-            "children": [
-              {
-                "name": "Foreign Policy",
-                "value": 11
-              },
-              {
-                "name": "Middle East",
-                "value": 3
-              },
-              {
-                "name": "Passport Services",
-                "value": 1
-              },
-              {
-                "name": "Third Level Admissions",
-                "value": 1
-              },
-              {
-                "name": "Overseas Study Placements",
-                "value": 1
-              },
-              {
-                "name": "Consular Services",
-                "value": 1
-              },
-              {
-                "name": "Visa Applications",
-                "value": 1
-              },
-              {
-                "name": "Departmental Meetings",
                 "value": 1
               }
             ]
@@ -911,6 +913,43 @@
             ]
           },
           {
+            "name": "Public Expenditure",
+            "children": [
+              {
+                "name": "Office of Public Works",
+                "value": 2
+              },
+              {
+                "name": "Flood Relief Schemes",
+                "value": 2
+              },
+              {
+                "name": "An Garda Síochána",
+                "value": 2
+              },
+              {
+                "name": "Protected Disclosures",
+                "value": 2
+              },
+              {
+                "name": "Public Sector Pensions",
+                "value": 1
+              },
+              {
+                "name": "Legislative Process",
+                "value": 1
+              },
+              {
+                "name": "Public Sector Pay",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Enterprise",
             "children": [
               {
@@ -951,39 +990,6 @@
               },
               {
                 "name": "Industrial Development",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Public Expenditure",
-            "children": [
-              {
-                "name": "Office of Public Works",
-                "value": 2
-              },
-              {
-                "name": "Flood Relief Schemes",
-                "value": 2
-              },
-              {
-                "name": "An Garda Síochána",
-                "value": 2
-              },
-              {
-                "name": "Public Sector Pensions",
-                "value": 1
-              },
-              {
-                "name": "Legislative Process",
-                "value": 1
-              },
-              {
-                "name": "Public Sector Pay",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
                 "value": 1
               }
             ]
@@ -1060,15 +1066,6 @@
             ]
           },
           {
-            "name": "Taoiseach",
-            "children": [
-              {
-                "name": "Cabinet Committees",
-                "value": 5
-              }
-            ]
-          },
-          {
             "name": "Social",
             "children": [
               {
@@ -1086,6 +1083,19 @@
               {
                 "name": "Social Welfare Benefits",
                 "value": 1
+              },
+              {
+                "name": "Social Welfare Offices",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Taoiseach",
+            "children": [
+              {
+                "name": "Cabinet Committees",
+                "value": 5
               }
             ]
           },
@@ -5524,6 +5534,33 @@
                 ]
               },
               {
+                "name": "National Transport Authority",
+                "children": [
+                  {
+                    "name": "Thursday, 9 July",
+                    "date_iso": "2026-07-09",
+                    "children": [
+                      {
+                        "name": "234. Deputy Conor Sheehan asked the Minister for Transport if the NTA are independently auditing the ledger of a project (details supplied); and if he will make a statement on the matter. [52322/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/234/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "236. Deputy Conor Sheehan asked the Minister for Transport when the National Transport Authority Service Plan will be published. [84410/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/236/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Public Transport",
                 "children": [
                   {
@@ -5567,22 +5604,6 @@
                 ]
               },
               {
-                "name": "National Transport Authority",
-                "children": [
-                  {
-                    "name": "Thursday, 9 July",
-                    "date_iso": "2026-07-09",
-                    "children": [
-                      {
-                        "name": "234. Deputy Conor Sheehan asked the Minister for Transport if the NTA are independently auditing the ledger of a project (details supplied); and if he will make a statement on the matter. [52322/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/234/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Transport of Animals",
                 "children": [
                   {
@@ -5609,298 +5630,6 @@
                         "name": "159. Deputy Conor Sheehan asked the Minister for Transport for an update on the provision of park and ride services at Ballysimon, Limerick; and specifically if the NTA have identified a site. [67121/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/159/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Finance",
-            "children": [
-              {
-                "name": "Rental Sector",
-                "children": [
-                  {
-                    "name": "Wednesday, 6 May",
-                    "date_iso": "2026-05-06",
-                    "children": [
-                      {
-                        "name": "244. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the position for a landlord who charges below market rent under the Capital Acquisitions Tax Consolidation Act 2003, if a tenant is deemed to have occupied property without paying market rent; if the difference between the rent paid and the market rent is deemed a taxable gift; and if he will make a statement on the matter. [33299/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/244/"
-                      },
-                      {
-                        "name": "245. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he plans to alter section 40 of the Capital Acquisitions Tax Consolidation Act 2003, to examine the fact that rent forbearance is treated as a gift in the period it occurs, potentially creating a tax liability for the tenant; and if he will make a statement on the matter. [33300/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/245/"
-                      },
-                      {
-                        "name": "246. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if the Revenue Commissioners can provide guidance to ensure that temporary rent reductions offered to tenants facing financial hardship do not trigger a significant CAT liability on the tenant, acting as a barrier to supporting tenants; and if he will make a statement on the matter. [33301/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/246/"
-                      },
-                      {
-                        "name": "247. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will formalise into legislation the Revenue Commissioners guidance that allows for adult children to live at home without incurring CAT, given the current financial constraints on young people; and if he will make a statement on the matter. [33302/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/247/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Code",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 January",
-                    "date_iso": "2026-01-20",
-                    "children": [
-                      {
-                        "name": "379. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the reason a person’s private pension (details supplied) is now being taxed at a rate that is 50% more than that of 2025; and if he will make a statement on the matter. [4253/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/379/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "728. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if his Department is reviewing the tax treatment of cohabiting couples, to address the anomalies on the way in which cohabitants are treated in terms of capital gains tax; the legislative action he plans to take on capital gains tax to give cohabiting couples equal treatment to married couples; and if he will make a statement on the matter. [56059/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/728/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "529. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the extent to which his Department is engaging with an organisation (details supplied) and industry stakeholders regarding the Section 481 film tax credit; and if he will introduce a permanent 8% regional uplift for audio-visual productions based outside the Dublin metropolitan area and Ashford (DMAA) corridor to address the 10% to 12% additional cost burden faced by regional producers, protect local creative talent, and expand production capacity nationwide. [76774/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/529/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 16 June",
-                    "date_iso": "2026-06-16",
-                    "children": [
-                      {
-                        "name": "356. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes that were built under section 268 of the Taxes Consolidation Act 1997; the level of oversight, assessment or enforcement of these conditions; and if he will make a statement on the matter. [45690/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/356/"
-                      },
-                      {
-                        "name": "357. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes built under section 268 of the Taxes Consolidation Act 1997 that resulted in the creation of licenses to reside rather than tenancies; and if he will make a statement on the matter. [45692/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/357/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 21 April",
-                    "date_iso": "2026-04-21",
-                    "children": [
-                      {
-                        "name": "431. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the position regarding any product or service purchased from the United Arab Emirates by his Department in 2025, by description and amount paid; and if he will make a statement on the matter. [28262/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-21/431/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Housing Provision",
-                "children": [
-                  {
-                    "name": "Tuesday, 23 June",
-                    "date_iso": "2026-06-23",
-                    "children": [
-                      {
-                        "name": "229. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes that were built under section 33 of the Finance Act 2002; the level of oversight, assessment or enforcement of these conditions; and if he will make a statement on the matter. [46855/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/229/"
-                      },
-                      {
-                        "name": "230. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes built under section 33 of the Finance Act 2002 that resulted in the creation of licenses to reside rather than tenancies; and if he will make a statement on the matter. [46856/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/230/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Local Government Reform",
-                "children": [
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "409. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the engagement he has had with the Minister for Housing, Local Government and Heritage on expanding financial powers to local councillors. [65064/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/409/"
-                      },
-                      {
-                        "name": "410. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the financial package of measures he has discussed with the Minister for Housing, Local Government and Heritage in relation to the local Government taskforce and the forthcoming Budget. [65065/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/410/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Urban Development",
-                "children": [
-                  {
-                    "name": "Thursday, 26 February",
-                    "date_iso": "2026-02-26",
-                    "children": [
-                      {
-                        "name": "292. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance for an update on the expansion of the living city initiative; when the new expanded plan will open for new applicants from the five new regional centres; and if he will make a statement on the matter. [15751/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/292/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Reliefs",
-                "children": [
-                  {
-                    "name": "Wednesday, 6 May",
-                    "date_iso": "2026-05-06",
-                    "children": [
-                      {
-                        "name": "210. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of people registered with the Revenue Commissioners for the rent-a-room tax relief in each of the years from its introduction in 2001 to date, in tabular form; and if he will make a statement on the matter. [31865/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/210/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Central Bank of Ireland",
-                "children": [
-                  {
-                    "name": "Tuesday, 19 May",
-                    "date_iso": "2026-05-19",
-                    "children": [
-                      {
-                        "name": "400. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the mechanisms currently being used by the Central Bank of Ireland to monitor compliance with the updated Consumer Protection Code mandating the release of property title deeds within 10 working days; the number of breach reports or consumer complaints recorded against retail credit institutions regarding title deed delays since its introduction; the enforcement penalties applied to non-compliant firms; and if he will make a statement on the matter. [37363/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/400/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Yield",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "729. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the estimated cost in 2027 if the 2% USC rate was reduced to 1.25%; and if he will make a statement on the matter. [56073/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/729/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Film Industry",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "798. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will consider an amendment to the Section 481 film tax credit in the upcoming Budget to introduce a permanent 8% regional uplift for audio-visual productions based outside the Dublin metropolitan area and Ashford (DMAA) corridor; and if he has engaged with an organisation (details supplied) regarding the 10% to 12% additional cost burden associated with regional filming [62743/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/798/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Banking Sector",
-                "children": [
-                  {
-                    "name": "Thursday, 17 September",
-                    "date_iso": "2026-09-17",
-                    "children": [
-                      {
-                        "name": "177. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he is aware of the lack of retail banking branch services on the northside of Limerick city following consecutive branch closures in recent years; the impact on local communities, elderly or vulnerable residents, and small businesses across areas such as the Ennis Road, Clareview, Caherdavin, and Greystones; if his Department has engaged with the retail banks regarding restoration of physical banking or face-to-face services in the area; the steps he is taking to ensure adequate access to cash and over-the-counter financial services through alternative networks like the post office network. [66060/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-17/177/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Early Childhood Care and Education",
-                "children": [
-                  {
-                    "name": "Thursday, 8 October",
-                    "date_iso": "2026-10-08",
-                    "children": [
-                      {
-                        "name": "130. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the reason early years educators and school-age childcare practitioners are excluded from Revenue’s flat rate expense allowance registry; the details of any recent reviews conducted by his Department or Revenue into Section 114 of the Taxes Consolidation Act 1997 regarding modernising this registry for low-paid sectors; and if he intends to update the tax code to include early years professionals. [71097/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/130/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Revenue Commissioners",
-                "children": [
-                  {
-                    "name": "Tuesday, 17 November",
-                    "date_iso": "2026-11-17",
-                    "children": [
-                      {
-                        "name": "330. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if funding will be provided for an additional high energy X-ray gantry system for the Revenue Commissioners in 2027. [80953/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/330/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Data",
-                "children": [
-                  {
-                    "name": "Thursday, 26 November",
-                    "date_iso": "2026-11-26",
-                    "children": [
-                      {
-                        "name": "194. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the total revenue collected to date under the Residential Zoned Land Tax (RZLT) since 1 February 2025; the number of landowners who applied for exemptions or deferrals in the past 12 months; and the percentage of zoned land subsequently excluded from the tax, in tabular form. [84111/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-26/194/"
                       }
                     ]
                   }
@@ -5972,6 +5701,47 @@
                         "name": "183. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade which Minister holds lead responsibility for coordinating visa decisions and assisted departures from Gaza for students with places at Irish higher education institutions; if she will ensure that the Department of Justice, Home Affairs and Migration and her Department agree a single timetable so that students granted visas on appeal can leave Gaza at the earliest possible date. [83450/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/183/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "165. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the date her officials first became aware of a possible evacuation from Gaza on 23 November 2026; the date they sought Ireland’s participation in that evacuation; by whom was the request was made; and the number of places. [84823/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/165/"
+                      },
+                      {
+                        "name": "166. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the date her officials first sought Ireland’s participation in the 26 October 2026 evacuation from Gaza; by whom was the enquiry made; and the number of places. [84822/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/166/"
+                      },
+                      {
+                        "name": "167. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether on any previous occasion before October 2026, Ireland was not granted sufficient places on an evacuation, such that recipients of long-stay study visas in Gaza with scholarships to study at Irish universities and/or other Irish visa holders could not be evacuated from Gaza on any given evacuation. [84820/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/167/"
+                      },
+                      {
+                        "name": "168. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the number of places Ireland sought and allocated for long-stay study visa recipients and others on each evacuation from Gaza in each of the years 2025 and to date in 2026; the dates of said evacuations; and whether Ireland was informed that there were a limited number of spaces available to Ireland on any evacuation and if so which one(s). [84818/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/168/"
+                      },
+                      {
+                        "name": "169. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether her officials organised a bus for students evacuating Gaza on 26 October 2026. [84825/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/169/"
+                      },
+                      {
+                        "name": "170. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the amount her Department and/or any other body charges for each student evacuated from Gaza; and to whom such charges were billed and/or paid in 2025 and 2026. [84829/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/170/"
+                      },
+                      {
+                        "name": "171. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether her officials organised a bus for students evacuating Gaza on 23 November 2026 and/or whether students were evacuated on a bus organised by the United Kingdom; if so, the reason for the same; and whether that had any impact on the number of seats available to Irish visa holders in each evacuation. [84827/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/171/"
                       }
                     ]
                   }
@@ -6100,6 +5870,309 @@
                         "name": "167. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the level of engagement between her Department and the Government of Bahrain since January 2025. [80949/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/167/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "children": [
+              {
+                "name": "Rental Sector",
+                "children": [
+                  {
+                    "name": "Wednesday, 6 May",
+                    "date_iso": "2026-05-06",
+                    "children": [
+                      {
+                        "name": "244. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the position for a landlord who charges below market rent under the Capital Acquisitions Tax Consolidation Act 2003, if a tenant is deemed to have occupied property without paying market rent; if the difference between the rent paid and the market rent is deemed a taxable gift; and if he will make a statement on the matter. [33299/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/244/"
+                      },
+                      {
+                        "name": "245. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he plans to alter section 40 of the Capital Acquisitions Tax Consolidation Act 2003, to examine the fact that rent forbearance is treated as a gift in the period it occurs, potentially creating a tax liability for the tenant; and if he will make a statement on the matter. [33300/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/245/"
+                      },
+                      {
+                        "name": "246. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if the Revenue Commissioners can provide guidance to ensure that temporary rent reductions offered to tenants facing financial hardship do not trigger a significant CAT liability on the tenant, acting as a barrier to supporting tenants; and if he will make a statement on the matter. [33301/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/246/"
+                      },
+                      {
+                        "name": "247. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will formalise into legislation the Revenue Commissioners guidance that allows for adult children to live at home without incurring CAT, given the current financial constraints on young people; and if he will make a statement on the matter. [33302/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/247/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Code",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 January",
+                    "date_iso": "2026-01-20",
+                    "children": [
+                      {
+                        "name": "379. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the reason a person’s private pension (details supplied) is now being taxed at a rate that is 50% more than that of 2025; and if he will make a statement on the matter. [4253/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/379/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "728. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if his Department is reviewing the tax treatment of cohabiting couples, to address the anomalies on the way in which cohabitants are treated in terms of capital gains tax; the legislative action he plans to take on capital gains tax to give cohabiting couples equal treatment to married couples; and if he will make a statement on the matter. [56059/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/728/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "529. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the extent to which his Department is engaging with an organisation (details supplied) and industry stakeholders regarding the Section 481 film tax credit; and if he will introduce a permanent 8% regional uplift for audio-visual productions based outside the Dublin metropolitan area and Ashford (DMAA) corridor to address the 10% to 12% additional cost burden faced by regional producers, protect local creative talent, and expand production capacity nationwide. [76774/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/529/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 16 June",
+                    "date_iso": "2026-06-16",
+                    "children": [
+                      {
+                        "name": "356. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes that were built under section 268 of the Taxes Consolidation Act 1997; the level of oversight, assessment or enforcement of these conditions; and if he will make a statement on the matter. [45690/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/356/"
+                      },
+                      {
+                        "name": "357. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes built under section 268 of the Taxes Consolidation Act 1997 that resulted in the creation of licenses to reside rather than tenancies; and if he will make a statement on the matter. [45692/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-16/357/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 21 April",
+                    "date_iso": "2026-04-21",
+                    "children": [
+                      {
+                        "name": "431. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the position regarding any product or service purchased from the United Arab Emirates by his Department in 2025, by description and amount paid; and if he will make a statement on the matter. [28262/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-21/431/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Reliefs",
+                "children": [
+                  {
+                    "name": "Wednesday, 6 May",
+                    "date_iso": "2026-05-06",
+                    "children": [
+                      {
+                        "name": "210. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of people registered with the Revenue Commissioners for the rent-a-room tax relief in each of the years from its introduction in 2001 to date, in tabular form; and if he will make a statement on the matter. [31865/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-06/210/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "340. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will consider introducing a value-added tax refund order or targeted tax relief mechanism to allow residential Owners' Management Companies (OMCs) to reclaim VAT incurred on qualifying essential expenditure, specifically regarding fire safety remediation, building defects, and energy efficiency upgrades. [85304/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/340/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Housing Provision",
+                "children": [
+                  {
+                    "name": "Tuesday, 23 June",
+                    "date_iso": "2026-06-23",
+                    "children": [
+                      {
+                        "name": "229. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes that were built under section 33 of the Finance Act 2002; the level of oversight, assessment or enforcement of these conditions; and if he will make a statement on the matter. [46855/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/229/"
+                      },
+                      {
+                        "name": "230. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the number of homes built under section 33 of the Finance Act 2002 that resulted in the creation of licenses to reside rather than tenancies; and if he will make a statement on the matter. [46856/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-23/230/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Local Government Reform",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "409. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the engagement he has had with the Minister for Housing, Local Government and Heritage on expanding financial powers to local councillors. [65064/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/409/"
+                      },
+                      {
+                        "name": "410. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the financial package of measures he has discussed with the Minister for Housing, Local Government and Heritage in relation to the local Government taskforce and the forthcoming Budget. [65065/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/410/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Urban Development",
+                "children": [
+                  {
+                    "name": "Thursday, 26 February",
+                    "date_iso": "2026-02-26",
+                    "children": [
+                      {
+                        "name": "292. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance for an update on the expansion of the living city initiative; when the new expanded plan will open for new applicants from the five new regional centres; and if he will make a statement on the matter. [15751/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/292/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Central Bank of Ireland",
+                "children": [
+                  {
+                    "name": "Tuesday, 19 May",
+                    "date_iso": "2026-05-19",
+                    "children": [
+                      {
+                        "name": "400. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the mechanisms currently being used by the Central Bank of Ireland to monitor compliance with the updated Consumer Protection Code mandating the release of property title deeds within 10 working days; the number of breach reports or consumer complaints recorded against retail credit institutions regarding title deed delays since its introduction; the enforcement penalties applied to non-compliant firms; and if he will make a statement on the matter. [37363/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/400/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Yield",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "729. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the estimated cost in 2027 if the 2% USC rate was reduced to 1.25%; and if he will make a statement on the matter. [56073/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/729/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Film Industry",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "798. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will consider an amendment to the Section 481 film tax credit in the upcoming Budget to introduce a permanent 8% regional uplift for audio-visual productions based outside the Dublin metropolitan area and Ashford (DMAA) corridor; and if he has engaged with an organisation (details supplied) regarding the 10% to 12% additional cost burden associated with regional filming [62743/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/798/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Banking Sector",
+                "children": [
+                  {
+                    "name": "Thursday, 17 September",
+                    "date_iso": "2026-09-17",
+                    "children": [
+                      {
+                        "name": "177. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he is aware of the lack of retail banking branch services on the northside of Limerick city following consecutive branch closures in recent years; the impact on local communities, elderly or vulnerable residents, and small businesses across areas such as the Ennis Road, Clareview, Caherdavin, and Greystones; if his Department has engaged with the retail banks regarding restoration of physical banking or face-to-face services in the area; the steps he is taking to ensure adequate access to cash and over-the-counter financial services through alternative networks like the post office network. [66060/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-17/177/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Early Childhood Care and Education",
+                "children": [
+                  {
+                    "name": "Thursday, 8 October",
+                    "date_iso": "2026-10-08",
+                    "children": [
+                      {
+                        "name": "130. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the reason early years educators and school-age childcare practitioners are excluded from Revenue’s flat rate expense allowance registry; the details of any recent reviews conducted by his Department or Revenue into Section 114 of the Taxes Consolidation Act 1997 regarding modernising this registry for low-paid sectors; and if he intends to update the tax code to include early years professionals. [71097/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/130/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Revenue Commissioners",
+                "children": [
+                  {
+                    "name": "Tuesday, 17 November",
+                    "date_iso": "2026-11-17",
+                    "children": [
+                      {
+                        "name": "330. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if funding will be provided for an additional high energy X-ray gantry system for the Revenue Commissioners in 2027. [80953/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/330/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Data",
+                "children": [
+                  {
+                    "name": "Thursday, 26 November",
+                    "date_iso": "2026-11-26",
+                    "children": [
+                      {
+                        "name": "194. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance the total revenue collected to date under the Residential Zoned Land Tax (RZLT) since 1 February 2025; the number of landowners who applied for exemptions or deferrals in the past 12 months; and the percentage of zoned land subsequently excluded from the tax, in tabular form. [84111/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-26/194/"
                       }
                     ]
                   }
@@ -6444,6 +6517,177 @@
             ]
           },
           {
+            "name": "Public Expenditure",
+            "children": [
+              {
+                "name": "Office of Public Works",
+                "children": [
+                  {
+                    "name": "Tuesday, 17 February",
+                    "date_iso": "2026-02-17",
+                    "children": [
+                      {
+                        "name": "534. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation when the OPW will identify a suitable site for a Garda station (details supplied). [12315/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/534/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 13 October",
+                    "date_iso": "2026-10-13",
+                    "children": [
+                      {
+                        "name": "236. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the number of full-time craft upholsterers employed by OPW as of 7 October 2026; and if he will provide the same figures as of 31 December 2023, in tabular form. [72131/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-13/236/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Flood Relief Schemes",
+                "children": [
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "524. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the progress of flood defences including timelines (details supplied); and if he will make a statement on the matter. [19615/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/524/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 18 November",
+                    "date_iso": "2026-11-18",
+                    "children": [
+                      {
+                        "name": "63. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide an update on the flood relief scheme for Castleconnell, Limerick. [81713/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-18/63/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "An Garda Síochána",
+                "children": [
+                  {
+                    "name": "Thursday, 16 April",
+                    "date_iso": "2026-04-16",
+                    "children": [
+                      {
+                        "name": "33. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation for an update, including a timeline for the delivery of a new Garda station in Castletroy; and if he will make a statement on the matter. [26032/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/33/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 9 June",
+                    "date_iso": "2026-06-09",
+                    "children": [
+                      {
+                        "name": "626. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the nature of refurbishment works in excess of €40,000 that the OPW will carry out at Garda stations within the Limerick division during the second half of the 2026, in tabular form; and if he will make a statement on the matter. [41900/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/626/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Protected Disclosures",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "373. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if he plans to update statutory reporting guidelines under Section 22 of the Protected Disclosures Act 2014 to require public bodies to collect and publish gender disaggregated data on protected disclosures and allegations of penalisation. [85744/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/373/"
+                      },
+                      {
+                        "name": "374. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the number of protected disclosures and formal reports of penalisation recorded across each Government Department and public body in each of the years 2023 to date in 2026, whether this data is disaggregated by gender; and if his Department has examined the higher rates of workplace retaliation experienced by women who make protected disclosures. [85742/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/374/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Public Sector Pensions",
+                "children": [
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "527. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if he will introduce or consider an occupation supplementary pension for post-2013 frontline personnel; and if he will make a statement on the matter. [19648/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/527/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Legislative Process",
+                "children": [
+                  {
+                    "name": "Thursday, 16 April",
+                    "date_iso": "2026-04-16",
+                    "children": [
+                      {
+                        "name": "2. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation when the Critical Infrastructure Bill 2026 will be enacted; the way in which it will comply with Ireland’s obligations under the Climate Action and Low Carbon Development Act 2015 given the limitations that will be imposed on legal challenges; and if he will make a statement on the matter. [27880/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/2/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Public Sector Pay",
+                "children": [
+                  {
+                    "name": "Tuesday, 9 June",
+                    "date_iso": "2026-06-09",
+                    "children": [
+                      {
+                        "name": "625. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the estimated cost of a €1,000 flat rate annual pay increase for workers in the public sector earning less than €50,000 per year; and if he will make a statement on the matter. [41899/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/625/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Thursday, 25 June",
+                    "date_iso": "2026-06-25",
+                    "children": [
+                      {
+                        "name": "267. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide a list of all commercial and non-commercial State bodies, agencies, and extra-budgetary funds under the aegis of his Department, or whose financial allocations are monitored by his Department, which hold cash reserves or accumulated surpluses exceeding €5 million; the exact total of reserves held by each body as of their most recent audited financial statements; the official policy guidelines governing the retention of significant cash reserves by public bodies instead of capital deployment or return to the Exchequer; and if he will make a statement on the matter. [48740/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/267/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Enterprise",
             "children": [
               {
@@ -6617,156 +6861,6 @@
                         "name": "363. Deputy Conor Sheehan asked the Minister for Enterprise, Tourism and Employment to confirm if all staff based in IDA Ireland offices in Seoul are fluent speaking in both English and Korean. [80925/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/363/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Public Expenditure",
-            "children": [
-              {
-                "name": "Office of Public Works",
-                "children": [
-                  {
-                    "name": "Tuesday, 17 February",
-                    "date_iso": "2026-02-17",
-                    "children": [
-                      {
-                        "name": "534. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation when the OPW will identify a suitable site for a Garda station (details supplied). [12315/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/534/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 13 October",
-                    "date_iso": "2026-10-13",
-                    "children": [
-                      {
-                        "name": "236. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the number of full-time craft upholsterers employed by OPW as of 7 October 2026; and if he will provide the same figures as of 31 December 2023, in tabular form. [72131/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-13/236/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Flood Relief Schemes",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "524. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the progress of flood defences including timelines (details supplied); and if he will make a statement on the matter. [19615/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/524/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 18 November",
-                    "date_iso": "2026-11-18",
-                    "children": [
-                      {
-                        "name": "63. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide an update on the flood relief scheme for Castleconnell, Limerick. [81713/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-18/63/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "An Garda Síochána",
-                "children": [
-                  {
-                    "name": "Thursday, 16 April",
-                    "date_iso": "2026-04-16",
-                    "children": [
-                      {
-                        "name": "33. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation for an update, including a timeline for the delivery of a new Garda station in Castletroy; and if he will make a statement on the matter. [26032/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/33/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 9 June",
-                    "date_iso": "2026-06-09",
-                    "children": [
-                      {
-                        "name": "626. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the nature of refurbishment works in excess of €40,000 that the OPW will carry out at Garda stations within the Limerick division during the second half of the 2026, in tabular form; and if he will make a statement on the matter. [41900/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/626/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Public Sector Pensions",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "527. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if he will introduce or consider an occupation supplementary pension for post-2013 frontline personnel; and if he will make a statement on the matter. [19648/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/527/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Legislative Process",
-                "children": [
-                  {
-                    "name": "Thursday, 16 April",
-                    "date_iso": "2026-04-16",
-                    "children": [
-                      {
-                        "name": "2. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation when the Critical Infrastructure Bill 2026 will be enacted; the way in which it will comply with Ireland’s obligations under the Climate Action and Low Carbon Development Act 2015 given the limitations that will be imposed on legal challenges; and if he will make a statement on the matter. [27880/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/2/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Public Sector Pay",
-                "children": [
-                  {
-                    "name": "Tuesday, 9 June",
-                    "date_iso": "2026-06-09",
-                    "children": [
-                      {
-                        "name": "625. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the estimated cost of a €1,000 flat rate annual pay increase for workers in the public sector earning less than €50,000 per year; and if he will make a statement on the matter. [41899/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/625/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Thursday, 25 June",
-                    "date_iso": "2026-06-25",
-                    "children": [
-                      {
-                        "name": "267. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide a list of all commercial and non-commercial State bodies, agencies, and extra-budgetary funds under the aegis of his Department, or whose financial allocations are monitored by his Department, which hold cash reserves or accumulated surpluses exceeding €5 million; the exact total of reserves held by each body as of their most recent audited financial statements; the official policy guidelines governing the retention of significant cash reserves by public bodies instead of capital deployment or return to the Exchequer; and if he will make a statement on the matter. [48740/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/267/"
                       }
                     ]
                   }
@@ -7078,53 +7172,6 @@
             ]
           },
           {
-            "name": "Taoiseach",
-            "children": [
-              {
-                "name": "Cabinet Committees",
-                "children": [
-                  {
-                    "name": "Tuesday, 26 May",
-                    "date_iso": "2026-05-26",
-                    "children": [
-                      {
-                        "name": "13. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on infrastructure will meet next. [37534/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/13/"
-                      },
-                      {
-                        "name": "22. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on infrastructure will meet next [39593/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/22/"
-                      },
-                      {
-                        "name": "46. Deputy Conor Sheehan asked the Taoiseach when the Cabinet Committee on Housing will meet next. [37535/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/46/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 9 June",
-                    "date_iso": "2026-06-09",
-                    "children": [
-                      {
-                        "name": "11. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on housing will meet next [39594/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/11/"
-                      },
-                      {
-                        "name": "14. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on housing will meet next. [42080/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/14/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Social",
             "children": [
               {
@@ -7186,6 +7233,69 @@
                         "name": "577. Deputy Conor Sheehan asked the Minister for Social Protection the number of applications for domiciliary care allowance received by his Department for each month of 2025. [80942/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/577/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Social Welfare Offices",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "625. Deputy Conor Sheehan asked the Minister for Social Protection the current status of the former Public Services Card (PSC) centre at Pery Court, Mallow Street, Limerick; whether the premises remain in use by his Department or any of its agencies; whether there are plans to reopen the centre or utilise the premises for the delivery of social protection services. [84420/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/625/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Taoiseach",
+            "children": [
+              {
+                "name": "Cabinet Committees",
+                "children": [
+                  {
+                    "name": "Tuesday, 26 May",
+                    "date_iso": "2026-05-26",
+                    "children": [
+                      {
+                        "name": "13. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on infrastructure will meet next. [37534/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/13/"
+                      },
+                      {
+                        "name": "22. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on infrastructure will meet next [39593/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/22/"
+                      },
+                      {
+                        "name": "46. Deputy Conor Sheehan asked the Taoiseach when the Cabinet Committee on Housing will meet next. [37535/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/46/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 9 June",
+                    "date_iso": "2026-06-09",
+                    "children": [
+                      {
+                        "name": "11. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on housing will meet next [39594/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/11/"
+                      },
+                      {
+                        "name": "14. Deputy Conor Sheehan asked the Taoiseach when the Cabinet committee on housing will meet next. [42080/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/14/"
                       }
                     ]
                   }
@@ -12290,6 +12400,114 @@
           "heading": "Mother and Baby Homes",
           "question": "344. Deputy Conor Sheehan asked the Minister for Children, Disability and Equality if her Department has received or examined first-hand witness testimony identifying specific unrecorded burial locations at the former Bessborough Mother and Baby Home site in Blackrock, County Cork, specifically the areas known as the Black Gates and Layered Graves. [84142/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-11-26/344/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 165,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "165. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the date her officials first became aware of a possible evacuation from Gaza on 23 November 2026; the date they sought Ireland’s participation in that evacuation; by whom was the request was made; and the number of places. [84823/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/165/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 166,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "166. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the date her officials first sought Ireland’s participation in the 26 October 2026 evacuation from Gaza; by whom was the enquiry made; and the number of places. [84822/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/166/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 167,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "167. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether on any previous occasion before October 2026, Ireland was not granted sufficient places on an evacuation, such that recipients of long-stay study visas in Gaza with scholarships to study at Irish universities and/or other Irish visa holders could not be evacuated from Gaza on any given evacuation. [84820/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/167/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 168,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "168. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the number of places Ireland sought and allocated for long-stay study visa recipients and others on each evacuation from Gaza in each of the years 2025 and to date in 2026; the dates of said evacuations; and whether Ireland was informed that there were a limited number of spaces available to Ireland on any evacuation and if so which one(s). [84818/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/168/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 169,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "169. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether her officials organised a bus for students evacuating Gaza on 26 October 2026. [84825/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/169/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 170,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "170. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade the amount her Department and/or any other body charges for each student evacuated from Gaza; and to whom such charges were billed and/or paid in 2025 and 2026. [84829/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/170/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 171,
+          "department": "Foreign",
+          "heading": "Foreign Policy",
+          "question": "171. Deputy Conor Sheehan asked the Minister for Foreign Affairs and Trade whether her officials organised a bus for students evacuating Gaza on 23 November 2026 and/or whether students were evacuated on a bus organised by the United Kingdom; if so, the reason for the same; and whether that had any impact on the number of seats available to Irish visa holders in each evacuation. [84827/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/171/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 236,
+          "department": "Transport",
+          "heading": "National Transport Authority",
+          "question": "236. Deputy Conor Sheehan asked the Minister for Transport when the National Transport Authority Service Plan will be published. [84410/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/236/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 340,
+          "department": "Finance",
+          "heading": "Tax Reliefs",
+          "question": "340. Deputy Conor Sheehan asked the Tánaiste and Minister for Finance if he will consider introducing a value-added tax refund order or targeted tax relief mechanism to allow residential Owners' Management Companies (OMCs) to reclaim VAT incurred on qualifying essential expenditure, specifically regarding fire safety remediation, building defects, and energy efficiency upgrades. [85304/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/340/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 373,
+          "department": "Public Expenditure",
+          "heading": "Protected Disclosures",
+          "question": "373. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if he plans to update statutory reporting guidelines under Section 22 of the Protected Disclosures Act 2014 to require public bodies to collect and publish gender disaggregated data on protected disclosures and allegations of penalisation. [85744/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/373/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 374,
+          "department": "Public Expenditure",
+          "heading": "Protected Disclosures",
+          "question": "374. Deputy Conor Sheehan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the number of protected disclosures and formal reports of penalisation recorded across each Government Department and public body in each of the years 2023 to date in 2026, whether this data is disaggregated by gender; and if his Department has examined the higher rates of workplace retaliation experienced by women who make protected disclosures. [85742/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/374/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 625,
+          "department": "Social",
+          "heading": "Social Welfare Offices",
+          "question": "625. Deputy Conor Sheehan asked the Minister for Social Protection the current status of the former Public Services Card (PSC) centre at Pery Court, Mallow Street, Limerick; whether the premises remain in use by his Department or any of its agencies; whether there are plans to reopen the centre or utilise the premises for the delivery of social protection services. [84420/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/625/",
           "questionType": "written"
         }
       ]

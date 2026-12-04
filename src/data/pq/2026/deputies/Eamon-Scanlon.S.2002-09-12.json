@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Eamon-Scanlon.S.2002-09-12/image/large",
   "types": {
     "all": {
-      "count": 200,
+      "count": 204,
       "headingOptions": [
         "Agriculture Schemes",
         "Ambulance Service",
@@ -28,6 +28,7 @@
         "Community Welfare Services",
         "Construction Industry",
         "Consular Services",
+        "Credit Register",
         "Data Protection",
         "Departmental Data",
         "Departmental Funding",
@@ -38,12 +39,14 @@
         "Departmental Schemes",
         "Disability Services",
         "Disease Management",
+        "Driver Licences",
         "Driver Test",
         "Education Policy",
         "Education Schemes",
         "Electric Vehicles",
         "Emergency Services",
         "EU Regulations",
+        "Fisheries Protection",
         "Further and Higher Education",
         "Grant Payments",
         "Health Screening Programmes",
@@ -84,6 +87,7 @@
         "Public Transport",
         "Qualifications Recognition",
         "Rail Network",
+        "Regeneration Projects",
         "Rental Sector",
         "Residency Permits",
         "Road Projects",
@@ -262,6 +266,47 @@
             ]
           },
           {
+            "name": "Transport",
+            "children": [
+              {
+                "name": "Rail Network",
+                "value": 4
+              },
+              {
+                "name": "Electric Vehicles",
+                "value": 2
+              },
+              {
+                "name": "Driver Test",
+                "value": 2
+              },
+              {
+                "name": "Road Projects",
+                "value": 1
+              },
+              {
+                "name": "Road Safety",
+                "value": 1
+              },
+              {
+                "name": "Public Transport",
+                "value": 1
+              },
+              {
+                "name": "Departmental Schemes",
+                "value": 1
+              },
+              {
+                "name": "Bus Éireann",
+                "value": 1
+              },
+              {
+                "name": "Driver Licences",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -299,43 +344,6 @@
             ]
           },
           {
-            "name": "Transport",
-            "children": [
-              {
-                "name": "Rail Network",
-                "value": 4
-              },
-              {
-                "name": "Electric Vehicles",
-                "value": 2
-              },
-              {
-                "name": "Driver Test",
-                "value": 2
-              },
-              {
-                "name": "Road Projects",
-                "value": 1
-              },
-              {
-                "name": "Road Safety",
-                "value": 1
-              },
-              {
-                "name": "Public Transport",
-                "value": 1
-              },
-              {
-                "name": "Departmental Schemes",
-                "value": 1
-              },
-              {
-                "name": "Bus Éireann",
-                "value": 1
-              }
-            ]
-          },
-          {
             "name": "Children",
             "children": [
               {
@@ -364,6 +372,47 @@
               },
               {
                 "name": "Special Educational Needs",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Rural Schemes",
+                "value": 1
+              },
+              {
+                "name": "Community Development Projects",
+                "value": 1
+              },
+              {
+                "name": "Departmental Schemes",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Departmental Policies",
+                "value": 1
+              },
+              {
+                "name": "Voluntary Sector",
+                "value": 1
+              },
+              {
+                "name": "Broadband Infrastructure",
+                "value": 1
+              },
+              {
+                "name": "Departmental Funding",
+                "value": 1
+              },
+              {
+                "name": "Regeneration Projects",
                 "value": 1
               }
             ]
@@ -423,18 +472,14 @@
             ]
           },
           {
-            "name": "Rural",
+            "name": "Agriculture",
             "children": [
               {
-                "name": "Rural Schemes",
-                "value": 1
+                "name": "Agriculture Schemes",
+                "value": 2
               },
               {
-                "name": "Community Development Projects",
-                "value": 1
-              },
-              {
-                "name": "Departmental Schemes",
+                "name": "Animal Diseases",
                 "value": 1
               },
               {
@@ -442,19 +487,15 @@
                 "value": 1
               },
               {
-                "name": "Departmental Policies",
+                "name": "Legislative Measures",
                 "value": 1
               },
               {
-                "name": "Voluntary Sector",
+                "name": "Wildlife Protection",
                 "value": 1
               },
               {
-                "name": "Broadband Infrastructure",
-                "value": 1
-              },
-              {
-                "name": "Departmental Funding",
+                "name": "Fisheries Protection",
                 "value": 1
               }
             ]
@@ -540,26 +581,22 @@
             ]
           },
           {
-            "name": "Agriculture",
+            "name": "Finance",
             "children": [
               {
-                "name": "Agriculture Schemes",
+                "name": "Universal Social Charge",
                 "value": 2
               },
               {
-                "name": "Animal Diseases",
+                "name": "Tax Code",
                 "value": 1
               },
               {
-                "name": "Departmental Data",
+                "name": "Departmental Policies",
                 "value": 1
               },
               {
-                "name": "Legislative Measures",
-                "value": 1
-              },
-              {
-                "name": "Wildlife Protection",
+                "name": "Credit Register",
                 "value": 1
               }
             ]
@@ -585,23 +622,6 @@
               },
               {
                 "name": "Departmental Reviews",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Finance",
-            "children": [
-              {
-                "name": "Universal Social Charge",
-                "value": 2
-              },
-              {
-                "name": "Tax Code",
-                "value": 1
-              },
-              {
-                "name": "Departmental Policies",
                 "value": 1
               }
             ]
@@ -1726,6 +1746,186 @@
             ]
           },
           {
+            "name": "Transport",
+            "children": [
+              {
+                "name": "Rail Network",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "550. Deputy Eamon Scanlon asked the Minister for Transport the measures being considered to increase parking capacity at Sligo Mac Diarmada Station; and if he will make a statement on the matter. [63181/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/550/"
+                      },
+                      {
+                        "name": "551. Deputy Eamon Scanlon asked the Minister for Transport to provide an update on proposals for the provision of a roof or canopy at Sligo Mac Diarmada Station; when construction is expected to commence; and if he will make a statement on the matter. [63180/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/551/"
+                      },
+                      {
+                        "name": "552. Deputy Eamon Scanlon asked the Minister for Transport to provide an update on plans to restore onboard catering services on the Sligo-Dublin rail line; if consideration is being given to introducing a pilot service similar to that recently commenced on selected Galway-Dublin services; and if he will make a statement on the matter. [63179/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/552/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 26 February",
+                    "date_iso": "2026-02-26",
+                    "children": [
+                      {
+                        "name": "167. Deputy Eamon Scanlon asked the Minister for Transport the discussions that have taken place regarding the provision of an early-morning train service between Longford and Sligo that would allow passengers to arrive in Sligo before 9am; whether Irish Rail has undertaken any assessment of passenger demand, timetable feasibility, or operational capacity for such a service; and if he will make a statement on the matter. [15289/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/167/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Electric Vehicles",
+                "children": [
+                  {
+                    "name": "Thursday, 15 January",
+                    "date_iso": "2026-01-15",
+                    "children": [
+                      {
+                        "name": "116. Deputy Eamon Scanlon asked the Minister for Transport the rationale for the current pricing structure for public electric vehicle (EV) charging, including the reason ESB public chargers are charging approximately €0.66 per kWh, which is almost double the cost of peak-rate home electricity and more than triple the off-peak rate available to smart-metre customer; and if he will make a statement on the matter. [72812/25]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/116/"
+                      },
+                      {
+                        "name": "239. Deputy Eamon Scanlon asked the Minister for Transport if he will review the regulation and oversight of public EV charging providers, in light of concerns that current tariffs bring EV running costs close to those of petrol vehicles and risk undermining EV adoption; and if he will make a statement on the matter. [72813/25]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/239/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Driver Test",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 February",
+                    "date_iso": "2026-02-24",
+                    "children": [
+                      {
+                        "name": "294. Deputy Eamon Scanlon asked the Minister for Transport the action which is being taken to address the lack of wheelchair-accessible and adapted vehicles for learner drivers; the supports which are available to assist wheelchair users in accessing suitable driving lessons; if this issue will be raised to ensure equal access to driving instruction; and if he will make a statement on the matter. [14295/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/294/"
+                      },
+                      {
+                        "name": "301. Deputy Eamon Scanlon asked the Minister for Transport if he will address the lack of an appropriately equipped drive-from-wheelchair vehicle for driving lessons (details supplied); if he will examine the possibility of installing such controls or providing a properly equipped vehicle; his plans to expand the availability of drive-from-wheelchair vehicles nationally in order that learners who require this adaptation can access suitable training; and if he will make a statement on the matter. [14438/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/301/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Road Projects",
+                "children": [
+                  {
+                    "name": "Thursday, 15 January",
+                    "date_iso": "2026-01-15",
+                    "children": [
+                      {
+                        "name": "135. Deputy Eamon Scanlon asked the Minister for Transport if he will approve an urgent increase in funding for the community involvement scheme for Leitrim County Council; and if he will make a statement on the matter. [1457/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/135/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Road Safety",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "370. Deputy Eamon Scanlon asked the Minister for Transport to engage with the Road Safety Authority to prohibit the use of LED automatic high-beam dipping systems, given the danger they pose to motorists on rural roads; and to restrict the use of LED headlight bulbs in vehicles that were not originally designed or approved for such lighting; and if he will make a statement on the matter. [6622/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/370/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Public Transport",
+                "children": [
+                  {
+                    "name": "Thursday, 26 February",
+                    "date_iso": "2026-02-26",
+                    "children": [
+                      {
+                        "name": "140. Deputy Eamon Scanlon asked the Minister for Transport the level of investment planned for the Local Link network in 2026; the estimated cost of establishing a Local Link service to connect towns and villages along the N17 to Sligo town; the specific measures proposed to strengthen rural transport provision in the south Sligo region; and if he will make a statement on the matter. [15288/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/140/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Schemes",
+                "children": [
+                  {
+                    "name": "Tuesday, 7 July",
+                    "date_iso": "2026-07-07",
+                    "children": [
+                      {
+                        "name": "237. Deputy Eamon Scanlon asked the Minister for Transport if a late application (details supplied) under the road transports support scheme can be accepted in circumstances where the applicant missed the deadline; and if he will make a statement on the matter. [51886/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/237/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Bus Éireann",
+                "children": [
+                  {
+                    "name": "Wednesday, 8 July",
+                    "date_iso": "2026-07-08",
+                    "children": [
+                      {
+                        "name": "35. Deputy Eamon Scanlon asked the Minister for Transport if he will examine the feasibility of introducing a direct scheduled Bus Éireann service between Sligo and Athlone; the assessment undertaken to date on the demand for such a service; and if he will make a statement on the matter. [51971/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-08/35/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Driver Licences",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "315. Deputy Eamon Scanlon asked the Minister for Transport whether he will consider reciprocal driving licence agreements with individual US states and, pending such arrangements, temporary driving authorisation and expedited practical tests for experienced foreign licenceholders seeking an Irish licence. [85464/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/315/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -1913,170 +2113,6 @@
             ]
           },
           {
-            "name": "Transport",
-            "children": [
-              {
-                "name": "Rail Network",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "550. Deputy Eamon Scanlon asked the Minister for Transport the measures being considered to increase parking capacity at Sligo Mac Diarmada Station; and if he will make a statement on the matter. [63181/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/550/"
-                      },
-                      {
-                        "name": "551. Deputy Eamon Scanlon asked the Minister for Transport to provide an update on proposals for the provision of a roof or canopy at Sligo Mac Diarmada Station; when construction is expected to commence; and if he will make a statement on the matter. [63180/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/551/"
-                      },
-                      {
-                        "name": "552. Deputy Eamon Scanlon asked the Minister for Transport to provide an update on plans to restore onboard catering services on the Sligo-Dublin rail line; if consideration is being given to introducing a pilot service similar to that recently commenced on selected Galway-Dublin services; and if he will make a statement on the matter. [63179/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/552/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 26 February",
-                    "date_iso": "2026-02-26",
-                    "children": [
-                      {
-                        "name": "167. Deputy Eamon Scanlon asked the Minister for Transport the discussions that have taken place regarding the provision of an early-morning train service between Longford and Sligo that would allow passengers to arrive in Sligo before 9am; whether Irish Rail has undertaken any assessment of passenger demand, timetable feasibility, or operational capacity for such a service; and if he will make a statement on the matter. [15289/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/167/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Electric Vehicles",
-                "children": [
-                  {
-                    "name": "Thursday, 15 January",
-                    "date_iso": "2026-01-15",
-                    "children": [
-                      {
-                        "name": "116. Deputy Eamon Scanlon asked the Minister for Transport the rationale for the current pricing structure for public electric vehicle (EV) charging, including the reason ESB public chargers are charging approximately €0.66 per kWh, which is almost double the cost of peak-rate home electricity and more than triple the off-peak rate available to smart-metre customer; and if he will make a statement on the matter. [72812/25]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/116/"
-                      },
-                      {
-                        "name": "239. Deputy Eamon Scanlon asked the Minister for Transport if he will review the regulation and oversight of public EV charging providers, in light of concerns that current tariffs bring EV running costs close to those of petrol vehicles and risk undermining EV adoption; and if he will make a statement on the matter. [72813/25]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/239/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Driver Test",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 February",
-                    "date_iso": "2026-02-24",
-                    "children": [
-                      {
-                        "name": "294. Deputy Eamon Scanlon asked the Minister for Transport the action which is being taken to address the lack of wheelchair-accessible and adapted vehicles for learner drivers; the supports which are available to assist wheelchair users in accessing suitable driving lessons; if this issue will be raised to ensure equal access to driving instruction; and if he will make a statement on the matter. [14295/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/294/"
-                      },
-                      {
-                        "name": "301. Deputy Eamon Scanlon asked the Minister for Transport if he will address the lack of an appropriately equipped drive-from-wheelchair vehicle for driving lessons (details supplied); if he will examine the possibility of installing such controls or providing a properly equipped vehicle; his plans to expand the availability of drive-from-wheelchair vehicles nationally in order that learners who require this adaptation can access suitable training; and if he will make a statement on the matter. [14438/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/301/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Road Projects",
-                "children": [
-                  {
-                    "name": "Thursday, 15 January",
-                    "date_iso": "2026-01-15",
-                    "children": [
-                      {
-                        "name": "135. Deputy Eamon Scanlon asked the Minister for Transport if he will approve an urgent increase in funding for the community involvement scheme for Leitrim County Council; and if he will make a statement on the matter. [1457/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-15/135/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Road Safety",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "370. Deputy Eamon Scanlon asked the Minister for Transport to engage with the Road Safety Authority to prohibit the use of LED automatic high-beam dipping systems, given the danger they pose to motorists on rural roads; and to restrict the use of LED headlight bulbs in vehicles that were not originally designed or approved for such lighting; and if he will make a statement on the matter. [6622/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/370/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Public Transport",
-                "children": [
-                  {
-                    "name": "Thursday, 26 February",
-                    "date_iso": "2026-02-26",
-                    "children": [
-                      {
-                        "name": "140. Deputy Eamon Scanlon asked the Minister for Transport the level of investment planned for the Local Link network in 2026; the estimated cost of establishing a Local Link service to connect towns and villages along the N17 to Sligo town; the specific measures proposed to strengthen rural transport provision in the south Sligo region; and if he will make a statement on the matter. [15288/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-26/140/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 7 July",
-                    "date_iso": "2026-07-07",
-                    "children": [
-                      {
-                        "name": "237. Deputy Eamon Scanlon asked the Minister for Transport if a late application (details supplied) under the road transports support scheme can be accepted in circumstances where the applicant missed the deadline; and if he will make a statement on the matter. [51886/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/237/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Bus Éireann",
-                "children": [
-                  {
-                    "name": "Wednesday, 8 July",
-                    "date_iso": "2026-07-08",
-                    "children": [
-                      {
-                        "name": "35. Deputy Eamon Scanlon asked the Minister for Transport if he will examine the feasibility of introducing a direct scheduled Bus Éireann service between Sligo and Athlone; the assessment undertaken to date on the demand for such a service; and if he will make a statement on the matter. [51971/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-08/35/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Children",
             "children": [
               {
@@ -2208,6 +2244,155 @@
                         "name": "312. Deputy Eamon Scanlon asked the Minister for Children, Disability and Equality the options available to support a person (details supplied) who has significant communication needs and unique academic abilities; if funding for a bespoke education or learning support package can be accessed through the fund for students with disabilities or any other scheme; the process by which such supports may be applied for; and if she will make a statement on the matter. [23063/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/312/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Rural Schemes",
+                "children": [
+                  {
+                    "name": "Thursday, 5 February",
+                    "date_iso": "2026-02-05",
+                    "children": [
+                      {
+                        "name": "24. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the planned 2026 funding allocation for the local improvement scheme (LIS) in counties Sligo and Leitrim; if he will provide additional supports to local authorities with significant LIS backlogs; and if he will make a statement on the matter. [8244/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/24/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Community Development Projects",
+                "children": [
+                  {
+                    "name": "Thursday, 5 February",
+                    "date_iso": "2026-02-05",
+                    "children": [
+                      {
+                        "name": "51. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if funding is available through his Department to support insurance and safety-related costs for a local community playground; and if he will make a statement on the matter. [8243/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/51/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Schemes",
+                "children": [
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "3505. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht when the next iteration of the outdoor recreation infrastructure scheme will be announced; and if he will make a statement on the matter. [25519/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3505/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 9 June",
+                    "date_iso": "2026-06-09",
+                    "children": [
+                      {
+                        "name": "2522. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if he will consider increasing financial support to an organisation (details supplied); the level of funding provided to the organisation under his Department’s schemes in each of the past three years; and if he will make a statement on the matter. [43397/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/2522/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Policies",
+                "children": [
+                  {
+                    "name": "Tuesday, 30 June",
+                    "date_iso": "2026-06-30",
+                    "children": [
+                      {
+                        "name": "958. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the engagement his Department has had with representative bodies regarding measures to support the sustainability of community pubs; and if he will make a statement on the matter. [49637/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-30/958/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Voluntary Sector",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "1127. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht further to Parliamentary Question No. 1590 of 20 March 2024, if the BDO report commissioned by his Department in 2023 on the cost and availability of public liability insurance for the community and voluntary sector has been finalised; when the final report was received, if applicable; if outstanding, the reason for the delay and expected completion date; whether the report has been or will be published; and if so, when and where it may be accessed. [73645/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/1127/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Broadband Infrastructure",
+                "children": [
+                  {
+                    "name": "Wednesday, 21 October",
+                    "date_iso": "2026-10-21",
+                    "children": [
+                      {
+                        "name": "267. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht for an update on the commitment previously given regarding the provision of broadband connectivity from the Broadband Connection Point at a location (details supplied) to the local Men’s Shed. [74525/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-21/267/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 November",
+                    "date_iso": "2026-11-24",
+                    "children": [
+                      {
+                        "name": "1002. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if he will examine whether an association (details supplied) its local Guilds are disadvantaged under current community funding arrangements, particularly where publicly funded initiatives provide similar activities; and the measures he will take to ensure equitable support, including for core operational costs. [83040/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/1002/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Regeneration Projects",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "129. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the measures he will take under Our Rural Future 2026–2031 to support the regeneration of towns and villages in counties Sligo and Leitrim; and whether additional funding will be made available through the Rural Regeneration and Development Fund and the town and village renewal scheme. [85276/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/129/"
                       }
                     ]
                   }
@@ -2450,51 +2635,46 @@
             ]
           },
           {
-            "name": "Rural",
+            "name": "Agriculture",
             "children": [
               {
-                "name": "Rural Schemes",
+                "name": "Agriculture Schemes",
                 "children": [
                   {
-                    "name": "Thursday, 5 February",
-                    "date_iso": "2026-02-05",
+                    "name": "Tuesday, 26 May",
+                    "date_iso": "2026-05-26",
                     "children": [
                       {
-                        "name": "24. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the planned 2026 funding allocation for the local improvement scheme (LIS) in counties Sligo and Leitrim; if he will provide additional supports to local authorities with significant LIS backlogs; and if he will make a statement on the matter. [8244/26]",
+                        "name": "889. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine to address the exclusion of young farmers from the traditional farm buildings grant scheme due to the requirement to be in ACRES or the organic farming scheme (details supplied); and if he will make a statement on the matter. [38750/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/24/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/889/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 8 October",
+                    "date_iso": "2026-10-08",
+                    "children": [
+                      {
+                        "name": "7. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will review the 2025 complementary income support for young farmers penalty provisions, given that a young farmer may be required to repay moneys they never received; and if he will amend the provisions to ensure that penalties are fair and proportionate. [70782/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/7/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Community Development Projects",
+                "name": "Animal Diseases",
                 "children": [
                   {
-                    "name": "Thursday, 5 February",
-                    "date_iso": "2026-02-05",
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
                     "children": [
                       {
-                        "name": "51. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if funding is available through his Department to support insurance and safety-related costs for a local community playground; and if he will make a statement on the matter. [8243/26]",
+                        "name": "792. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will review the current compensation rate of €3,000 paid to farmers for cattle that test positive for TB, given that this figure does not reflect the actual market value in many cases (details supplied); and if he will make a statement on the matter. [5887/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/51/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "3505. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht when the next iteration of the outdoor recreation infrastructure scheme will be announced; and if he will make a statement on the matter. [25519/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3505/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/792/"
                       }
                     ]
                   }
@@ -2504,77 +2684,61 @@
                 "name": "Departmental Data",
                 "children": [
                   {
-                    "name": "Tuesday, 9 June",
-                    "date_iso": "2026-06-09",
+                    "name": "Wednesday, 25 March",
+                    "date_iso": "2026-03-25",
                     "children": [
                       {
-                        "name": "2522. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if he will consider increasing financial support to an organisation (details supplied); the level of funding provided to the organisation under his Department’s schemes in each of the past three years; and if he will make a statement on the matter. [43397/26]",
+                        "name": "265. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine the number of Access to Information on the Environment (AIE) requests received in each of the years 2020 to 2025; the total number of AIE requests received; the total number of internal reviews sought; the total number of appeals to the Office of the Commissioner for Environmental Information (OCEI); the outcomes of those appeals, including the number upheld, annulled and remitted; the same information specifically in respect of forestry related AIE requests for the same period, including the number of individuals submitting forestry related requests each year; and where available the number of requests submitted per requester. [23036/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/2522/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/265/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Departmental Policies",
+                "name": "Legislative Measures",
                 "children": [
                   {
-                    "name": "Tuesday, 30 June",
-                    "date_iso": "2026-06-30",
+                    "name": "Thursday, 25 June",
+                    "date_iso": "2026-06-25",
                     "children": [
                       {
-                        "name": "958. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the engagement his Department has had with representative bodies regarding measures to support the sustainability of community pubs; and if he will make a statement on the matter. [49637/26]",
+                        "name": "366. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will support and expedite the progression of the Protection of the Native Irish Honeybee Bill 2021; and if he will make a statement on the matter. [48420/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-30/958/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/366/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Voluntary Sector",
+                "name": "Wildlife Protection",
                 "children": [
                   {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
+                    "name": "Tuesday, 14 July",
+                    "date_iso": "2026-07-14",
                     "children": [
                       {
-                        "name": "1127. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht further to Parliamentary Question No. 1590 of 20 March 2024, if the BDO report commissioned by his Department in 2023 on the cost and availability of public liability insurance for the community and voluntary sector has been finalised; when the final report was received, if applicable; if outstanding, the reason for the delay and expected completion date; whether the report has been or will be published; and if so, when and where it may be accessed. [73645/26]",
+                        "name": "616. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine the results of the independent experts' analysis of the research provided to his Department in December 2024 in relation to the native Irish honeybee assessment, as recommended by the Attorney General; and if he will make a statement on the matter. [53263/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/1127/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/616/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Broadband Infrastructure",
+                "name": "Fisheries Protection",
                 "children": [
                   {
-                    "name": "Wednesday, 21 October",
-                    "date_iso": "2026-10-21",
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
                     "children": [
                       {
-                        "name": "267. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht for an update on the commitment previously given regarding the provision of broadband connectivity from the Broadband Connection Point at a location (details supplied) to the local Men’s Shed. [74525/26]",
+                        "name": "793. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will seek the complete removal of the three-pollack-per-day recreational bag limit for 2027 in the forthcoming EU fisheries negotiations; and if he will ensure that existing Irish recreational catch data, including data collected through the IMREC programme, and the reported experience of charter skippers regarding pollack abundance in Irish inshore waters are fully considered in determining Ireland’s position. [85396/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-21/267/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Funding",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 November",
-                    "date_iso": "2026-11-24",
-                    "children": [
-                      {
-                        "name": "1002. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if he will examine whether an association (details supplied) its local Guilds are disadvantaged under current community funding arrangements, particularly where publicly funded initiatives provide similar activities; and the measures he will take to ensure equitable support, including for core operational costs. [83040/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/1002/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/793/"
                       }
                     ]
                   }
@@ -2940,94 +3104,72 @@
             ]
           },
           {
-            "name": "Agriculture",
+            "name": "Finance",
             "children": [
               {
-                "name": "Agriculture Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 26 May",
-                    "date_iso": "2026-05-26",
-                    "children": [
-                      {
-                        "name": "889. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine to address the exclusion of young farmers from the traditional farm buildings grant scheme due to the requirement to be in ACRES or the organic farming scheme (details supplied); and if he will make a statement on the matter. [38750/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/889/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 8 October",
-                    "date_iso": "2026-10-08",
-                    "children": [
-                      {
-                        "name": "7. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will review the 2025 complementary income support for young farmers penalty provisions, given that a young farmer may be required to repay moneys they never received; and if he will amend the provisions to ensure that penalties are fair and proportionate. [70782/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/7/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Animal Diseases",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "792. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will review the current compensation rate of €3,000 paid to farmers for cattle that test positive for TB, given that this figure does not reflect the actual market value in many cases (details supplied); and if he will make a statement on the matter. [5887/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/792/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Wednesday, 25 March",
-                    "date_iso": "2026-03-25",
-                    "children": [
-                      {
-                        "name": "265. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine the number of Access to Information on the Environment (AIE) requests received in each of the years 2020 to 2025; the total number of AIE requests received; the total number of internal reviews sought; the total number of appeals to the Office of the Commissioner for Environmental Information (OCEI); the outcomes of those appeals, including the number upheld, annulled and remitted; the same information specifically in respect of forestry related AIE requests for the same period, including the number of individuals submitting forestry related requests each year; and where available the number of requests submitted per requester. [23036/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/265/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Legislative Measures",
-                "children": [
-                  {
-                    "name": "Thursday, 25 June",
-                    "date_iso": "2026-06-25",
-                    "children": [
-                      {
-                        "name": "366. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will support and expedite the progression of the Protection of the Native Irish Honeybee Bill 2021; and if he will make a statement on the matter. [48420/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/366/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Wildlife Protection",
+                "name": "Universal Social Charge",
                 "children": [
                   {
                     "name": "Tuesday, 14 July",
                     "date_iso": "2026-07-14",
                     "children": [
                       {
-                        "name": "616. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine the results of the independent experts' analysis of the research provided to his Department in December 2024 in relation to the native Irish honeybee assessment, as recommended by the Attorney General; and if he will make a statement on the matter. [53263/26]",
+                        "name": "193. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will consider measures to address the USC liability on occupational pensions, given the disparity between the treatment of occupational pensions and the State Pension and the impact of inflation and rising costs on pensioners; and if he will make a statement on the matter. [52998/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/616/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/193/"
+                      },
+                      {
+                        "name": "194. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will review the USC treatment of former State and semi-State employees who paid modified PRSI and whose occupational pensions are subject to USC, unlike the State Pension (Contributory); if he will consider reliefs for this cohort in the forthcoming budget; and if he will make a statement on the matter. [52999/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/194/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Code",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 February",
+                    "date_iso": "2026-02-24",
+                    "children": [
+                      {
+                        "name": "373. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will consider increasing the 20% income tax threshold to €48,000 in recognition of the pressures facing middle-income earners; and if he will make a statement on the matter. [14355/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/373/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Policies",
+                "children": [
+                  {
+                    "name": "Thursday, 25 June",
+                    "date_iso": "2026-06-25",
+                    "children": [
+                      {
+                        "name": "35. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to further increase the Government expenditure ceiling for 2026; and if he will make a statement on the matter. [40346/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/35/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Credit Register",
+                "children": [
+                  {
+                    "name": "Thursday, 3 December",
+                    "date_iso": "2026-12-03",
+                    "children": [
+                      {
+                        "name": "8. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to make any changes to the reporting threshold for the central credit register. [86321/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/8/"
                       }
                     ]
                   }
@@ -3113,64 +3255,6 @@
                         "name": "485. Deputy Eamon Scanlon asked the Minister for Social Protection when a decision will be made on an ongoing review for a person (details supplied) in County Donegal. [71725/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-13/485/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Finance",
-            "children": [
-              {
-                "name": "Universal Social Charge",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 July",
-                    "date_iso": "2026-07-14",
-                    "children": [
-                      {
-                        "name": "193. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will consider measures to address the USC liability on occupational pensions, given the disparity between the treatment of occupational pensions and the State Pension and the impact of inflation and rising costs on pensioners; and if he will make a statement on the matter. [52998/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/193/"
-                      },
-                      {
-                        "name": "194. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will review the USC treatment of former State and semi-State employees who paid modified PRSI and whose occupational pensions are subject to USC, unlike the State Pension (Contributory); if he will consider reliefs for this cohort in the forthcoming budget; and if he will make a statement on the matter. [52999/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-14/194/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Code",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 February",
-                    "date_iso": "2026-02-24",
-                    "children": [
-                      {
-                        "name": "373. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he will consider increasing the 20% income tax threshold to €48,000 in recognition of the pressures facing middle-income earners; and if he will make a statement on the matter. [14355/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-24/373/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Policies",
-                "children": [
-                  {
-                    "name": "Thursday, 25 June",
-                    "date_iso": "2026-06-25",
-                    "children": [
-                      {
-                        "name": "35. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to further increase the Government expenditure ceiling for 2026; and if he will make a statement on the matter. [40346/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/35/"
                       }
                     ]
                   }
@@ -5091,14 +5175,51 @@
           "question": "1002. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht if he will examine whether an association (details supplied) its local Guilds are disadvantaged under current community funding arrangements, particularly where publicly funded initiatives provide similar activities; and the measures he will take to ensure equitable support, including for core operational costs. [83040/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/1002/",
           "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 129,
+          "department": "Rural",
+          "heading": "Regeneration Projects",
+          "question": "129. Deputy Eamon Scanlon asked the Minister for Rural and Community Development and the Gaeltacht the measures he will take under Our Rural Future 2026–2031 to support the regeneration of towns and villages in counties Sligo and Leitrim; and whether additional funding will be made available through the Rural Regeneration and Development Fund and the town and village renewal scheme. [85276/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/129/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 315,
+          "department": "Transport",
+          "heading": "Driver Licences",
+          "question": "315. Deputy Eamon Scanlon asked the Minister for Transport whether he will consider reciprocal driving licence agreements with individual US states and, pending such arrangements, temporary driving authorisation and expedited practical tests for experienced foreign licenceholders seeking an Irish licence. [85464/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/315/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 793,
+          "department": "Agriculture",
+          "heading": "Fisheries Protection",
+          "question": "793. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will seek the complete removal of the three-pollack-per-day recreational bag limit for 2027 in the forthcoming EU fisheries negotiations; and if he will ensure that existing Irish recreational catch data, including data collected through the IMREC programme, and the reported experience of charter skippers regarding pollack abundance in Irish inshore waters are fully considered in determining Ireland’s position. [85396/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/793/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-03",
+          "questionNumber": 8,
+          "department": "Finance",
+          "heading": "Credit Register",
+          "question": "8. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to make any changes to the reporting threshold for the central credit register. [86321/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/8/",
+          "questionType": "oral"
         }
       ]
     },
     "oral": {
-      "count": 6,
+      "count": 7,
       "headingOptions": [
         "Agriculture Schemes",
         "Childcare Services",
+        "Credit Register",
         "Grant Payments",
         "Local Authorities",
         "National Development Plan",
@@ -5158,6 +5279,15 @@
             "children": [
               {
                 "name": "Agriculture Schemes",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "children": [
+              {
+                "name": "Credit Register",
                 "value": 1
               }
             ]
@@ -5287,6 +5417,27 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Finance",
+            "children": [
+              {
+                "name": "Credit Register",
+                "children": [
+                  {
+                    "name": "Thursday, 3 December",
+                    "date_iso": "2026-12-03",
+                    "children": [
+                      {
+                        "name": "8. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to make any changes to the reporting threshold for the central credit register. [86321/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/8/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -5343,6 +5494,15 @@
           "heading": "Agriculture Schemes",
           "question": "7. Deputy Eamon Scanlon asked the Minister for Agriculture, Food and the Marine if he will review the 2025 complementary income support for young farmers penalty provisions, given that a young farmer may be required to repay moneys they never received; and if he will amend the provisions to ensure that penalties are fair and proportionate. [70782/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/7/",
+          "questionType": "oral"
+        },
+        {
+          "date_iso": "2026-12-03",
+          "questionNumber": 8,
+          "department": "Finance",
+          "heading": "Credit Register",
+          "question": "8. Deputy Eamon Scanlon asked the Tánaiste and Minister for Finance if he plans to make any changes to the reporting threshold for the central credit register. [86321/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/8/",
           "questionType": "oral"
         }
       ]
