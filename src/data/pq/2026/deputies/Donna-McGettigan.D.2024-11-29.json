@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Donna-McGettigan.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 668,
+      "count": 675,
       "headingOptions": [
         "Air Navigation Orders",
         "Air Services",
@@ -96,6 +96,7 @@
         "Health Service Executive",
         "Health Services",
         "Health Services Staff",
+        "Health Services Waiting Lists",
         "Health Strategies",
         "Healthcare Infrastructure Provision",
         "Healthcare Policy",
@@ -178,6 +179,7 @@
         "State Examinations",
         "Student Accommodation",
         "Student Visas",
+        "Substance Misuse",
         "Tax Clearance Certificates",
         "Tax Data",
         "Tax Exemptions",
@@ -412,6 +414,10 @@
                 "value": 5
               },
               {
+                "name": "Hospital Appointments Status",
+                "value": 5
+              },
+              {
                 "name": "Medicinal Products",
                 "value": 4
               },
@@ -421,10 +427,6 @@
               },
               {
                 "name": "Disability Services",
-                "value": 4
-              },
-              {
-                "name": "Hospital Appointments Status",
                 "value": 4
               },
               {
@@ -541,6 +543,10 @@
               },
               {
                 "name": "Departmental Expenditure",
+                "value": 1
+              },
+              {
+                "name": "Substance Misuse",
                 "value": 1
               }
             ]
@@ -769,6 +775,63 @@
             ]
           },
           {
+            "name": "Children",
+            "children": [
+              {
+                "name": "Disability Services",
+                "value": 10
+              },
+              {
+                "name": "Early Childhood Care and Education",
+                "value": 6
+              },
+              {
+                "name": "Childcare Services",
+                "value": 3
+              },
+              {
+                "name": "Departmental Priorities",
+                "value": 3
+              },
+              {
+                "name": "Health Services Staff",
+                "value": 2
+              },
+              {
+                "name": "Youth Services",
+                "value": 1
+              },
+              {
+                "name": "Mother and Baby Homes",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Disabilities Assessments",
+                "value": 1
+              },
+              {
+                "name": "Parental Leave",
+                "value": 1
+              },
+              {
+                "name": "Health Service Executive",
+                "value": 1
+              },
+              {
+                "name": "Industrial Relations",
+                "value": 1
+              },
+              {
+                "name": "Health Services Waiting Lists",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -825,59 +888,6 @@
               },
               {
                 "name": "Homeless Persons Supports",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Children",
-            "children": [
-              {
-                "name": "Disability Services",
-                "value": 10
-              },
-              {
-                "name": "Early Childhood Care and Education",
-                "value": 4
-              },
-              {
-                "name": "Departmental Priorities",
-                "value": 3
-              },
-              {
-                "name": "Health Services Staff",
-                "value": 2
-              },
-              {
-                "name": "Childcare Services",
-                "value": 2
-              },
-              {
-                "name": "Youth Services",
-                "value": 1
-              },
-              {
-                "name": "Mother and Baby Homes",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Disabilities Assessments",
-                "value": 1
-              },
-              {
-                "name": "Parental Leave",
-                "value": 1
-              },
-              {
-                "name": "Health Service Executive",
-                "value": 1
-              },
-              {
-                "name": "Industrial Relations",
                 "value": 1
               }
             ]
@@ -1210,6 +1220,35 @@
             ]
           },
           {
+            "name": "Culture",
+            "children": [
+              {
+                "name": "Sports Funding",
+                "value": 3
+              },
+              {
+                "name": "Arts Funding",
+                "value": 2
+              },
+              {
+                "name": "National Security",
+                "value": 1
+              },
+              {
+                "name": "Online Safety",
+                "value": 1
+              },
+              {
+                "name": "Internet Safety",
+                "value": 1
+              },
+              {
+                "name": "Pension Provisions",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Rural",
             "children": [
               {
@@ -1234,35 +1273,6 @@
               },
               {
                 "name": "Departmental Data",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Culture",
-            "children": [
-              {
-                "name": "Sports Funding",
-                "value": 3
-              },
-              {
-                "name": "National Security",
-                "value": 1
-              },
-              {
-                "name": "Online Safety",
-                "value": 1
-              },
-              {
-                "name": "Internet Safety",
-                "value": 1
-              },
-              {
-                "name": "Pension Provisions",
-                "value": 1
-              },
-              {
-                "name": "Arts Funding",
                 "value": 1
               }
             ]
@@ -3800,6 +3810,66 @@
                 ]
               },
               {
+                "name": "Hospital Appointments Status",
+                "children": [
+                  {
+                    "name": "Thursday, 7 May",
+                    "date_iso": "2026-05-07",
+                    "children": [
+                      {
+                        "name": "462. Deputy Donna McGettigan asked the Minister for Health for an update on the case of a person (details supplied). [33462/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-07/462/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 14 May",
+                    "date_iso": "2026-05-14",
+                    "children": [
+                      {
+                        "name": "550. Deputy Donna McGettigan asked the Minister for Health the measures she will take to ensure a person (details supplied) receives the medical treatment she urgently requires; and if she will make a statement on the matter. [35987/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/550/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 26 May",
+                    "date_iso": "2026-05-26",
+                    "children": [
+                      {
+                        "name": "1100. Deputy Donna McGettigan asked the Minister for Health the steps she will take to ensure a person (details supplied) can be given an appointment with a neurologist as quickly as possible; and if she will make a statement on the matter. [38710/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/1100/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 12 November",
+                    "date_iso": "2026-11-12",
+                    "children": [
+                      {
+                        "name": "366. Deputy Donna McGettigan asked the Minister for Health if she is aware that patients requiring appointments are being referred to outsourcing with just two weeks to respond to a letter informing them, that such a letter could easily go missing or that a patient may not see it in time resulting in them being removed from the waiting list (details supplied); the reason there is no voicemail message when the phone in outsourcing is unstaffed and the possible impact on patients who may be calling repeatedly pointlessly; and her view that this is likely to result in patients needing treatment being removed from the waiting list. [80373/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/366/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "381. Deputy Donna McGettigan asked the Minister for Health to ensure a person (details supplied) can receive the treatment they need and have been approved for as a matter of urgency; and that all necessary resources are made available to ensure that happens. [86319/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/381/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Medicinal Products",
                 "children": [
                   {
@@ -3935,55 +4005,6 @@
                         "name": "3687. Deputy Donna McGettigan asked the Minister for Health to ensure a person (details supplied) receives an initial assessment from the Community Healthcare Network for East Clare in order that they can be allocated a wheelchair and any other requirements will be dealt with; and if she will make a statement on the matter. [62252/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/3687/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hospital Appointments Status",
-                "children": [
-                  {
-                    "name": "Thursday, 7 May",
-                    "date_iso": "2026-05-07",
-                    "children": [
-                      {
-                        "name": "462. Deputy Donna McGettigan asked the Minister for Health for an update on the case of a person (details supplied). [33462/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-07/462/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 14 May",
-                    "date_iso": "2026-05-14",
-                    "children": [
-                      {
-                        "name": "550. Deputy Donna McGettigan asked the Minister for Health the measures she will take to ensure a person (details supplied) receives the medical treatment she urgently requires; and if she will make a statement on the matter. [35987/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/550/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 26 May",
-                    "date_iso": "2026-05-26",
-                    "children": [
-                      {
-                        "name": "1100. Deputy Donna McGettigan asked the Minister for Health the steps she will take to ensure a person (details supplied) can be given an appointment with a neurologist as quickly as possible; and if she will make a statement on the matter. [38710/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/1100/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 12 November",
-                    "date_iso": "2026-11-12",
-                    "children": [
-                      {
-                        "name": "366. Deputy Donna McGettigan asked the Minister for Health if she is aware that patients requiring appointments are being referred to outsourcing with just two weeks to respond to a letter informing them, that such a letter could easily go missing or that a patient may not see it in time resulting in them being removed from the waiting list (details supplied); the reason there is no voicemail message when the phone in outsourcing is unstaffed and the possible impact on patients who may be calling repeatedly pointlessly; and her view that this is likely to result in patients needing treatment being removed from the waiting list. [80373/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/366/"
                       }
                     ]
                   }
@@ -4571,6 +4592,22 @@
                         "name": "1145. Deputy Donna McGettigan asked the Minister for Health whether the estimated cost of over €130 million (and the more recent €145 million) for extending CGM reimbursement to all people receiving insulin under the community drug schemes has been recalculated using the reimbursement prices in effect from 1 August 2026 and the MMP’s preferred-sensor policy for new users; and if not, to provide a revised estimate. [85423/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1145/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Substance Misuse",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "379. Deputy Donna McGettigan asked the Minister for Health the main reasons people are refused admission to addiction rehabilitation services; the number currently waiting for rehabilitation treatment, by county in tabular form; the research her Department has on what happens to people who are refused entry or cannot afford treatment; the further funding her Department will allocate to increase the number of rehabilitation places; the reason this has not been done to date; and the plans in place to make rehabilitation accessible to everyone who needs and wants it. [86309/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/379/"
                       }
                     ]
                   }
@@ -6251,6 +6288,374 @@
             ]
           },
           {
+            "name": "Children",
+            "children": [
+              {
+                "name": "Disability Services",
+                "children": [
+                  {
+                    "name": "Thursday, 21 May",
+                    "date_iso": "2026-05-21",
+                    "children": [
+                      {
+                        "name": "316. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE psychologist posts filled at the east Clare children's disability network team; and if she will make a statement on the matter. [38608/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-21/316/"
+                      },
+                      {
+                        "name": "317. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE social workers posts filled at the west Clare children's disability network team; and if she will make a statement on the matter. [38609/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-21/317/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 1 October",
+                    "date_iso": "2026-10-01",
+                    "children": [
+                      {
+                        "name": "394. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of people waiting for HSE disability home support in 2025 and to date in 2026, by month, in the East Clare HSE Community Health Network. [69480/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-01/394/"
+                      },
+                      {
+                        "name": "395. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of persons waiting for HSE disability home support in 2025 and 2026, by month, in the West Clare HSE Community Health Network. [69479/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-01/395/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "1576. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE occupational therapists posts by grade filled within West Clare Children's Disability Network Team as of 20 October 2026, in tabular form. [76068/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1576/"
+                      },
+                      {
+                        "name": "1577. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE speech and language therapist posts by grade filled within East Clare Children's Disability Network Team as of 20 October 2026, in tabular form. [76067/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1577/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 20 January",
+                    "date_iso": "2026-01-20",
+                    "children": [
+                      {
+                        "name": "844. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the funding provided in each of the years 2024 and 2025 to CDNTs within CHO3, in tabular form; and if she will make a statement on the matter. [3847/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/844/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 17 February",
+                    "date_iso": "2026-02-17",
+                    "children": [
+                      {
+                        "name": "997. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality when a child (details supplied) will receive the residential care place; and if she will make a statement on the matter. [11649/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/997/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 25 June",
+                    "date_iso": "2026-06-25",
+                    "children": [
+                      {
+                        "name": "401. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the reason a person (details supplied) cannot access respite care, given that they have had no response from their local children's disability network team; and if she will make a statement on the matter. [48474/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/401/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "1099. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if she will request the HSE to establish the whereabouts and status of the outstanding CDNT assessment reports concerning a child (details supplied); if a series of matters will be addressed; and if she will make a statement on the matter. [66463/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1099/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Early Childhood Care and Education",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 November",
+                    "date_iso": "2026-11-24",
+                    "children": [
+                      {
+                        "name": "695. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if her Department monitors childcare providers moving in and out of Core Funding; and the safeguards that exist for families affected. [82641/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/695/"
+                      },
+                      {
+                        "name": "696. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if phase 2 of Shaping the Future will make access to NCS and ECCE conditional on a provider’s participation in Core Funding; and, if so, the protection there will be for families and children at services that stay outside Core Funding. [82639/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/696/"
+                      },
+                      {
+                        "name": "697. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps being taken to increase the supply of childcare places in areas with long waiting lists. [82638/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/697/"
+                      },
+                      {
+                        "name": "698. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to details the way in which families outside Core Funding, and those with children above senior infants, will benefit from changes to childcare in Budget 2027. [82635/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/698/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "825. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps being taken to support staff retention in early years sector due to the staff retention crisis this sector faces. [84588/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/825/"
+                      },
+                      {
+                        "name": "827. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to confirm that, in the next 3 years, there will be a pay scale put in place for early years educators, similar to that of Special Needs Assistants or other. [84571/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/827/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Childcare Services",
+                "children": [
+                  {
+                    "name": "Thursday, 19 February",
+                    "date_iso": "2026-02-19",
+                    "children": [
+                      {
+                        "name": "547. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if her Department plans to deliver a State-run childcare facility in the Tulla-Kilkishen area of County Clare, given it has a rapidly increasing population and a dearth of facilities at present; and if she will make a statement on the matter. [13957/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-19/547/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 10 November",
+                    "date_iso": "2026-11-10",
+                    "children": [
+                      {
+                        "name": "730. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the measures her Department will take to address the problems faced by a creche (details supplied). [78688/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/730/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "826. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if a childcare facility, such as a crèche, is not in core funding, will ECCE AND NCS be available to the parents of children at these facilities, for example private crèches. [84579/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/826/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Priorities",
+                "children": [
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "1527. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the plans to finalise and enact the Equality (Miscellaneous Provision) Bill 2025 which would be a clear statement of Ireland’s commitment to gender equality; and if she will make a statement on the matter. [19050/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1527/"
+                      },
+                      {
+                        "name": "1528. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if the Equality (Miscellaneous Provision) Bill 2025 will clearly prohibit intersectional discrimination so that older women, disabled women and Traveller and Roma women who have experienced this form of combined discrimination will be protected from discrimination; and if she will make a statement on the matter. [19051/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1528/"
+                      },
+                      {
+                        "name": "1529. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if key areas such as social welfare, social housing, healthcare, and the functions of public bodies that impact on the lives of women (details supplied) will be explicitly covered by equality legislation; and if she will make a statement on the matter. [19052/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1529/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Health Services Staff",
+                "children": [
+                  {
+                    "name": "Tuesday, 17 February",
+                    "date_iso": "2026-02-17",
+                    "children": [
+                      {
+                        "name": "1024. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE senior staff grade physiotherapists based in each CDNT within CHO3 as of 9 February 2026, in tabular form; and if she will make a statement on the matter. [12242/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/1024/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 19 March",
+                    "date_iso": "2026-03-19",
+                    "children": [
+                      {
+                        "name": "400. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE Administrative Staff by grade posts that were filled in each CDNT within CHO3 as of 10 March 2026, in tabular form. [21048/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/400/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Youth Services",
+                "children": [
+                  {
+                    "name": "Wednesday, 4 February",
+                    "date_iso": "2026-02-04",
+                    "children": [
+                      {
+                        "name": "921. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the resources being dedicated to digital media literacy programmes that specifically aim to build resilience among young people against manipulation and coercive ideologies online, particularly for those who may be experiencing social isolation or mental health difficulties; and if she will make a statement on the matter. [8061/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/921/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Mother and Baby Homes",
+                "children": [
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "1551. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to reverse the decision to seal the records relating to the mother and baby homes and release them; to fully investigate and, if necessary, excavate the Angels' Plot burial ground at Sean Ross Abbey to find the remains of babies and young girls currently unaccounted for; to reform the redress scheme so survivors are judged by what was done to them, not by a rigid 180 day cut-off; and if she will make a statement on the matter. [19465/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1551/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Thursday, 30 April",
+                    "date_iso": "2026-04-30",
+                    "children": [
+                      {
+                        "name": "402. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE senior staff grade physiotherapists based in each CDNT within CHO3 as of 9 February 2026, in tabular form; and if she will make a statement on the matter. [31572/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-30/402/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Disabilities Assessments",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "2705. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to expedite an assessment of needs application (details supplied); and if she will make a statement on the matter. [56202/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2705/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Parental Leave",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "2952. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to reform the parental leave system to allow single parents to take the parental leave that two parents would be entitled to and so ensure children of single parents are not disadvantaged, whether as part of budget 2027 or otherwise; and if she will make a statement on the matter. [59778/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2952/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Health Service Executive",
+                "children": [
+                  {
+                    "name": "Tuesday, 29 September",
+                    "date_iso": "2026-09-29",
+                    "children": [
+                      {
+                        "name": "656. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps the HSE are taking to provide additional respite capacity in county Clare. [68654/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/656/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Industrial Relations",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 November",
+                    "date_iso": "2026-11-24",
+                    "children": [
+                      {
+                        "name": "727. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if the Government will formally examine a trade unions (details supplied) proposal for direct State payment of early years educators, including a pathway towards pay parity for level 8 graduates where qualifications and responsibilities are comparable, and examine the recognition of level 8 early learning and care qualifications, including pathways to registration by the Teaching Council; and if her Department has assessed whether the current differences in pay and professional status are objectively justified, particularly in a predominantly female workforce. [83469/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/727/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Health Services Waiting Lists",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "240. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality for an update on where a child (details supplied) currently sits on the waiting lists for speech and language therapy and occupational therapy with the Clare CDNT; the expected timeframe for him to receive his first appointments; and to ensure the parents are kept updated on their child's care. [86249/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/240/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -6571,331 +6976,6 @@
                         "name": "344. Deputy Donna McGettigan asked the Minister for Housing, Local Government and Heritage if he will report on the way in which the projected national shortfall of 500 long-term supported homeless beds will impact Clare County Council; the number of long-term supported accommodation beds currently available within the Clare local authority area; and the estimated deficit in Clare for the coming winter. [78345/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/344/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Children",
-            "children": [
-              {
-                "name": "Disability Services",
-                "children": [
-                  {
-                    "name": "Thursday, 21 May",
-                    "date_iso": "2026-05-21",
-                    "children": [
-                      {
-                        "name": "316. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE psychologist posts filled at the east Clare children's disability network team; and if she will make a statement on the matter. [38608/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-21/316/"
-                      },
-                      {
-                        "name": "317. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE social workers posts filled at the west Clare children's disability network team; and if she will make a statement on the matter. [38609/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-21/317/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 1 October",
-                    "date_iso": "2026-10-01",
-                    "children": [
-                      {
-                        "name": "394. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of people waiting for HSE disability home support in 2025 and to date in 2026, by month, in the East Clare HSE Community Health Network. [69480/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-01/394/"
-                      },
-                      {
-                        "name": "395. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of persons waiting for HSE disability home support in 2025 and 2026, by month, in the West Clare HSE Community Health Network. [69479/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-01/395/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "1576. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE occupational therapists posts by grade filled within West Clare Children's Disability Network Team as of 20 October 2026, in tabular form. [76068/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1576/"
-                      },
-                      {
-                        "name": "1577. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE speech and language therapist posts by grade filled within East Clare Children's Disability Network Team as of 20 October 2026, in tabular form. [76067/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1577/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 20 January",
-                    "date_iso": "2026-01-20",
-                    "children": [
-                      {
-                        "name": "844. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the funding provided in each of the years 2024 and 2025 to CDNTs within CHO3, in tabular form; and if she will make a statement on the matter. [3847/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/844/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 17 February",
-                    "date_iso": "2026-02-17",
-                    "children": [
-                      {
-                        "name": "997. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality when a child (details supplied) will receive the residential care place; and if she will make a statement on the matter. [11649/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/997/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 25 June",
-                    "date_iso": "2026-06-25",
-                    "children": [
-                      {
-                        "name": "401. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the reason a person (details supplied) cannot access respite care, given that they have had no response from their local children's disability network team; and if she will make a statement on the matter. [48474/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-25/401/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "1099. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if she will request the HSE to establish the whereabouts and status of the outstanding CDNT assessment reports concerning a child (details supplied); if a series of matters will be addressed; and if she will make a statement on the matter. [66463/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1099/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Early Childhood Care and Education",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 November",
-                    "date_iso": "2026-11-24",
-                    "children": [
-                      {
-                        "name": "695. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if her Department monitors childcare providers moving in and out of Core Funding; and the safeguards that exist for families affected. [82641/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/695/"
-                      },
-                      {
-                        "name": "696. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if phase 2 of Shaping the Future will make access to NCS and ECCE conditional on a provider’s participation in Core Funding; and, if so, the protection there will be for families and children at services that stay outside Core Funding. [82639/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/696/"
-                      },
-                      {
-                        "name": "697. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps being taken to increase the supply of childcare places in areas with long waiting lists. [82638/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/697/"
-                      },
-                      {
-                        "name": "698. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to details the way in which families outside Core Funding, and those with children above senior infants, will benefit from changes to childcare in Budget 2027. [82635/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/698/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Priorities",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "1527. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the plans to finalise and enact the Equality (Miscellaneous Provision) Bill 2025 which would be a clear statement of Ireland’s commitment to gender equality; and if she will make a statement on the matter. [19050/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1527/"
-                      },
-                      {
-                        "name": "1528. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if the Equality (Miscellaneous Provision) Bill 2025 will clearly prohibit intersectional discrimination so that older women, disabled women and Traveller and Roma women who have experienced this form of combined discrimination will be protected from discrimination; and if she will make a statement on the matter. [19051/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1528/"
-                      },
-                      {
-                        "name": "1529. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if key areas such as social welfare, social housing, healthcare, and the functions of public bodies that impact on the lives of women (details supplied) will be explicitly covered by equality legislation; and if she will make a statement on the matter. [19052/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1529/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Health Services Staff",
-                "children": [
-                  {
-                    "name": "Tuesday, 17 February",
-                    "date_iso": "2026-02-17",
-                    "children": [
-                      {
-                        "name": "1024. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE senior staff grade physiotherapists based in each CDNT within CHO3 as of 9 February 2026, in tabular form; and if she will make a statement on the matter. [12242/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-17/1024/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 19 March",
-                    "date_iso": "2026-03-19",
-                    "children": [
-                      {
-                        "name": "400. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE Administrative Staff by grade posts that were filled in each CDNT within CHO3 as of 10 March 2026, in tabular form. [21048/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/400/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Childcare Services",
-                "children": [
-                  {
-                    "name": "Thursday, 19 February",
-                    "date_iso": "2026-02-19",
-                    "children": [
-                      {
-                        "name": "547. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if her Department plans to deliver a State-run childcare facility in the Tulla-Kilkishen area of County Clare, given it has a rapidly increasing population and a dearth of facilities at present; and if she will make a statement on the matter. [13957/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-19/547/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 10 November",
-                    "date_iso": "2026-11-10",
-                    "children": [
-                      {
-                        "name": "730. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the measures her Department will take to address the problems faced by a creche (details supplied). [78688/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/730/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Youth Services",
-                "children": [
-                  {
-                    "name": "Wednesday, 4 February",
-                    "date_iso": "2026-02-04",
-                    "children": [
-                      {
-                        "name": "921. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the resources being dedicated to digital media literacy programmes that specifically aim to build resilience among young people against manipulation and coercive ideologies online, particularly for those who may be experiencing social isolation or mental health difficulties; and if she will make a statement on the matter. [8061/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/921/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Mother and Baby Homes",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "1551. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to reverse the decision to seal the records relating to the mother and baby homes and release them; to fully investigate and, if necessary, excavate the Angels' Plot burial ground at Sean Ross Abbey to find the remains of babies and young girls currently unaccounted for; to reform the redress scheme so survivors are judged by what was done to them, not by a rigid 180 day cut-off; and if she will make a statement on the matter. [19465/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1551/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Thursday, 30 April",
-                    "date_iso": "2026-04-30",
-                    "children": [
-                      {
-                        "name": "402. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the number of WTE senior staff grade physiotherapists based in each CDNT within CHO3 as of 9 February 2026, in tabular form; and if she will make a statement on the matter. [31572/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-30/402/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Disabilities Assessments",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "2705. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to expedite an assessment of needs application (details supplied); and if she will make a statement on the matter. [56202/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2705/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Parental Leave",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "2952. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to reform the parental leave system to allow single parents to take the parental leave that two parents would be entitled to and so ensure children of single parents are not disadvantaged, whether as part of budget 2027 or otherwise; and if she will make a statement on the matter. [59778/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2952/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Health Service Executive",
-                "children": [
-                  {
-                    "name": "Tuesday, 29 September",
-                    "date_iso": "2026-09-29",
-                    "children": [
-                      {
-                        "name": "656. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps the HSE are taking to provide additional respite capacity in county Clare. [68654/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/656/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Industrial Relations",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 November",
-                    "date_iso": "2026-11-24",
-                    "children": [
-                      {
-                        "name": "727. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if the Government will formally examine a trade unions (details supplied) proposal for direct State payment of early years educators, including a pathway towards pay parity for level 8 graduates where qualifications and responsibilities are comparable, and examine the recognition of level 8 early learning and care qualifications, including pathways to registration by the Teaching Council; and if her Department has assessed whether the current differences in pay and professional status are objectively justified, particularly in a predominantly female workforce. [83469/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/727/"
                       }
                     ]
                   }
@@ -8477,6 +8557,134 @@
             ]
           },
           {
+            "name": "Culture",
+            "children": [
+              {
+                "name": "Sports Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 January",
+                    "date_iso": "2026-01-20",
+                    "children": [
+                      {
+                        "name": "140. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when the sports capital programme will be open again for applications; the other funding streams available for sports facilities, including those in schools; and if he will make a statement on the matter. [4101/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/140/"
+                      },
+                      {
+                        "name": "609. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when the sports capital programme will be open again for applications; to outline any other funding streams available for sports facilities in schools; and if he will make a statement on the matter. [3891/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/609/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 19 May",
+                    "date_iso": "2026-05-19",
+                    "children": [
+                      {
+                        "name": "575. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if he will assist a facility (details supplied) to access the Community Sport Facilities Fund 2026; if he will confirm that registering on the online sports capital register will allow the centre to apply when the formal call opens; and if he will make a statement on the matter. [37146/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/575/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Arts Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 6 October",
+                    "date_iso": "2026-10-06",
+                    "children": [
+                      {
+                        "name": "308. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when applicants for the new basic income for the arts scheme will be notified of whether they have been successful; and when successful applicants can expect to receive their first payments. [69863/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/308/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "999. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when will the remaining successful applicants for the basic income for the arts scheme be notified; the timetable for contacting the remaining approximately 1,250 artists; the number of the first group that have accepted offers; the number of applicants have accepted their places, completed the required paperwork and are due to receive payments; and when will all unsuccessful applicants be informed. [77555/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/999/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "National Security",
+                "children": [
+                  {
+                    "name": "Wednesday, 4 February",
+                    "date_iso": "2026-02-04",
+                    "children": [
+                      {
+                        "name": "614. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if the National Security Analysis Centre has conducted an assessment of the way in which hostile actors might utilise digital profiling and micro-targeting techniques to identify and influence psychologically vulnerable individuals within the State; the inter-departmental plans which exist to counter such hybrid threats. [8062/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/614/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Online Safety",
+                "children": [
+                  {
+                    "name": "Wednesday, 4 February",
+                    "date_iso": "2026-02-04",
+                    "children": [
+                      {
+                        "name": "624. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if the Government plans to introduce legislative measures to increase transparency and auditability of recommendation algorithms used by major online platforms operating in Ireland; and if he will make a statement on the matter. [8060/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/624/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Internet Safety",
+                "children": [
+                  {
+                    "name": "Thursday, 12 February",
+                    "date_iso": "2026-02-12",
+                    "children": [
+                      {
+                        "name": "398. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport the progress of the implementation of the National Counter Disinformation Strategy; the actions taken or planned to improve the digital and media literacy of citizens to counter the potential for radicalisation of individuals online; the initiative or steps Coimisiún na Meán has taken or plans to take; and if he will make a statement on the matter. [11488/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/398/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Pension Provisions",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 March",
+                    "date_iso": "2026-03-03",
+                    "children": [
+                      {
+                        "name": "554. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport to confirm that retired An Post workers are due a pension increase, as this has been agreed but has not yet been delivered; when the increase will be given, if it will be backdated; and if he will make a statement on the matter. [16823/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/554/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Rural",
             "children": [
               {
@@ -8603,123 +8811,6 @@
                         "name": "2372. Deputy Donna McGettigan asked the Minister for Rural and Community Development and the Gaeltacht if he will list all capital projects funded under the Rural Regeneration and Development Fund and the outdoor recreation infrastructure scheme in Clare in 2024, 2025 and to-date in 2026, in tabular form. [76082/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2372/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Culture",
-            "children": [
-              {
-                "name": "Sports Funding",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 January",
-                    "date_iso": "2026-01-20",
-                    "children": [
-                      {
-                        "name": "140. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when the sports capital programme will be open again for applications; the other funding streams available for sports facilities, including those in schools; and if he will make a statement on the matter. [4101/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/140/"
-                      },
-                      {
-                        "name": "609. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when the sports capital programme will be open again for applications; to outline any other funding streams available for sports facilities in schools; and if he will make a statement on the matter. [3891/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-20/609/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 19 May",
-                    "date_iso": "2026-05-19",
-                    "children": [
-                      {
-                        "name": "575. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if he will assist a facility (details supplied) to access the Community Sport Facilities Fund 2026; if he will confirm that registering on the online sports capital register will allow the centre to apply when the formal call opens; and if he will make a statement on the matter. [37146/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-19/575/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "National Security",
-                "children": [
-                  {
-                    "name": "Wednesday, 4 February",
-                    "date_iso": "2026-02-04",
-                    "children": [
-                      {
-                        "name": "614. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if the National Security Analysis Centre has conducted an assessment of the way in which hostile actors might utilise digital profiling and micro-targeting techniques to identify and influence psychologically vulnerable individuals within the State; the inter-departmental plans which exist to counter such hybrid threats. [8062/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/614/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Online Safety",
-                "children": [
-                  {
-                    "name": "Wednesday, 4 February",
-                    "date_iso": "2026-02-04",
-                    "children": [
-                      {
-                        "name": "624. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport if the Government plans to introduce legislative measures to increase transparency and auditability of recommendation algorithms used by major online platforms operating in Ireland; and if he will make a statement on the matter. [8060/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/624/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Internet Safety",
-                "children": [
-                  {
-                    "name": "Thursday, 12 February",
-                    "date_iso": "2026-02-12",
-                    "children": [
-                      {
-                        "name": "398. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport the progress of the implementation of the National Counter Disinformation Strategy; the actions taken or planned to improve the digital and media literacy of citizens to counter the potential for radicalisation of individuals online; the initiative or steps Coimisiún na Meán has taken or plans to take; and if he will make a statement on the matter. [11488/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/398/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Pension Provisions",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 March",
-                    "date_iso": "2026-03-03",
-                    "children": [
-                      {
-                        "name": "554. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport to confirm that retired An Post workers are due a pension increase, as this has been agreed but has not yet been delivered; when the increase will be given, if it will be backdated; and if he will make a statement on the matter. [16823/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/554/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Arts Funding",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "999. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when will the remaining successful applicants for the basic income for the arts scheme be notified; the timetable for contacting the remaining approximately 1,250 artists; the number of the first group that have accepted offers; the number of applicants have accepted their places, completed the required paperwork and are due to receive payments; and when will all unsuccessful applicants be informed. [77555/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/999/"
                       }
                     ]
                   }
@@ -13658,6 +13749,15 @@
         },
         {
           "date_iso": "2026-10-06",
+          "questionNumber": 308,
+          "department": "Culture",
+          "heading": "Arts Funding",
+          "question": "308. Deputy Donna McGettigan asked the Minister for Culture, Communications and Sport when applicants for the new basic income for the arts scheme will be notified of whether they have been successful; and when successful applicants can expect to receive their first payments. [69863/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/308/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-10-06",
           "questionNumber": 494,
           "department": "Agriculture",
           "heading": "Wildlife Regulations",
@@ -14747,6 +14847,33 @@
         },
         {
           "date_iso": "2026-12-01",
+          "questionNumber": 825,
+          "department": "Children",
+          "heading": "Early Childhood Care and Education",
+          "question": "825. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality the steps being taken to support staff retention in early years sector due to the staff retention crisis this sector faces. [84588/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/825/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 826,
+          "department": "Children",
+          "heading": "Childcare Services",
+          "question": "826. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality if a childcare facility, such as a crèche, is not in core funding, will ECCE AND NCS be available to the parents of children at these facilities, for example private crèches. [84579/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/826/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 827,
+          "department": "Children",
+          "heading": "Early Childhood Care and Education",
+          "question": "827. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality to confirm that, in the next 3 years, there will be a pay scale put in place for early years educators, similar to that of Special Needs Assistants or other. [84571/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/827/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
           "questionNumber": 1127,
           "department": "Health",
           "heading": "Hospital Waiting Lists",
@@ -14788,6 +14915,33 @@
           "heading": "Health Strategies",
           "question": "1148. Deputy Donna McGettigan asked the Minister for Health whether the proposal submitted in October 2025 requesting HIQA to include a health technology assessment (HTA) of continuous glucose monitoring for patients with insulin-dependent diabetes in its workplan includes women diagnosed with gestational diabetes; and if not, whether she will ask the HSE to include these groups; the number of women with gestational diabetes annually, if known. [85419/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1148/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 240,
+          "department": "Children",
+          "heading": "Health Services Waiting Lists",
+          "question": "240. Deputy Donna McGettigan asked the Minister for Children, Disability and Equality for an update on where a child (details supplied) currently sits on the waiting lists for speech and language therapy and occupational therapy with the Clare CDNT; the expected timeframe for him to receive his first appointments; and to ensure the parents are kept updated on their child's care. [86249/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/240/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 379,
+          "department": "Health",
+          "heading": "Substance Misuse",
+          "question": "379. Deputy Donna McGettigan asked the Minister for Health the main reasons people are refused admission to addiction rehabilitation services; the number currently waiting for rehabilitation treatment, by county in tabular form; the research her Department has on what happens to people who are refused entry or cannot afford treatment; the further funding her Department will allocate to increase the number of rehabilitation places; the reason this has not been done to date; and the plans in place to make rehabilitation accessible to everyone who needs and wants it. [86309/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/379/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 381,
+          "department": "Health",
+          "heading": "Hospital Appointments Status",
+          "question": "381. Deputy Donna McGettigan asked the Minister for Health to ensure a person (details supplied) can receive the treatment they need and have been approved for as a matter of urgency; and that all necessary resources are made available to ensure that happens. [86319/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/381/",
           "questionType": "written"
         }
       ]

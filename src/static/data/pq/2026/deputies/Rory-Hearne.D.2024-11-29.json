@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Rory-Hearne.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 230,
+      "count": 237,
       "headingOptions": [
         "An Garda Síochána",
         "An Ghaeltacht",
@@ -45,9 +45,11 @@
         "General Practitioner Services",
         "Health Service Executive",
         "Health Services",
+        "Health Services Staff",
         "Home Care Packages",
         "Homeless Accommodation",
         "Homeless Persons Supports",
+        "Hospital Admissions",
         "Hospital Appointments Status",
         "Hospital Procedures",
         "Hospital Services",
@@ -226,6 +228,10 @@
             "name": "Health",
             "children": [
               {
+                "name": "Hospital Staff",
+                "value": 5
+              },
+              {
                 "name": "Medicinal Products",
                 "value": 3
               },
@@ -235,10 +241,6 @@
               },
               {
                 "name": "Hospital Services",
-                "value": 2
-              },
-              {
-                "name": "Hospital Staff",
                 "value": 2
               },
               {
@@ -275,6 +277,18 @@
               },
               {
                 "name": "Health Services",
+                "value": 1
+              },
+              {
+                "name": "Hospital Admissions",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Health Services Staff",
                 "value": 1
               }
             ]
@@ -405,6 +419,27 @@
             ]
           },
           {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Irish Language",
+                "value": 3
+              },
+              {
+                "name": "Gaeltacht Policy",
+                "value": 2
+              },
+              {
+                "name": "An Ghaeltacht",
+                "value": 1
+              },
+              {
+                "name": "Legislative Measures",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Further and Higher Education",
             "children": [
               {
@@ -425,23 +460,6 @@
               },
               {
                 "name": "Construction Industry",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Rural",
-            "children": [
-              {
-                "name": "Irish Language",
-                "value": 3
-              },
-              {
-                "name": "Gaeltacht Policy",
-                "value": 2
-              },
-              {
-                "name": "An Ghaeltacht",
                 "value": 1
               }
             ]
@@ -1800,6 +1818,54 @@
             "name": "Health",
             "children": [
               {
+                "name": "Hospital Staff",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "247. Deputy Rory Hearne asked the Minister for Health the number of vacant posts in Beaumont Hospital, by grade, in tabular form. [85817/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/247/"
+                      },
+                      {
+                        "name": "257. Deputy Rory Hearne asked the Minister for Health the number of graduate nurses currently working at Beaumont Hospital; and the number of graduate nurses, if any, currently awaiting finalised employment contracts following an offer of employment. [85822/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/257/"
+                      },
+                      {
+                        "name": "263. Deputy Rory Hearne asked the Minister for Health the number of vacant posts in Beaumont Hospital in each of the years 2022-2025, by grade, in tabular form. [85839/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/263/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "2819. Deputy Rory Hearne asked the Minister for Health the current staffing levels at the Rotunda Hospital, broken down by category including nursing, midwifery, and consultancy posts, by year from 2024 to date; the number of vacancies by category, by year from 2024 to date, in tabular form; and if she will make a statement on the matter. [24389/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/2819/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "4090. Deputy Rory Hearne asked the Minister for Health the number of unfilled consultant, SPR, Reg and SHO posts in a hospital (details supplied); and if she will make a statement on the matter. [59194/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/4090/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Medicinal Products",
                 "children": [
                   {
@@ -1874,33 +1940,6 @@
                         "name": "780. Deputy Rory Hearne asked the Minister for Health to respond to matters raised regarding a medical procedure for a person (details supplied) in Dublin 9. [68589/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/780/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Hospital Staff",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "2819. Deputy Rory Hearne asked the Minister for Health the current staffing levels at the Rotunda Hospital, broken down by category including nursing, midwifery, and consultancy posts, by year from 2024 to date; the number of vacancies by category, by year from 2024 to date, in tabular form; and if she will make a statement on the matter. [24389/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/2819/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "4090. Deputy Rory Hearne asked the Minister for Health the number of unfilled consultant, SPR, Reg and SHO posts in a hospital (details supplied); and if she will make a statement on the matter. [59194/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/4090/"
                       }
                     ]
                   }
@@ -2055,6 +2094,54 @@
                         "name": "417. Deputy Rory Hearne asked the Minister for Health if she will respond to matters outlined regarding health supports and interventions for a child in Dublin 9 (details supplied); to provide an update on the timeline for provision of these supports to the child; and the steps being taken to address the delays in these supports being provided to the child. [74976/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/417/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Hospital Admissions",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "296. Deputy Rory Hearne asked the Minister for Health the current average waiting time at Beaumont Hospital's emergency department between when a patient registers at reception and is triaged; and the current waiting time between when a patient is triaged and is seen by a doctor in each of the years 2024 to 2025 and to date in 2026, in tabular form. [85872/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/296/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "305. Deputy Rory Hearne asked the Minister for Health the number of emergency department attendances at Beaumont Hospital; and the number of patients arriving by ambulance, where recorded, in each of the years from 2022 to 2025 and to date in 2026, in tabular form. [85865/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/305/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Health Services Staff",
+                "children": [
+                  {
+                    "name": "Wednesday, 2 December",
+                    "date_iso": "2026-12-02",
+                    "children": [
+                      {
+                        "name": "312. Deputy Rory Hearne asked the Minister for Health the number of staff assigned to Beaumont Hospital's emergency department in each of the years 2022 to date in 2026, by grade, in tabular form. [85851/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/312/"
                       }
                     ]
                   }
@@ -2656,6 +2743,96 @@
             ]
           },
           {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Irish Language",
+                "children": [
+                  {
+                    "name": "Thursday, 26 March",
+                    "date_iso": "2026-03-26",
+                    "children": [
+                      {
+                        "name": "37. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht his plans to ensure the accessibility of the Irish language and Irish classes, particularly for those who want to learn but may not have the means for a private course; and if he will make a statement on the matter. [23007/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/37/"
+                      },
+                      {
+                        "name": "65. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht in light of a report (details supplied) noting the surge of interest in Irish language courses, the measures his Department are taking to ensure the Irish language will be increasingly visible, usable and valued in the coming years; and if he will make a statement on the matter. [23006/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/65/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "117. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline current and planned funding for Irish language and Gaeltacht schemes through his Department. [85346/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/117/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Gaeltacht Policy",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "81. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline his recent engagements with the Minister for Housing, Local Government and Heritage, and Irish language bodies and advocacy groups regarding the Gaeltacht and Irish-language-specific guidelines in the Draft Sustainable Rural and Gaeltacht Housing National Planning Statement. [85760/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/81/"
+                      },
+                      {
+                        "name": "132. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to provide an update on any funding and resourcing being made available for Údarás na Gaeltachta to provide housing in the Gaeltacht. [85310/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/132/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "An Ghaeltacht",
+                "children": [
+                  {
+                    "name": "Thursday, 5 February",
+                    "date_iso": "2026-02-05",
+                    "children": [
+                      {
+                        "name": "4. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline the way in which he is supporting Údarás na Gealtachta to address an ghéarchéim tithíochta sna ceantair Ghaeltachta; and whether he intends to use his powers as Minister for the Gaeltacht, under section 9(a) of the Housing (Gaeltacht) (Amendment) Act 2001, to devise and implement housing schemes in order to support Irish speakers to build, buy or renovate houses in Irish-speaking parts of the Gaeltacht. [9039/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/4/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Legislative Measures",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "1252. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht when the public consultation on the draft Language Standards under the Official Languages Act 2003 will commence. [85761/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1252/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Further and Higher Education",
             "children": [
               {
@@ -2738,80 +2915,6 @@
                         "name": "139. Deputy Rory Hearne asked the Minister for Further and Higher Education, Research, Innovation and Science to detail his Department’s plans to address construction labour force shortfalls and the impact that will have on housing delivery; if he will consider a State construction company to increase to build public construction capacity to ensure Ireland has the workers needed to directly deliver affordable housing, attract skilled labour home from abroad and an expand of the use of modern methods of construction; and if he will make a statement on the matter. [37933/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-07-02/139/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Rural",
-            "children": [
-              {
-                "name": "Irish Language",
-                "children": [
-                  {
-                    "name": "Thursday, 26 March",
-                    "date_iso": "2026-03-26",
-                    "children": [
-                      {
-                        "name": "37. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht his plans to ensure the accessibility of the Irish language and Irish classes, particularly for those who want to learn but may not have the means for a private course; and if he will make a statement on the matter. [23007/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/37/"
-                      },
-                      {
-                        "name": "65. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht in light of a report (details supplied) noting the surge of interest in Irish language courses, the measures his Department are taking to ensure the Irish language will be increasingly visible, usable and valued in the coming years; and if he will make a statement on the matter. [23006/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/65/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "117. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline current and planned funding for Irish language and Gaeltacht schemes through his Department. [85346/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/117/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Gaeltacht Policy",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "81. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline his recent engagements with the Minister for Housing, Local Government and Heritage, and Irish language bodies and advocacy groups regarding the Gaeltacht and Irish-language-specific guidelines in the Draft Sustainable Rural and Gaeltacht Housing National Planning Statement. [85760/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/81/"
-                      },
-                      {
-                        "name": "132. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to provide an update on any funding and resourcing being made available for Údarás na Gaeltachta to provide housing in the Gaeltacht. [85310/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/132/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "An Ghaeltacht",
-                "children": [
-                  {
-                    "name": "Thursday, 5 February",
-                    "date_iso": "2026-02-05",
-                    "children": [
-                      {
-                        "name": "4. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht to outline the way in which he is supporting Údarás na Gealtachta to address an ghéarchéim tithíochta sna ceantair Ghaeltachta; and whether he intends to use his powers as Minister for the Gaeltacht, under section 9(a) of the Housing (Gaeltacht) (Amendment) Act 2001, to devise and implement housing schemes in order to support Irish speakers to build, buy or renovate houses in Irish-speaking parts of the Gaeltacht. [9039/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-05/4/"
                       }
                     ]
                   }
@@ -5053,6 +5156,69 @@
           "heading": "Legislative Measures",
           "question": "761. Deputy Rory Hearne asked the Minister for Justice, Home Affairs and Migration in respect of the Garda Síochána (Recording Devices) Bill 2022, to provide a progress report on the legislation's aim of enabling An Garda Síochána to access third party CCTV on a live-feed basis. [85777/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/761/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-01",
+          "questionNumber": 1252,
+          "department": "Rural",
+          "heading": "Legislative Measures",
+          "question": "1252. Deputy Rory Hearne asked the Minister for Rural and Community Development and the Gaeltacht when the public consultation on the draft Language Standards under the Official Languages Act 2003 will commence. [85761/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1252/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 247,
+          "department": "Health",
+          "heading": "Hospital Staff",
+          "question": "247. Deputy Rory Hearne asked the Minister for Health the number of vacant posts in Beaumont Hospital, by grade, in tabular form. [85817/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/247/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 257,
+          "department": "Health",
+          "heading": "Hospital Staff",
+          "question": "257. Deputy Rory Hearne asked the Minister for Health the number of graduate nurses currently working at Beaumont Hospital; and the number of graduate nurses, if any, currently awaiting finalised employment contracts following an offer of employment. [85822/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/257/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 263,
+          "department": "Health",
+          "heading": "Hospital Staff",
+          "question": "263. Deputy Rory Hearne asked the Minister for Health the number of vacant posts in Beaumont Hospital in each of the years 2022-2025, by grade, in tabular form. [85839/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/263/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 296,
+          "department": "Health",
+          "heading": "Hospital Admissions",
+          "question": "296. Deputy Rory Hearne asked the Minister for Health the current average waiting time at Beaumont Hospital's emergency department between when a patient registers at reception and is triaged; and the current waiting time between when a patient is triaged and is seen by a doctor in each of the years 2024 to 2025 and to date in 2026, in tabular form. [85872/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/296/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 305,
+          "department": "Health",
+          "heading": "Departmental Data",
+          "question": "305. Deputy Rory Hearne asked the Minister for Health the number of emergency department attendances at Beaumont Hospital; and the number of patients arriving by ambulance, where recorded, in each of the years from 2022 to 2025 and to date in 2026, in tabular form. [85865/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/305/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-02",
+          "questionNumber": 312,
+          "department": "Health",
+          "heading": "Health Services Staff",
+          "question": "312. Deputy Rory Hearne asked the Minister for Health the number of staff assigned to Beaumont Hospital's emergency department in each of the years 2022 to date in 2026, by grade, in tabular form. [85851/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/312/",
           "questionType": "written"
         }
       ]
