@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Donna-McGettigan.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 679,
+      "count": 707,
       "headingOptions": [
         "Air Navigation Orders",
         "Air Services",
@@ -35,6 +35,7 @@
         "Community Care",
         "Community Development Projects",
         "Consular Services",
+        "Cross-Border Co-operation",
         "Data Centres",
         "Defective Building Materials",
         "Defence Forces",
@@ -82,6 +83,7 @@
         "EU Agreements",
         "EU Presidency",
         "European Union",
+        "Family Reunification",
         "Film Industry",
         "Fire Safety",
         "Fire Service",
@@ -132,6 +134,7 @@
         "Medical Records",
         "Medicinal Products",
         "Mental Health Services",
+        "Middle East",
         "Military Aircraft",
         "Mining Industry",
         "Ministerial Communications",
@@ -139,6 +142,7 @@
         "Mother and Baby Homes",
         "National Security",
         "National Treasury Management Agency",
+        "Nursing Homes",
         "Office of Government Procurement",
         "Office of Public Works",
         "Official Engagements",
@@ -452,6 +456,10 @@
                 "value": 3
               },
               {
+                "name": "Departmental Policies",
+                "value": 3
+              },
+              {
                 "name": "Homeless Persons Supports",
                 "value": 2
               },
@@ -532,10 +540,6 @@
                 "value": 1
               },
               {
-                "name": "Departmental Policies",
-                "value": 1
-              },
-              {
                 "name": "Legislative Measures",
                 "value": 1
               },
@@ -549,6 +553,10 @@
               },
               {
                 "name": "Substance Misuse",
+                "value": 1
+              },
+              {
+                "name": "Nursing Homes",
                 "value": 1
               }
             ]
@@ -627,22 +635,26 @@
               },
               {
                 "name": "School Funding",
-                "value": 4
+                "value": 5
               },
               {
                 "name": "School Transport",
                 "value": 4
               },
               {
-                "name": "Educational Disadvantage",
-                "value": 2
+                "name": "Education Policy",
+                "value": 4
               },
               {
                 "name": "School Staff",
-                "value": 2
+                "value": 3
               },
               {
-                "name": "Education Policy",
+                "name": "Online Safety",
+                "value": 3
+              },
+              {
+                "name": "Educational Disadvantage",
                 "value": 2
               },
               {
@@ -838,6 +850,59 @@
             ]
           },
           {
+            "name": "Climate",
+            "children": [
+              {
+                "name": "Litter Pollution",
+                "value": 15
+              },
+              {
+                "name": "Data Centres",
+                "value": 4
+              },
+              {
+                "name": "Energy Policy",
+                "value": 2
+              },
+              {
+                "name": "Departmental Policies",
+                "value": 2
+              },
+              {
+                "name": "Electricity Grid",
+                "value": 1
+              },
+              {
+                "name": "Energy Conservation",
+                "value": 1
+              },
+              {
+                "name": "Energy Infrastructure",
+                "value": 1
+              },
+              {
+                "name": "Departmental Websites",
+                "value": 1
+              },
+              {
+                "name": "Climate Action Plan",
+                "value": 1
+              },
+              {
+                "name": "Illegal Dumping",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Mining Industry",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -956,58 +1021,17 @@
               {
                 "name": "Passport Services",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Climate",
-            "children": [
-              {
-                "name": "Litter Pollution",
-                "value": 5
               },
               {
-                "name": "Data Centres",
-                "value": 4
-              },
-              {
-                "name": "Energy Policy",
-                "value": 2
-              },
-              {
-                "name": "Departmental Policies",
-                "value": 2
-              },
-              {
-                "name": "Electricity Grid",
+                "name": "Family Reunification",
                 "value": 1
               },
               {
-                "name": "Energy Conservation",
+                "name": "EU Presidency",
                 "value": 1
               },
               {
-                "name": "Energy Infrastructure",
-                "value": 1
-              },
-              {
-                "name": "Departmental Websites",
-                "value": 1
-              },
-              {
-                "name": "Climate Action Plan",
-                "value": 1
-              },
-              {
-                "name": "Illegal Dumping",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Mining Industry",
+                "name": "Middle East",
                 "value": 1
               }
             ]
@@ -1018,6 +1042,10 @@
               {
                 "name": "Office of Public Works",
                 "value": 10
+              },
+              {
+                "name": "Departmental Contracts",
+                "value": 4
               },
               {
                 "name": "Flood Relief Schemes",
@@ -1293,6 +1321,15 @@
               {
                 "name": "Defence Forces",
                 "value": 4
+              }
+            ]
+          },
+          {
+            "name": "Taoiseach",
+            "children": [
+              {
+                "name": "Cross-Border Co-operation",
+                "value": 1
               }
             ]
           }
@@ -4197,6 +4234,38 @@
                 ]
               },
               {
+                "name": "Departmental Policies",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "875. Deputy Donna McGettigan asked the Minister for Health whether she accepts that the statutory registration and regulatory frameworks governing nursing homes, residential disability services and approved mental health centres have established important mechanisms for independent oversight, clinical governance, accountability, safeguarding and enforcement; whether her Department has undertaken a comparative assessment of the effectiveness of these regulatory frameworks against the existing system of monitoring and inspection of acute hospitals; and whether she will prioritise the introduction of a mandatory statutory licensing system for all public and private acute hospitals and the anticipated timeframe for the introduction and enactment of this legislation. [87568/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/875/"
+                      },
+                      {
+                        "name": "877. Deputy Donna McGettigan asked the Minister for Health if she considers it appropriate that nursing homes and residential disability services are subject to legally enforceable registration conditions governing their operational capacity, accommodation, staffing and fire safety, while acute hospitals are not subject to an equivalent statutory licensing framework; whether her Department has assessed the patient safety implications of accommodating patients on corridors and in areas not ordinarily designated for inpatient care; whether she will introduce a statutory mechanism through which an independent regulator can require hospital management to address persistent non-compliance with patient safety standards; and whether she accepts that independent inspection without corresponding enforcement powers limits regulatory accountability. [87563/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/877/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 8 October",
+                    "date_iso": "2026-10-08",
+                    "children": [
+                      {
+                        "name": "289. Deputy Donna McGettigan asked the Minister for Health the assessment procedures that must be followed before a vulnerable adult can be placed in independent living; whether the company which owns the living facility can carry out the assessment and if this is a potential conflict of interest; the input sought from the persons family; to state whether these procedures were followed in the case of a person (details supplied); and if she will ensure that the family are liaised with and their concerns addressed. [71104/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/289/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Homeless Persons Supports",
                 "children": [
                   {
@@ -4555,22 +4624,6 @@
                 ]
               },
               {
-                "name": "Departmental Policies",
-                "children": [
-                  {
-                    "name": "Thursday, 8 October",
-                    "date_iso": "2026-10-08",
-                    "children": [
-                      {
-                        "name": "289. Deputy Donna McGettigan asked the Minister for Health the assessment procedures that must be followed before a vulnerable adult can be placed in independent living; whether the company which owns the living facility can carry out the assessment and if this is a potential conflict of interest; the input sought from the persons family; to state whether these procedures were followed in the case of a person (details supplied); and if she will ensure that the family are liaised with and their concerns addressed. [71104/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/289/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Legislative Measures",
                 "children": [
                   {
@@ -4629,6 +4682,22 @@
                         "name": "379. Deputy Donna McGettigan asked the Minister for Health the main reasons people are refused admission to addiction rehabilitation services; the number currently waiting for rehabilitation treatment, by county in tabular form; the research her Department has on what happens to people who are refused entry or cannot afford treatment; the further funding her Department will allocate to increase the number of rehabilitation places; the reason this has not been done to date; and the plans in place to make rehabilitation accessible to everyone who needs and wants it. [86309/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/379/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Nursing Homes",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "876. Deputy Donna McGettigan asked the Minister for Health the number of written representations received by the Minister of State with responsibility for older people from The Alliance - Supporting Nursing Homes, an organisation representing front-line nursing home professionals and providers, since her appointment; and whether she will commit to providing substantive written responses to all outstanding correspondence. [87565/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/876/"
                       }
                     ]
                   }
@@ -5420,6 +5489,17 @@
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/137/"
                       }
                     ]
+                  },
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "374. Deputy Donna McGettigan asked the Minister for Education and Youth the amount her Department has spent in each year since 13 June 2025 on mobile phone storage grants for schools and training pupils to use smartphones to understand the way in which these devices are designed to collect real-world data (details supplied). [86863/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/374/"
+                      }
+                    ]
                   }
                 ]
               },
@@ -5467,27 +5547,43 @@
                 ]
               },
               {
-                "name": "Educational Disadvantage",
+                "name": "Education Policy",
                 "children": [
                   {
-                    "name": "Tuesday, 3 March",
-                    "date_iso": "2026-03-03",
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
                     "children": [
                       {
-                        "name": "423. Deputy Donna McGettigan asked the Minister for Education and Youth if the new DEIS+ scheme is being developed under her Department's Education Plan 2025 as promised by the previous Minister; if implementation is still due to start in September 2026; when detailed criteria, the application process and the required documentation will be published; and if she will make a statement on the matter. [16369/26]",
+                        "name": "372. Deputy Donna McGettigan asked the Minister for Education and Youth the measures her Department plans to implement in Irish schools following the EU Council conclusions on STEM education and training approved on 19 November 2026 under Ireland’s EU Presidency; the timetable for same; and the measures that will support pupils in collecting or analysing real-world data using digital tools. [86865/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/423/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/372/"
+                      },
+                      {
+                        "name": "373. Deputy Donna McGettigan asked the Minister for Education and Youth further to Parliamentary Question No. 1141 of 7 September 2026, to clarify if there is an update to whether a successor to the STEM Education Policy Statement 2017–2026 will include digital fieldwork and citizen-generated data. [86864/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/373/"
                       }
                     ]
                   },
                   {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
+                    "name": "Tuesday, 28 April",
+                    "date_iso": "2026-04-28",
                     "children": [
                       {
-                        "name": "783. Deputy Donna McGettigan asked the Minister for Education and Youth to engage with a school (details supplied) which has specific needs in excess of those covered under the Deis Plus band; to advise them on the additional measures which can be put in place or availed of to address their serious issues; and if she will make a statement on the matter. [19468/26]",
+                        "name": "517. Deputy Donna McGettigan asked the Minister for Education and Youth to address all of the serious concerns expressed by a person (details supplied) regarding the introduction of inclusion classes, with particular focus on the recommendations to pause implementation, explain the rationale for the changes and to outline the criteria for placement; and if she will make a statement on the matter. [29580/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/783/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-28/517/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 15 October",
+                    "date_iso": "2026-10-15",
+                    "children": [
+                      {
+                        "name": "435. Deputy Donna McGettigan asked the Minister for Education and Youth to list those countries in the OECD which have school principals who also teach classes and those which have principals who only work as administrators; the reason this State has teacher principals; and if she will consider introducing administrator principals. [73259/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/435/"
                       }
                     ]
                   }
@@ -5517,31 +5613,68 @@
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-04-21/476/"
                       }
                     ]
+                  },
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "472. Deputy Donna McGettigan asked the Minister for Education and Youth to address a school secretaries and school caretaker issue (details supplied). [87450/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/472/"
+                      }
+                    ]
                   }
                 ]
               },
               {
-                "name": "Education Policy",
+                "name": "Online Safety",
                 "children": [
                   {
-                    "name": "Tuesday, 28 April",
-                    "date_iso": "2026-04-28",
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
                     "children": [
                       {
-                        "name": "517. Deputy Donna McGettigan asked the Minister for Education and Youth to address all of the serious concerns expressed by a person (details supplied) regarding the introduction of inclusion classes, with particular focus on the recommendations to pause implementation, explain the rationale for the changes and to outline the criteria for placement; and if she will make a statement on the matter. [29580/26]",
+                        "name": "370. Deputy Donna McGettigan asked the Minister for Education and Youth whether the Government has designated a lead Minister responsible for ensuring the public is taught what data their smartphones and apps collect and share; if so, the name of the Minister and Department; the basis for the designation; and if not, to confirm that no lead Minister has been designated. [86867/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-28/517/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/370/"
+                      },
+                      {
+                        "name": "371. Deputy Donna McGettigan asked the Minister for Education and Youth which specific training programme she recommends for parents who wish to give their child their first device; the programme’s name, provider and access link; and if not, to confirm that she recommends no such programme. [86866/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/371/"
+                      },
+                      {
+                        "name": "375. Deputy Donna McGettigan asked the Minister for Education and Youth which activities supported by her Department during Ireland’s EU Presidency from 1 July to 31 December 2026 trained pupils or young people to use smartphones or other digital tools to collect or analyse real-world data for research; the number trained; and amount spent for each activity or confirm that none was delivered. [86862/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/375/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Educational Disadvantage",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 March",
+                    "date_iso": "2026-03-03",
+                    "children": [
+                      {
+                        "name": "423. Deputy Donna McGettigan asked the Minister for Education and Youth if the new DEIS+ scheme is being developed under her Department's Education Plan 2025 as promised by the previous Minister; if implementation is still due to start in September 2026; when detailed criteria, the application process and the required documentation will be published; and if she will make a statement on the matter. [16369/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/423/"
                       }
                     ]
                   },
                   {
-                    "name": "Thursday, 15 October",
-                    "date_iso": "2026-10-15",
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
                     "children": [
                       {
-                        "name": "435. Deputy Donna McGettigan asked the Minister for Education and Youth to list those countries in the OECD which have school principals who also teach classes and those which have principals who only work as administrators; the reason this State has teacher principals; and if she will consider introducing administrator principals. [73259/26]",
+                        "name": "783. Deputy Donna McGettigan asked the Minister for Education and Youth to engage with a school (details supplied) which has specific needs in excess of those covered under the Deis Plus band; to advise them on the additional measures which can be put in place or availed of to address their serious issues; and if she will make a statement on the matter. [19468/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/435/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/783/"
                       }
                     ]
                   }
@@ -6693,6 +6826,322 @@
             ]
           },
           {
+            "name": "Climate",
+            "children": [
+              {
+                "name": "Litter Pollution",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "118. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether litter or plastic pollution monitoring was discussed at any EU Council meeting or working party chaired by Ireland during its 2026 EU Presidency, and to identify the meeting, date and document reference for any national litter pollution monitoring system results presented. [86861/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/118/"
+                      },
+                      {
+                        "name": "119. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the litter monitoring and innovation activities his Department delivered as part of Ireland’s Presidency of the Council of the European Union from 1 July to 31 December 2026, which involved members of the public collecting data; and for each such activity to give the number of public contributors and a link to any published dataset, or to confirm that no action was taken. [86860/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/119/"
+                      },
+                      {
+                        "name": "120. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether his Department received a request arising from the Taoiseach’s undertaking in the Dáil on 10 June 2026 to seek a re-examination of cigarette litter outside State institutions; if so, when it received the request; and the action that followed, or to confirm that none was received. [86859/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/120/"
+                      },
+                      {
+                        "name": "121. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 105 of 1 July 2026, whether the 2023 National Litter Pollution Monitoring System manual is still in use and where updates are published; and where the public can download or request completed records for both survey types, with the years covered, file format and reuse licence (details supplied). [86858/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/121/"
+                      },
+                      {
+                        "name": "122. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether the contract award by his Department for the National Litter Pollution Monitoring System and its schedules (details supplied) require coordinates for each survey, photos linked to each survey, and publication of completed survey records in machine-readable form under an open licence. [86857/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/122/"
+                      },
+                      {
+                        "name": "123. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether his Department holds any assessment made since 1 January 2015 by his Department or the Litter Monitoring Body of using observations from the public in the National Litter Pollution Monitoring System, for example the open data produced by 100s of Irish citizens who have actively submitted data to OpenLitterMap, which includes dozens of TidyTowns groups; and to provide the date, author, findings and reference or link for each assessment or confirm that no assessment has been undertaken. [86856/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/123/"
+                      },
+                      {
+                        "name": "124. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question Nos 115 and 116 of 7 September 2026, whether he plans to pilot or use citizen science litter observations collected by the public in national monitoring; if so, the timeframe for that work to start; and whether existing Irish open-source platforms can be assessed (details supplied), or to confirm that no pilot or use is planned. [86855/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/124/"
+                      },
+                      {
+                        "name": "125. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 107 of 1 July 2026, to clarify whether the National Litter Pollution Monitoring System records the brands and the producers of littered items; and, for each field recorded, to give the five most frequently recorded brands or producers and their item counts for the latest completed survey year, or confirm if such data is not collected. [86854/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/125/"
+                      },
+                      {
+                        "name": "126. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment in respect of Article 8(3) of the Single-Use Plastics Directive, to provide details of the amount charged for litter clean-up under the Irish scheme for tobacco products with plastic filters, the amount received and when, and the data and method used to calculate the charge for each year from 2023 to date in 2026 (details supplied). [86853/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/126/"
+                      },
+                      {
+                        "name": "127. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 114 of 7 September 2026, whether he will commission an evaluation of the sampling, survey and scoring methods used in the National Litter Pollution Monitoring System by a body independent of his Department, participating local authorities and the contracted Litter Monitoring Body; and to provide the timetable if he will do so, or the reason if he will not. [86852/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/127/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "114. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 115 of 28 July 2026, whether the sampling, survey and scoring methodology of the National Litter Pollution Monitoring System has been evaluated since 2015 by a body independent of his Department, participating local authorities and the contracted litter monitoring body (details supplied); for each such evaluation, the date, evaluator, terms of reference, principal findings and publication location; if no such independent evaluation has been completed, if he will confirm that position; and if he will make a statement on the matter. [60688/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/114/"
+                      },
+                      {
+                        "name": "115. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to list each project funded or operated by his Department since 2015 in which members of the public participated directly in structured litter monitoring or scientific knowledge production (details supplied); the operator, expenditure, participant number, resulting dataset or research output and publication location, in tabular form; if there were no such projects, to confirm that position; if the Department cannot determine whether such projects existed, the records and bodies consulted in preparing previous replies and to confirm that position; and if he will make a statement on the matter. [60689/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/115/"
+                      },
+                      {
+                        "name": "148. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each documented quality-assurance, inter-rater reliability, data-validation and audit procedure currently applied to the National Litter Pollution Monitoring System; the body responsible for each; its frequency; the number of surveys audited and non-conformities identified in each year from 2021 to 2025; and where the applicable protocol and audit results are published; and if he will make a statement on the matter. [60440/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/148/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "115. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether the sampling, survey and scoring methodologies of the national litter pollution monitoring system have been evaluated by a body independent of his Department, participating local authorities and the contracted litter monitoring body; if so, the date, body, scope, principal findings and publication location of each such evaluation completed since 2015; and the internal quality-assurance and audit procedures currently applied to the NLPMS; and if he will make a statement on the matter. [54819/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/115/"
+                      },
+                      {
+                        "name": "116. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each project funded or operated by his Department since 2015 through which members of the public participated directly in structured litter monitoring or research, as distinct from awareness, complaint reporting, clean-up or consultation; the operator, funding, participation activity, participant number, resulting dataset or research output; whether participation remains open for each project; and if he will make a statement on the matter. [54820/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/116/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Data Centres",
+                "children": [
+                  {
+                    "name": "Thursday, 16 April",
+                    "date_iso": "2026-04-16",
+                    "children": [
+                      {
+                        "name": "167. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the specific methods and departmental protocols used to measure and verify data centre water consumption from both public and private sources across relevant catchments; and if he will make a statement on the matter. [27782/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/167/"
+                      },
+                      {
+                        "name": "168. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the legislative requirements or Departmental regulations that mandate data centre operators to report their water consumption from either private wells or the national supply; and if he will make a statement on the matter. [27783/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/168/"
+                      },
+                      {
+                        "name": "169. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the number of operational data centres using 'dry cooling' methods; the recorded number of days annually that each such facility reverted to water-based cooling; and if he will make a statement on the matter. [27786/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/169/"
+                      },
+                      {
+                        "name": "170. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if his Department maintains a national database or specific inventory of the quantity of waste heat currently recovered from data centres in Ireland; if not, the specific scientific or empirical data used to inform the Large Energy User Action Plan (LEAP) published in January 2026; and if he will make a statement on the matter. [27791/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/170/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Energy Policy",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "244. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the provisions in place to protect power supplies to homes and other businesses when there is excess power demand, potentially caused by data-centres; and if he will make a statement on the matter. [5453/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/244/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "247. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to provide an update on the commitment in the programme for Government to \"Explore ways to use surplus renewable energy to help reduce energy poverty, ensuring that renewable energy benefits all communities.\"; and if he will make a statement on the matter. [59441/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/247/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Policies",
+                "children": [
+                  {
+                    "name": "Tuesday, 7 July",
+                    "date_iso": "2026-07-07",
+                    "children": [
+                      {
+                        "name": "126. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to the Taoiseach’s statement in Dáil Éireann on 10 June 2026 that cigarette butts outside State institutions are unacceptable and that he would ask for a re-examination of measures, whether the re-examination of cigarette litter will formally evaluate existing Irish citizen-generated environmental evidence, including OpenLitterMap. [52337/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/126/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "116. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each published pathway an individual, community organisation or independent entity operating outside a university or public research body may submit an operational citizen science platform, methodology or citizen-generated environmental dataset for independent technical assessment; the responsible body, criteria, decision timetable and review process (details supplied); the number of submissions assessed since 2015; if either no published pathway or no applicable assessment standards exist, if he will confirm each position separately; and if he will make a statement on the matter. [60690/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/116/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Electricity Grid",
+                "children": [
+                  {
+                    "name": "Tuesday, 13 January",
+                    "date_iso": "2026-01-13",
+                    "children": [
+                      {
+                        "name": "377. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the current waiting times for ESB connections to homes; the number of homes currently on the waiting list in each county waiting for a connection, in tabular form; and if he will make a statement on the matter. [1481/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-13/377/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Energy Conservation",
+                "children": [
+                  {
+                    "name": "Thursday, 26 March",
+                    "date_iso": "2026-03-26",
+                    "children": [
+                      {
+                        "name": "174. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if dormer roofs are not eligible for roof insulation grants under the warmer homes scheme; the logic underlying this; whether he will review this exclusion; whether an alternative scheme exists which does cover dormer roofs; and if he will make a statement on the matter. [23145/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/174/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Energy Infrastructure",
+                "children": [
+                  {
+                    "name": "Thursday, 16 April",
+                    "date_iso": "2026-04-16",
+                    "children": [
+                      {
+                        "name": "125. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the public consultation process undertaken, the estimated life span of the terminal, the estimated cost and so on of the proposed gas terminal on the Shannon. [27244/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/125/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Websites",
+                "children": [
+                  {
+                    "name": "Tuesday, 7 July",
+                    "date_iso": "2026-07-07",
+                    "children": [
+                      {
+                        "name": "140. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if he is aware that litter.ie, is no longer operational and that the domain is currently offered for sale by a third party; when his Department became aware of this; who was responsible for maintaining the domain; the reason it was allowed to lapse; the public data, reports, photographs or guidance that were lost; and the steps being taken to restore public access to this data source which provides \"vital\" information to his Department; if information in relation to the system will be provided (details supplied); and if he will make a statement on the matter. [51662/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/140/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Climate Action Plan",
+                "children": [
+                  {
+                    "name": "Thursday, 16 July",
+                    "date_iso": "2026-07-16",
+                    "children": [
+                      {
+                        "name": "212. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if he can confirm media reports that the State faces EU penalties of between €8 billion and €26 billion due to missed climate targets; whether, in light of recent disruptions to oil supplies caused by the attacks on Iran by the USA and lsrael, he will consider introducing a programme to instal PV panels on as many as possible of the houses in the State to reduce dependency on fossil fuels; if the estimated cost of doing so is between €2.1 and €5.4 billion; and if he will make a statement on the matter. [54409/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-16/212/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Illegal Dumping",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "111. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to provide a breakdown of the amount of capital spent by Tipperary County Council on anti-dumping initiatives and tackling/disposing of illegal dumping in 2025; and if he will make a statement on the matter. [60551/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/111/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "149. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to assure the people of East Clare that his Department will not issue prospecting licences in the local area for gold, silver and base metals; if he is aware of the potential impacts of mining and prospecting in relation to water quality and the proposed injection of chemicals into the land in some cases; to give an assurance that the proposed Investor Courts under the Canada Trade Agreement will not be allowed impact residents’ rights to take legal action against these licences. [65949/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/149/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Mining Industry",
+                "children": [
+                  {
+                    "name": "Wednesday, 30 September",
+                    "date_iso": "2026-09-30",
+                    "children": [
+                      {
+                        "name": "7. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to reassure the people of Clare that international investor courts in CETA cannot be utilised by companies in relation to prospecting or mining in County Clare. [69289/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-30/7/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Housing",
             "children": [
               {
@@ -7332,262 +7781,50 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "name": "Climate",
-            "children": [
+              },
               {
-                "name": "Litter Pollution",
+                "name": "Family Reunification",
                 "children": [
                   {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
                     "children": [
                       {
-                        "name": "114. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 115 of 28 July 2026, whether the sampling, survey and scoring methodology of the National Litter Pollution Monitoring System has been evaluated since 2015 by a body independent of his Department, participating local authorities and the contracted litter monitoring body (details supplied); for each such evaluation, the date, evaluator, terms of reference, principal findings and publication location; if no such independent evaluation has been completed, if he will confirm that position; and if he will make a statement on the matter. [60688/26]",
+                        "name": "85. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade the options her Department provides or assists with, for the evacuation of a person in Gaza who has received permission to join their family in Ireland. [86707/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/114/"
-                      },
-                      {
-                        "name": "115. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to list each project funded or operated by his Department since 2015 in which members of the public participated directly in structured litter monitoring or scientific knowledge production (details supplied); the operator, expenditure, participant number, resulting dataset or research output and publication location, in tabular form; if there were no such projects, to confirm that position; if the Department cannot determine whether such projects existed, the records and bodies consulted in preparing previous replies and to confirm that position; and if he will make a statement on the matter. [60689/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/115/"
-                      },
-                      {
-                        "name": "148. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each documented quality-assurance, inter-rater reliability, data-validation and audit procedure currently applied to the National Litter Pollution Monitoring System; the body responsible for each; its frequency; the number of surveys audited and non-conformities identified in each year from 2021 to 2025; and where the applicable protocol and audit results are published; and if he will make a statement on the matter. [60440/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/148/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "115. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether the sampling, survey and scoring methodologies of the national litter pollution monitoring system have been evaluated by a body independent of his Department, participating local authorities and the contracted litter monitoring body; if so, the date, body, scope, principal findings and publication location of each such evaluation completed since 2015; and the internal quality-assurance and audit procedures currently applied to the NLPMS; and if he will make a statement on the matter. [54819/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/115/"
-                      },
-                      {
-                        "name": "116. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each project funded or operated by his Department since 2015 through which members of the public participated directly in structured litter monitoring or research, as distinct from awareness, complaint reporting, clean-up or consultation; the operator, funding, participation activity, participant number, resulting dataset or research output; whether participation remains open for each project; and if he will make a statement on the matter. [54820/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/116/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/85/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Data Centres",
+                "name": "EU Presidency",
                 "children": [
                   {
-                    "name": "Thursday, 16 April",
-                    "date_iso": "2026-04-16",
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
                     "children": [
                       {
-                        "name": "167. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the specific methods and departmental protocols used to measure and verify data centre water consumption from both public and private sources across relevant catchments; and if he will make a statement on the matter. [27782/26]",
+                        "name": "100. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade whether her Department proposed or supported any citizen science project under the European Democracy Shield (details supplied) during Ireland’s 2026 EU Presidency to help the public gather evidence for public decisions; and to name each project; or to confirm that none was proposed or supported. [86821/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/167/"
-                      },
-                      {
-                        "name": "168. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the legislative requirements or Departmental regulations that mandate data centre operators to report their water consumption from either private wells or the national supply; and if he will make a statement on the matter. [27783/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/168/"
-                      },
-                      {
-                        "name": "169. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the number of operational data centres using 'dry cooling' methods; the recorded number of days annually that each such facility reverted to water-based cooling; and if he will make a statement on the matter. [27786/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/169/"
-                      },
-                      {
-                        "name": "170. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if his Department maintains a national database or specific inventory of the quantity of waste heat currently recovered from data centres in Ireland; if not, the specific scientific or empirical data used to inform the Large Energy User Action Plan (LEAP) published in January 2026; and if he will make a statement on the matter. [27791/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/170/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/100/"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Energy Policy",
+                "name": "Middle East",
                 "children": [
                   {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
                     "children": [
                       {
-                        "name": "244. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the provisions in place to protect power supplies to homes and other businesses when there is excess power demand, potentially caused by data-centres; and if he will make a statement on the matter. [5453/26]",
+                        "name": "116. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade if athletes who qualify for the Sport and Cultural Employment Permit could be considered for assisted departures from Gaza. [87845/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/244/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "247. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to provide an update on the commitment in the programme for Government to \"Explore ways to use surplus renewable energy to help reduce energy poverty, ensuring that renewable energy benefits all communities.\"; and if he will make a statement on the matter. [59441/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/247/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Policies",
-                "children": [
-                  {
-                    "name": "Tuesday, 7 July",
-                    "date_iso": "2026-07-07",
-                    "children": [
-                      {
-                        "name": "126. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to the Taoiseach’s statement in Dáil Éireann on 10 June 2026 that cigarette butts outside State institutions are unacceptable and that he would ask for a re-examination of measures, whether the re-examination of cigarette litter will formally evaluate existing Irish citizen-generated environmental evidence, including OpenLitterMap. [52337/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/126/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "116. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment each published pathway an individual, community organisation or independent entity operating outside a university or public research body may submit an operational citizen science platform, methodology or citizen-generated environmental dataset for independent technical assessment; the responsible body, criteria, decision timetable and review process (details supplied); the number of submissions assessed since 2015; if either no published pathway or no applicable assessment standards exist, if he will confirm each position separately; and if he will make a statement on the matter. [60690/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/116/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Electricity Grid",
-                "children": [
-                  {
-                    "name": "Tuesday, 13 January",
-                    "date_iso": "2026-01-13",
-                    "children": [
-                      {
-                        "name": "377. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the current waiting times for ESB connections to homes; the number of homes currently on the waiting list in each county waiting for a connection, in tabular form; and if he will make a statement on the matter. [1481/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-13/377/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Energy Conservation",
-                "children": [
-                  {
-                    "name": "Thursday, 26 March",
-                    "date_iso": "2026-03-26",
-                    "children": [
-                      {
-                        "name": "174. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if dormer roofs are not eligible for roof insulation grants under the warmer homes scheme; the logic underlying this; whether he will review this exclusion; whether an alternative scheme exists which does cover dormer roofs; and if he will make a statement on the matter. [23145/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-26/174/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Energy Infrastructure",
-                "children": [
-                  {
-                    "name": "Thursday, 16 April",
-                    "date_iso": "2026-04-16",
-                    "children": [
-                      {
-                        "name": "125. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the public consultation process undertaken, the estimated life span of the terminal, the estimated cost and so on of the proposed gas terminal on the Shannon. [27244/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-16/125/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Websites",
-                "children": [
-                  {
-                    "name": "Tuesday, 7 July",
-                    "date_iso": "2026-07-07",
-                    "children": [
-                      {
-                        "name": "140. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if he is aware that litter.ie, is no longer operational and that the domain is currently offered for sale by a third party; when his Department became aware of this; who was responsible for maintaining the domain; the reason it was allowed to lapse; the public data, reports, photographs or guidance that were lost; and the steps being taken to restore public access to this data source which provides \"vital\" information to his Department; if information in relation to the system will be provided (details supplied); and if he will make a statement on the matter. [51662/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-07/140/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Climate Action Plan",
-                "children": [
-                  {
-                    "name": "Thursday, 16 July",
-                    "date_iso": "2026-07-16",
-                    "children": [
-                      {
-                        "name": "212. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment if he can confirm media reports that the State faces EU penalties of between €8 billion and €26 billion due to missed climate targets; whether, in light of recent disruptions to oil supplies caused by the attacks on Iran by the USA and lsrael, he will consider introducing a programme to instal PV panels on as many as possible of the houses in the State to reduce dependency on fossil fuels; if the estimated cost of doing so is between €2.1 and €5.4 billion; and if he will make a statement on the matter. [54409/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-16/212/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Illegal Dumping",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "111. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to provide a breakdown of the amount of capital spent by Tipperary County Council on anti-dumping initiatives and tackling/disposing of illegal dumping in 2025; and if he will make a statement on the matter. [60551/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/111/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "149. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to assure the people of East Clare that his Department will not issue prospecting licences in the local area for gold, silver and base metals; if he is aware of the potential impacts of mining and prospecting in relation to water quality and the proposed injection of chemicals into the land in some cases; to give an assurance that the proposed Investor Courts under the Canada Trade Agreement will not be allowed impact residents’ rights to take legal action against these licences. [65949/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/149/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Mining Industry",
-                "children": [
-                  {
-                    "name": "Wednesday, 30 September",
-                    "date_iso": "2026-09-30",
-                    "children": [
-                      {
-                        "name": "7. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment to reassure the people of Clare that international investor courts in CETA cannot be utilised by companies in relation to prospecting or mining in County Clare. [69289/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-30/7/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/116/"
                       }
                     ]
                   }
@@ -7684,6 +7921,37 @@
                         "name": "865. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the long-term plans for the old Intreo office on the Navan Road, Dublin 7; and if the OPW will consider leasing the facility to local community groups. [55475/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/865/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Contracts",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "281. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the amount that his Department spent on open-source software and its implementation and support in each of the years from 2020 to date in 2026; to identify any contracts awarded during Ireland’s 2026 EU Presidency that his Department considers examples of good open-source procurement, giving the contracting body, software, contract value; and to provide a link to any published award notice for each. [86878/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/281/"
+                      },
+                      {
+                        "name": "282. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation whether any procurement rule requires public bodies to assess whether existing open-source software or recognised digital public goods meet their needs before tendering for a new digital system; and to specify the rule or confirm that no such requirement exists (details supplied). [86877/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/282/"
+                      },
+                      {
+                        "name": "283. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the guidance the Office of Government Procurement gives public buyers on assessing evidence of performance and user uptake from working deployments of independently developed digital tools, including open-source tools, when a supplier has no previous public-sector contract; to provide the relevant guidance or state whether such guidance will be issued under the National Public Procurement Strategy 2026–2030 (details supplied); and the timeframe for same. [86876/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/283/"
+                      },
+                      {
+                        "name": "284. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation under the National Public Procurement Strategy 2026–2030 (details supplied), the published route independent software-engineers and micro-enterprises can use to demonstrate working digital tools, including open-source tools developed through postgraduate research, to public bodies before tender specifications are set; and to provide the first point of contact and link or confirm that no such route is available. [86875/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/284/"
                       }
                     ]
                   }
@@ -8923,6 +9191,27 @@
                         "name": "312. Deputy Donna McGettigan asked the Minister for Defence the number of males and females inducted into the recent 103rd Cadet class. [76086/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/312/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Taoiseach",
+            "children": [
+              {
+                "name": "Cross-Border Co-operation",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "83. Deputy Donna McGettigan asked the Taoiseach whether the Shared Island Initiative has funded any project in which communities North and South collect data on litter or plastic pollution as a shared issue of global concern (details supplied); the project’s name, and the amount of Shared Island funding awarded and a link to any published dataset, or to confirm if nothing has been done (details supplied). [86826/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/83/"
                       }
                     ]
                   }
@@ -15043,6 +15332,258 @@
           "question": "11. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to provide an update on plans to install flood mitigating measures in Shannon town and Shannon Airport. [86978/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/11/",
           "questionType": "oral"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 83,
+          "department": "Taoiseach",
+          "heading": "Cross-Border Co-operation",
+          "question": "83. Deputy Donna McGettigan asked the Taoiseach whether the Shared Island Initiative has funded any project in which communities North and South collect data on litter or plastic pollution as a shared issue of global concern (details supplied); the project’s name, and the amount of Shared Island funding awarded and a link to any published dataset, or to confirm if nothing has been done (details supplied). [86826/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/83/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 85,
+          "department": "Foreign",
+          "heading": "Family Reunification",
+          "question": "85. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade the options her Department provides or assists with, for the evacuation of a person in Gaza who has received permission to join their family in Ireland. [86707/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/85/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 100,
+          "department": "Foreign",
+          "heading": "EU Presidency",
+          "question": "100. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade whether her Department proposed or supported any citizen science project under the European Democracy Shield (details supplied) during Ireland’s 2026 EU Presidency to help the public gather evidence for public decisions; and to name each project; or to confirm that none was proposed or supported. [86821/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/100/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 116,
+          "department": "Foreign",
+          "heading": "Middle East",
+          "question": "116. Deputy Donna McGettigan asked the Minister for Foreign Affairs and Trade if athletes who qualify for the Sport and Cultural Employment Permit could be considered for assisted departures from Gaza. [87845/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/116/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 118,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "118. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether litter or plastic pollution monitoring was discussed at any EU Council meeting or working party chaired by Ireland during its 2026 EU Presidency, and to identify the meeting, date and document reference for any national litter pollution monitoring system results presented. [86861/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/118/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 119,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "119. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment the litter monitoring and innovation activities his Department delivered as part of Ireland’s Presidency of the Council of the European Union from 1 July to 31 December 2026, which involved members of the public collecting data; and for each such activity to give the number of public contributors and a link to any published dataset, or to confirm that no action was taken. [86860/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/119/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 120,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "120. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether his Department received a request arising from the Taoiseach’s undertaking in the Dáil on 10 June 2026 to seek a re-examination of cigarette litter outside State institutions; if so, when it received the request; and the action that followed, or to confirm that none was received. [86859/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/120/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 121,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "121. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 105 of 1 July 2026, whether the 2023 National Litter Pollution Monitoring System manual is still in use and where updates are published; and where the public can download or request completed records for both survey types, with the years covered, file format and reuse licence (details supplied). [86858/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/121/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 122,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "122. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether the contract award by his Department for the National Litter Pollution Monitoring System and its schedules (details supplied) require coordinates for each survey, photos linked to each survey, and publication of completed survey records in machine-readable form under an open licence. [86857/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/122/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 123,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "123. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment whether his Department holds any assessment made since 1 January 2015 by his Department or the Litter Monitoring Body of using observations from the public in the National Litter Pollution Monitoring System, for example the open data produced by 100s of Irish citizens who have actively submitted data to OpenLitterMap, which includes dozens of TidyTowns groups; and to provide the date, author, findings and reference or link for each assessment or confirm that no assessment has been undertaken. [86856/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/123/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 124,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "124. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question Nos 115 and 116 of 7 September 2026, whether he plans to pilot or use citizen science litter observations collected by the public in national monitoring; if so, the timeframe for that work to start; and whether existing Irish open-source platforms can be assessed (details supplied), or to confirm that no pilot or use is planned. [86855/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/124/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 125,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "125. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 107 of 1 July 2026, to clarify whether the National Litter Pollution Monitoring System records the brands and the producers of littered items; and, for each field recorded, to give the five most frequently recorded brands or producers and their item counts for the latest completed survey year, or confirm if such data is not collected. [86854/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/125/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 126,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "126. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment in respect of Article 8(3) of the Single-Use Plastics Directive, to provide details of the amount charged for litter clean-up under the Irish scheme for tobacco products with plastic filters, the amount received and when, and the data and method used to calculate the charge for each year from 2023 to date in 2026 (details supplied). [86853/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/126/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 127,
+          "department": "Climate",
+          "heading": "Litter Pollution",
+          "question": "127. Deputy Donna McGettigan asked the Minister for Climate, Energy and the Environment further to Parliamentary Question No. 114 of 7 September 2026, whether he will commission an evaluation of the sampling, survey and scoring methods used in the National Litter Pollution Monitoring System by a body independent of his Department, participating local authorities and the contracted Litter Monitoring Body; and to provide the timetable if he will do so, or the reason if he will not. [86852/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/127/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 281,
+          "department": "Public Expenditure",
+          "heading": "Departmental Contracts",
+          "question": "281. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the amount that his Department spent on open-source software and its implementation and support in each of the years from 2020 to date in 2026; to identify any contracts awarded during Ireland’s 2026 EU Presidency that his Department considers examples of good open-source procurement, giving the contracting body, software, contract value; and to provide a link to any published award notice for each. [86878/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/281/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 282,
+          "department": "Public Expenditure",
+          "heading": "Departmental Contracts",
+          "question": "282. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation whether any procurement rule requires public bodies to assess whether existing open-source software or recognised digital public goods meet their needs before tendering for a new digital system; and to specify the rule or confirm that no such requirement exists (details supplied). [86877/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/282/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 283,
+          "department": "Public Expenditure",
+          "heading": "Departmental Contracts",
+          "question": "283. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the guidance the Office of Government Procurement gives public buyers on assessing evidence of performance and user uptake from working deployments of independently developed digital tools, including open-source tools, when a supplier has no previous public-sector contract; to provide the relevant guidance or state whether such guidance will be issued under the National Public Procurement Strategy 2026–2030 (details supplied); and the timeframe for same. [86876/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/283/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 284,
+          "department": "Public Expenditure",
+          "heading": "Departmental Contracts",
+          "question": "284. Deputy Donna McGettigan asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation under the National Public Procurement Strategy 2026–2030 (details supplied), the published route independent software-engineers and micro-enterprises can use to demonstrate working digital tools, including open-source tools developed through postgraduate research, to public bodies before tender specifications are set; and to provide the first point of contact and link or confirm that no such route is available. [86875/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/284/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 370,
+          "department": "Education",
+          "heading": "Online Safety",
+          "question": "370. Deputy Donna McGettigan asked the Minister for Education and Youth whether the Government has designated a lead Minister responsible for ensuring the public is taught what data their smartphones and apps collect and share; if so, the name of the Minister and Department; the basis for the designation; and if not, to confirm that no lead Minister has been designated. [86867/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/370/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 371,
+          "department": "Education",
+          "heading": "Online Safety",
+          "question": "371. Deputy Donna McGettigan asked the Minister for Education and Youth which specific training programme she recommends for parents who wish to give their child their first device; the programme’s name, provider and access link; and if not, to confirm that she recommends no such programme. [86866/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/371/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 372,
+          "department": "Education",
+          "heading": "Education Policy",
+          "question": "372. Deputy Donna McGettigan asked the Minister for Education and Youth the measures her Department plans to implement in Irish schools following the EU Council conclusions on STEM education and training approved on 19 November 2026 under Ireland’s EU Presidency; the timetable for same; and the measures that will support pupils in collecting or analysing real-world data using digital tools. [86865/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/372/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 373,
+          "department": "Education",
+          "heading": "Education Policy",
+          "question": "373. Deputy Donna McGettigan asked the Minister for Education and Youth further to Parliamentary Question No. 1141 of 7 September 2026, to clarify if there is an update to whether a successor to the STEM Education Policy Statement 2017–2026 will include digital fieldwork and citizen-generated data. [86864/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/373/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 374,
+          "department": "Education",
+          "heading": "School Funding",
+          "question": "374. Deputy Donna McGettigan asked the Minister for Education and Youth the amount her Department has spent in each year since 13 June 2025 on mobile phone storage grants for schools and training pupils to use smartphones to understand the way in which these devices are designed to collect real-world data (details supplied). [86863/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/374/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 375,
+          "department": "Education",
+          "heading": "Online Safety",
+          "question": "375. Deputy Donna McGettigan asked the Minister for Education and Youth which activities supported by her Department during Ireland’s EU Presidency from 1 July to 31 December 2026 trained pupils or young people to use smartphones or other digital tools to collect or analyse real-world data for research; the number trained; and amount spent for each activity or confirm that none was delivered. [86862/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/375/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 472,
+          "department": "Education",
+          "heading": "School Staff",
+          "question": "472. Deputy Donna McGettigan asked the Minister for Education and Youth to address a school secretaries and school caretaker issue (details supplied). [87450/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/472/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 875,
+          "department": "Health",
+          "heading": "Departmental Policies",
+          "question": "875. Deputy Donna McGettigan asked the Minister for Health whether she accepts that the statutory registration and regulatory frameworks governing nursing homes, residential disability services and approved mental health centres have established important mechanisms for independent oversight, clinical governance, accountability, safeguarding and enforcement; whether her Department has undertaken a comparative assessment of the effectiveness of these regulatory frameworks against the existing system of monitoring and inspection of acute hospitals; and whether she will prioritise the introduction of a mandatory statutory licensing system for all public and private acute hospitals and the anticipated timeframe for the introduction and enactment of this legislation. [87568/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/875/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 876,
+          "department": "Health",
+          "heading": "Nursing Homes",
+          "question": "876. Deputy Donna McGettigan asked the Minister for Health the number of written representations received by the Minister of State with responsibility for older people from The Alliance - Supporting Nursing Homes, an organisation representing front-line nursing home professionals and providers, since her appointment; and whether she will commit to providing substantive written responses to all outstanding correspondence. [87565/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/876/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 877,
+          "department": "Health",
+          "heading": "Departmental Policies",
+          "question": "877. Deputy Donna McGettigan asked the Minister for Health if she considers it appropriate that nursing homes and residential disability services are subject to legally enforceable registration conditions governing their operational capacity, accommodation, staffing and fire safety, while acute hospitals are not subject to an equivalent statutory licensing framework; whether her Department has assessed the patient safety implications of accommodating patients on corridors and in areas not ordinarily designated for inpatient care; whether she will introduce a statutory mechanism through which an independent regulator can require hospital management to address persistent non-compliance with patient safety standards; and whether she accepts that independent inspection without corresponding enforcement powers limits regulatory accountability. [87563/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/877/",
+          "questionType": "written"
         }
       ]
     },
