@@ -9,12 +9,13 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Martin-Daly.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 463,
+      "count": 496,
       "headingOptions": [
         "Agriculture Schemes",
         "Agriculture Supports",
         "Ambulance Service",
         "An Garda Síochána",
+        "Animal Diseases",
         "Apprenticeship Programmes",
         "Artists' Remuneration",
         "Banking Sector",
@@ -25,6 +26,7 @@
         "Care Services",
         "Child and Family Agency",
         "Childcare Services",
+        "Common Agricultural Policy",
         "Community Development Projects",
         "Cost of Living Issues",
         "Courts Service",
@@ -41,6 +43,7 @@
         "Departmental Schemes",
         "Departmental Strategies",
         "Derelict Sites",
+        "Digital Hubs",
         "Disabilities Assessments",
         "Disability Diagnoses",
         "Disability Issues",
@@ -57,10 +60,12 @@
         "EU Funding",
         "Family Reunification",
         "Farm Inspections",
+        "Farm Safety",
         "Fiscal Data",
         "Flood Relief Schemes",
         "Flood Risk Management",
         "Foreign Conflicts",
+        "Forestry Sector",
         "General Practitioner Services",
         "Health Screening Programmes",
         "Health Service Executive",
@@ -88,7 +93,9 @@
         "Industrial Development",
         "International Protection",
         "Legislative Measures",
+        "Local Authorities",
         "Medicinal Products",
+        "Men's Sheds",
         "Mental Health Services",
         "Meteorological Services",
         "Middle East",
@@ -96,6 +103,7 @@
         "National Transport Authority",
         "Nursing Homes",
         "Official Travel",
+        "Organic Farming",
         "Patient Safety",
         "Pharmacy Services",
         "Planning Issues",
@@ -106,6 +114,7 @@
         "Pupil-Teacher Ratio",
         "Question Heading for question(s)  162",
         "Rail Network",
+        "Regeneration Projects",
         "Residency Permits",
         "Road Projects",
         "Road Safety",
@@ -117,6 +126,7 @@
         "School Transport",
         "Schools Building Projects",
         "Small and Medium Enterprises",
+        "Social Enterprise Sector",
         "Social Welfare Benefits",
         "Social Welfare Code",
         "Social Welfare Fraud",
@@ -138,13 +148,14 @@
         "Vacant Properties",
         "Vaccination Programme",
         "Vehicle Registration",
+        "Voluntary Sector",
         "Wastewater Treatment"
       ],
       "insights": {
         "topHeading": "Disability Services",
-        "topHeadingCount": 33,
+        "topHeadingCount": 36,
         "topDepartment": "Health",
-        "topDepartmentCount": 210
+        "topDepartmentCount": 215
       },
       "packed": {
         "name": "Parliamentary Questions",
@@ -169,6 +180,10 @@
                 "value": 13
               },
               {
+                "name": "Health Services Waiting Lists",
+                "value": 13
+              },
+              {
                 "name": "Hospital Waiting Lists",
                 "value": 12
               },
@@ -182,10 +197,6 @@
               },
               {
                 "name": "Ambulance Service",
-                "value": 8
-              },
-              {
-                "name": "Health Services Waiting Lists",
                 "value": 8
               },
               {
@@ -331,7 +342,7 @@
             "children": [
               {
                 "name": "Disability Services",
-                "value": 26
+                "value": 29
               },
               {
                 "name": "Childcare Services",
@@ -346,15 +357,15 @@
                 "value": 3
               },
               {
+                "name": "Disabilities Assessments",
+                "value": 2
+              },
+              {
                 "name": "Health Services",
                 "value": 1
               },
               {
                 "name": "Health Services Staff",
-                "value": 1
-              },
-              {
-                "name": "Disabilities Assessments",
                 "value": 1
               },
               {
@@ -515,6 +526,96 @@
             ]
           },
           {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Community Development Projects",
+                "value": 7
+              },
+              {
+                "name": "Departmental Funding",
+                "value": 5
+              },
+              {
+                "name": "Departmental Schemes",
+                "value": 2
+              },
+              {
+                "name": "Rural Recreation Policy",
+                "value": 1
+              },
+              {
+                "name": "Departmental Projects",
+                "value": 1
+              },
+              {
+                "name": "Digital Hubs",
+                "value": 1
+              },
+              {
+                "name": "Men's Sheds",
+                "value": 1
+              },
+              {
+                "name": "Local Authorities",
+                "value": 1
+              },
+              {
+                "name": "Voluntary Sector",
+                "value": 1
+              },
+              {
+                "name": "Social Enterprise Sector",
+                "value": 1
+              },
+              {
+                "name": "Regeneration Projects",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Agriculture",
+            "children": [
+              {
+                "name": "Agriculture Schemes",
+                "value": 6
+              },
+              {
+                "name": "Departmental Data",
+                "value": 4
+              },
+              {
+                "name": "Animal Diseases",
+                "value": 4
+              },
+              {
+                "name": "Agriculture Supports",
+                "value": 2
+              },
+              {
+                "name": "Farm Inspections",
+                "value": 1
+              },
+              {
+                "name": "Common Agricultural Policy",
+                "value": 1
+              },
+              {
+                "name": "Forestry Sector",
+                "value": 1
+              },
+              {
+                "name": "Farm Safety",
+                "value": 1
+              },
+              {
+                "name": "Organic Farming",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Finance",
             "children": [
               {
@@ -659,31 +760,6 @@
             ]
           },
           {
-            "name": "Rural",
-            "children": [
-              {
-                "name": "Departmental Funding",
-                "value": 5
-              },
-              {
-                "name": "Community Development Projects",
-                "value": 3
-              },
-              {
-                "name": "Departmental Schemes",
-                "value": 2
-              },
-              {
-                "name": "Rural Recreation Policy",
-                "value": 1
-              },
-              {
-                "name": "Departmental Projects",
-                "value": 1
-              }
-            ]
-          },
-          {
             "name": "Public Expenditure",
             "children": [
               {
@@ -733,27 +809,6 @@
               },
               {
                 "name": "Departmental Reports",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Agriculture",
-            "children": [
-              {
-                "name": "Departmental Data",
-                "value": 4
-              },
-              {
-                "name": "Agriculture Schemes",
-                "value": 1
-              },
-              {
-                "name": "Farm Inspections",
-                "value": 1
-              },
-              {
-                "name": "Agriculture Supports",
                 "value": 1
               }
             ]
@@ -1394,6 +1449,112 @@
                 ]
               },
               {
+                "name": "Health Services Waiting Lists",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "943. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy initial treatment waiting lists; the number waiting less than 4, 4-12 and more than 12 months; and if she will indicate for each category the number waiting aged 0-17 years and those aged 18 and above for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87722/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/943/"
+                      },
+                      {
+                        "name": "944. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy assessment waiting list; and the number waiting less than 4, 4-12 and more than 12 months; and for each category the number waiting aged 0-17 years and those aged 18 and above, for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87721/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/944/"
+                      },
+                      {
+                        "name": "945. Deputy Martin Daly asked the Minister for Health the number of children as of 1st November 2026, or latest date available, that were awaiting a first assessment in primary care services from the HSE under the Disability Act, 2005 for each local health office area, in tabular form. [87718/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/945/"
+                      },
+                      {
+                        "name": "946. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy further treatment waiting list; the number waiting less than 4, 4-12 and more than 12 months; and for each category the number waiting, aged 0-17 years and those aged 18 and above, for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87723/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/946/"
+                      },
+                      {
+                        "name": "947. Deputy Martin Daly asked the Minister for Health the details, for each local health area, as of 1 November 2026 or latest date available, on the number of people on the occupational therapy first time assessment waiting list; the numbers waiting less than four months; the number waiting four-12 months; and the number waiting more than 12 months; and if she would indicate also for each category the numbers waiting aged zero-four years, five-17 years, 18-64 years and aged 65 plus. [87724/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/947/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "1863. Deputy Martin Daly asked the Minister for Health the current waiting times for occupational therapy and dietetics referrals from GPs in the Castlerea area; and the steps the HSE is taking to improve access to these services. [19316/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1863/"
+                      },
+                      {
+                        "name": "1866. Deputy Martin Daly asked the Minister for Health the current waiting times for outpatient appointments in ENT, orthopaedics and cardiology for patients referred from the Castlerea area; and the actions being taken to reduce delays for these specialties. [19319/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1866/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 24 March",
+                    "date_iso": "2026-03-24",
+                    "children": [
+                      {
+                        "name": "1017. Deputy Martin Daly asked the Minister for Health the number of patients from the Roscommon–Galway constituency currently on outpatient waiting lists, by specialty and waiting time bands, in tabular form. [22347/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/1017/"
+                      },
+                      {
+                        "name": "1018. Deputy Martin Daly asked the Minister for Health the number of patients from the Roscommon–Galway constituency awaiting inpatient or day-case procedures, in tabular form. [22348/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/1018/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 9 July",
+                    "date_iso": "2026-07-09",
+                    "children": [
+                      {
+                        "name": "428. Deputy Martin Daly asked the Minister for Health the number of patients currently awaiting a dermatology appointment in counties Roscommon and Galway, broken down by hospital and by length of wait, in tabular form. [52438/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/428/"
+                      },
+                      {
+                        "name": "429. Deputy Martin Daly asked the Minister for Health the number of patients currently awaiting an appointment with respiratory services in counties Roscommon and Galway; and the number of patients awaiting assessment by the sleep clinic, together with the average waiting time for both services, in tabular form. [52439/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/429/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "3079. Deputy Martin Daly asked the Minister for Health the number of people on the occupational therapy first time assessment waiting list; and within that the number waiting less than 4 months; the number waiting 4-12 months; and the number waiting more than 12 months; and if she would indicate also for each category the number waiting aged 0-4 years, 5-17 years, 18-64 years and aged 65 plus for each local health area as of 1 July 2026, or latest date available, in tabular form. [57671/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/3079/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "2278. Deputy Martin Daly asked the Minister for Health the current number of women awaiting specialist endometriosis assessment and surgery in each regional and supra-regional centre; the average waiting time for an initial appointment and for surgery at each centre; and the measures being taken to reduce these waiting times. [77884/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2278/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Hospital Waiting Lists",
                 "children": [
                   {
@@ -1734,81 +1895,6 @@
                         "name": "1021. Deputy Martin Daly asked the Minister for Health the number of ambulance crews assigned to the Roscommon-Galway constituency; and whether additional resources are planned, with current and planned crew numbers, in tabular form. [22351/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/1021/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Health Services Waiting Lists",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "1863. Deputy Martin Daly asked the Minister for Health the current waiting times for occupational therapy and dietetics referrals from GPs in the Castlerea area; and the steps the HSE is taking to improve access to these services. [19316/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1863/"
-                      },
-                      {
-                        "name": "1866. Deputy Martin Daly asked the Minister for Health the current waiting times for outpatient appointments in ENT, orthopaedics and cardiology for patients referred from the Castlerea area; and the actions being taken to reduce delays for these specialties. [19319/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1866/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 24 March",
-                    "date_iso": "2026-03-24",
-                    "children": [
-                      {
-                        "name": "1017. Deputy Martin Daly asked the Minister for Health the number of patients from the Roscommon–Galway constituency currently on outpatient waiting lists, by specialty and waiting time bands, in tabular form. [22347/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/1017/"
-                      },
-                      {
-                        "name": "1018. Deputy Martin Daly asked the Minister for Health the number of patients from the Roscommon–Galway constituency awaiting inpatient or day-case procedures, in tabular form. [22348/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/1018/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 9 July",
-                    "date_iso": "2026-07-09",
-                    "children": [
-                      {
-                        "name": "428. Deputy Martin Daly asked the Minister for Health the number of patients currently awaiting a dermatology appointment in counties Roscommon and Galway, broken down by hospital and by length of wait, in tabular form. [52438/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/428/"
-                      },
-                      {
-                        "name": "429. Deputy Martin Daly asked the Minister for Health the number of patients currently awaiting an appointment with respiratory services in counties Roscommon and Galway; and the number of patients awaiting assessment by the sleep clinic, together with the average waiting time for both services, in tabular form. [52439/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/429/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "3079. Deputy Martin Daly asked the Minister for Health the number of people on the occupational therapy first time assessment waiting list; and within that the number waiting less than 4 months; the number waiting 4-12 months; and the number waiting more than 12 months; and if she would indicate also for each category the number waiting aged 0-4 years, 5-17 years, 18-64 years and aged 65 plus for each local health area as of 1 July 2026, or latest date available, in tabular form. [57671/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/3079/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "2278. Deputy Martin Daly asked the Minister for Health the current number of women awaiting specialist endometriosis assessment and surgery in each regional and supra-regional centre; the average waiting time for an initial appointment and for surgery at each centre; and the measures being taken to reduce these waiting times. [77884/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2278/"
                       }
                     ]
                   }
@@ -2890,6 +2976,27 @@
                     ]
                   },
                   {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "734. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of people with disabilities in receipt of home support hours in each LHO area as of 1st November 2026 or latest date available, in tabular form; the number of people currently on the waiting list for same in each LHO area, in tabular form; the number waiting 0-3 months; the number waiting 3-6 months; the number waiting 6-12 months; and the number waiting 12 months plus. [87711/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/734/"
+                      },
+                      {
+                        "name": "737. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of people with disabilities in receipt of personal assistance hours in each LHO area as of 1st November 2026 or latest date available, in tabular form; the number of people currently on the waiting list for same in each LHO area; the number waiting 0-3 months; the number waiting 3-6 months; the number waiting 6-12 months; and the number waiting 12 months plus, in tabular form. [87712/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/737/"
+                      },
+                      {
+                        "name": "739. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of residential places for people with a disability currently being provided as of 1 November 2026 or latest date available, by CHO area, in tabular form. [87714/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/739/"
+                      }
+                    ]
+                  },
+                  {
                     "name": "Tuesday, 26 May",
                     "date_iso": "2026-05-26",
                     "children": [
@@ -3041,6 +3148,33 @@
                 ]
               },
               {
+                "name": "Disabilities Assessments",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "2932. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of children as of 1 July 2026, or latest date available that were awaiting a first assessment from the HSE under the Disability Act 2005, by each LHO, in tabular form. [57667/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2932/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "738. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of children as of 1 November 2026, or latest date available, awaiting a first assessment from CDNT under the 2005 Disability Act, for each local health office area, in tabular form. [87719/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/738/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Health Services",
                 "children": [
                   {
@@ -3067,22 +3201,6 @@
                         "name": "986. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of vacancies across CDNTs nationally, broken down by discipline; the number of vacancies in CHO 2 / HSE West; and the immediate measures that are being taken to restore therapy services. [39487/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-26/986/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Disabilities Assessments",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "2932. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of children as of 1 July 2026, or latest date available that were awaiting a first assessment from the HSE under the Disability Act 2005, by each LHO, in tabular form. [57667/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2932/"
                       }
                     ]
                   }
@@ -4161,6 +4279,475 @@
             ]
           },
           {
+            "name": "Rural",
+            "children": [
+              {
+                "name": "Community Development Projects",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1020. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the amount of Departmental capital support approved in 2026 for community-led youth facilities in County Roscommon and eastern County Galway; and whether a further funding call is planned for 2027. [87208/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1020/"
+                      },
+                      {
+                        "name": "1022. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the amount of funding available in 2027 to community organisations developing local emergency response and severe-weather resilience plans; and the eligibility conditions for rural groups in County Roscommon. [87206/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1022/"
+                      },
+                      {
+                        "name": "1025. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and value of approved rural and community development grants for County Roscommon projects that remained unpaid more than 12 months after approval as of 1 November 2026, broken down by programme. [87211/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1025/"
+                      },
+                      {
+                        "name": "1027. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of Community Services Programme-supported organisations and subsidised full-time-equivalent posts in County Roscommon and County Galway at the latest date available, respectively. [87202/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1027/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "1227. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of CLÁR projects approved in County Roscommon and County Galway since 2022 that have not yet been completed; and to provide the approval date, funding allocation and current status of each outstanding project. [85186/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1227/"
+                      },
+                      {
+                        "name": "1229. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total amount of CLÁR funding approved for projects in County Roscommon and County Galway in each of the years 2024, 2025 and to date in 2026; broken down by project, location and funding amount, in tabular form. [85184/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1229/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 15 October",
+                    "date_iso": "2026-10-15",
+                    "children": [
+                      {
+                        "name": "15. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the way in which the €208 million allocated to rural development under budget 2027 will benefit communities in Roscommon and East Galway, particularly smaller towns and villages seeking investment in regeneration and community infrastructure; and if he will make a statement on the matter. [72834/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/15/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "124. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht whether he will review the eligibility criteria for the local improvement scheme ahead of the 2027 funding round, in light of reports that only 13 of 52 applications in County Roscommon were deemed eligible in 2026 (details supplied); whether his Department has examined the reasons for this low eligibility rate; and whether similar difficulties are arising in other rural counties. [85243/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/124/"
+                      },
+                      {
+                        "name": "1228. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and names of electoral divisions in County Roscommon and County Galway newly designated as eligible for CLÁR funding under the 2026 expansion of the programme. [85185/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1228/"
+                      },
+                      {
+                        "name": "1231. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total amount of capital funding awarded to community centres and community facilities in County Roscommon and County Galway in 2024, 2025and to date in 2026; broken down by funding programme and recipient. [85194/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1231/"
+                      },
+                      {
+                        "name": "1234. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total funding allocated to Roscommon County Council and Galway County Council under the local improvement scheme in each of the years 2024, 2025 and to date in 2026; and the number of applications awaiting funding in each county. [85192/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1234/"
+                      },
+                      {
+                        "name": "1236. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total funding committed and paid under the LEADER programme to projects in County Roscommon and County Galway since the commencement of the 2023–2027 programme; broken down by project and local development area. [85189/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1236/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Schemes",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "1226. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and value of projects approved under the Town and Village Renewal Scheme in County Roscommon and County Galway in 2024, 2025 and to date in 2026; broken down by town or village, in tabular form. [85187/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1226/"
+                      },
+                      {
+                        "name": "1237. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of applications submitted by Roscommon County Council and Galway County Council under the town and village renewal scheme in each of the years 2025 and to date in 2026 that did not receive approval; and the principal reasons for those decisions. [85188/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1237/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Rural Recreation Policy",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "1232. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of projects in County Roscommon and County Galway approved under the outdoor recreation infrastructure scheme in each of the years 2024, 2025 and to date in 2026, broken down by project, location and funding amount. [85193/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1232/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Projects",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "1235. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht for a list of projects in County Roscommon and County Galway approved under the Rural Regeneration and Development Fund since 2023; specifying the total approved funding, expenditure to date, project status and anticipated completion date. [85191/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1235/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Digital Hubs",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1021. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of publicly supported remote-working or digital hubs in County Roscommon and eastern County Galway that reported occupancy or desk-use data in 2026; and the average utilisation rate recorded by each hub. [87207/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1021/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Men's Sheds",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1023. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of Men’s Sheds operating in County Roscommon and eastern County Galway that received State support during 2026; and the estimated number of operating sheds without such support. [87205/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1023/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Local Authorities",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1024. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the 2026 Local Enhancement Programme allocation and amount drawn down by organisations in County Roscommon and County Galway as of 1 November 2026, respectively. [87204/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1024/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Voluntary Sector",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1026. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht if his Department has assessed the impact of rising insurance, heating and utility costs on voluntary community centres in rural counties; and whether recurring operating-cost supports are planned for 2027. [87203/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1026/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Social Enterprise Sector",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1028. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of social enterprises based in County Roscommon and eastern County Galway that received a national social enterprise development grant in 2025 and 2026, by the amount awarded to each organisation. [87201/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1028/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Regeneration Projects",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "1029. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of actions identified in approved Town Centre First Plans in County Roscommon and the Ballinasloe area that have been implemented to date, broken down by town and funding source. [87200/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1029/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Agriculture",
+            "children": [
+              {
+                "name": "Agriculture Schemes",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "664. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of sheep farmers in County Roscommon and County Galway participating in the 2026 sheep improvement scheme or its successor; and the total payment issued in each county to date. [87230/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/664/"
+                      },
+                      {
+                        "name": "665. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine if his Department has assessed the effect of recurrent Shannon Callows flooding on farmers’ ability to meet 2026 agri-environment and land-management scheme conditions; and whether specific flexibility or extensions have been granted. [87229/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/665/"
+                      },
+                      {
+                        "name": "668. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of applications from County Roscommon and County Galway under the complementary income support for young farmers in 2025 and 2026; and the number approved, respectively. [87226/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/668/"
+                      },
+                      {
+                        "name": "670. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway who applied for and received payments under the 2026 areas of natural constraints scheme; and the total amount paid in each county. [87224/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/670/"
+                      },
+                      {
+                        "name": "671. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway who applied for and received payments under the 2026 areas of natural constraints scheme; and the total amount paid in each county. [87223/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/671/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 24 March",
+                    "date_iso": "2026-03-24",
+                    "children": [
+                      {
+                        "name": "781. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in the Roscommon-Galway constituency awaiting ACRES and other CAP payments; and the average delay in issuing those payments, in tabular form. [22325/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/781/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "789. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of participating farm holdings in the Suckler Carbon Efficiency Programme in County Roscommon and County Galway in each of the years 2024, 2025 and to date in 2026; and the total payments issued to participants in each county. [85211/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/789/"
+                      },
+                      {
+                        "name": "790. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of approved and completed projects under the targeted agricultural modernisation scheme three in County Roscommon and County Galway since the programme commenced; and the total value of grants approved and paid in each county. [85209/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/790/"
+                      },
+                      {
+                        "name": "791. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of herds in County Roscommon and County Galway subject to bovine tuberculosis movement restrictions in each of the years 2024, 2025 and to date in 2026; and the total compensation paid to affected farmers in each county, in tabular form. [85208/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/791/"
+                      },
+                      {
+                        "name": "792. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway with outstanding payments under the agri-climate rural environment scheme for the 2024 and 2025 scheme years; and the total amount of funding outstanding in each county at the latest date available. [85207/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/792/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Animal Diseases",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "672. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of appeals concerning bovine tuberculosis valuation or compensation decisions received from farmers in County Roscommon and County Galway during 2026; and the median processing time. [87222/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/672/"
+                      },
+                      {
+                        "name": "673. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the median time between bovine tuberculosis testing and the issue of formal movement-restriction decisions for affected herds in County Roscommon and County Galway during 2026, by county. [87221/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/673/"
+                      },
+                      {
+                        "name": "674. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the median time between bovine tuberculosis testing and the issue of formal movement-restriction decisions for affected herds in County Roscommon and County Galway during 2026, by county. [87220/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/674/"
+                      },
+                      {
+                        "name": "675. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of appeals concerning bovine tuberculosis valuation or compensation decisions received from farmers in County Roscommon and County Galway during 2026; and the median processing time. [87219/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/675/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Agriculture Supports",
+                "children": [
+                  {
+                    "name": "Thursday, 28 May",
+                    "date_iso": "2026-05-28",
+                    "children": [
+                      {
+                        "name": "468. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the supports available to farmers experiencing losses in silage production or summer grazing due to persistent elevated water levels and flooding in the Shannon Callows. [40959/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/468/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "663. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway receiving State-backed farm succession or generational renewal supports in 2026, broken down by the relevant scheme. [87231/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/663/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Farm Inspections",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 March",
+                    "date_iso": "2026-03-24",
+                    "children": [
+                      {
+                        "name": "782. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farm inspections carried out in the Roscommon-Galway constituency in 2025 and 2026 to date; and the backlog currently outstanding, in tabular form. [22326/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/782/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Common Agricultural Policy",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "662. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine if his Department will publish an assessment of the expected impact of the post-2027 Common Agricultural Policy proposals on low-income suckler and sheep farms in counties such as Roscommon before finalising the State’s negotiating position. [87232/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/662/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Forestry Sector",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "666. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of afforestation and forest road licence applications relating to land in County Roscommon and County Galway awaiting decision for more than six and 12-months at the latest date available. [87228/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/666/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Farm Safety",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "667. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farm holdings in County Roscommon and County Galway that received financial assistance under the National Farm Safety Measure 2026; and the total funding paid in each county. [87227/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/667/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Organic Farming",
+                "children": [
+                  {
+                    "name": "Tuesday, 8 December",
+                    "date_iso": "2026-12-08",
+                    "children": [
+                      {
+                        "name": "669. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of applications from County Roscommon and County Galway to join the organic farming scheme in 2025 and 2026; and the number approved in each year and county. [87225/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/669/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Finance",
             "children": [
               {
@@ -4884,132 +5471,6 @@
             ]
           },
           {
-            "name": "Rural",
-            "children": [
-              {
-                "name": "Departmental Funding",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "124. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht whether he will review the eligibility criteria for the local improvement scheme ahead of the 2027 funding round, in light of reports that only 13 of 52 applications in County Roscommon were deemed eligible in 2026 (details supplied); whether his Department has examined the reasons for this low eligibility rate; and whether similar difficulties are arising in other rural counties. [85243/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/124/"
-                      },
-                      {
-                        "name": "1228. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and names of electoral divisions in County Roscommon and County Galway newly designated as eligible for CLÁR funding under the 2026 expansion of the programme. [85185/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1228/"
-                      },
-                      {
-                        "name": "1231. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total amount of capital funding awarded to community centres and community facilities in County Roscommon and County Galway in 2024, 2025and to date in 2026; broken down by funding programme and recipient. [85194/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1231/"
-                      },
-                      {
-                        "name": "1234. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total funding allocated to Roscommon County Council and Galway County Council under the local improvement scheme in each of the years 2024, 2025 and to date in 2026; and the number of applications awaiting funding in each county. [85192/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1234/"
-                      },
-                      {
-                        "name": "1236. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total funding committed and paid under the LEADER programme to projects in County Roscommon and County Galway since the commencement of the 2023–2027 programme; broken down by project and local development area. [85189/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1236/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Community Development Projects",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "1227. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of CLÁR projects approved in County Roscommon and County Galway since 2022 that have not yet been completed; and to provide the approval date, funding allocation and current status of each outstanding project. [85186/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1227/"
-                      },
-                      {
-                        "name": "1229. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the total amount of CLÁR funding approved for projects in County Roscommon and County Galway in each of the years 2024, 2025 and to date in 2026; broken down by project, location and funding amount, in tabular form. [85184/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1229/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 15 October",
-                    "date_iso": "2026-10-15",
-                    "children": [
-                      {
-                        "name": "15. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the way in which the €208 million allocated to rural development under budget 2027 will benefit communities in Roscommon and East Galway, particularly smaller towns and villages seeking investment in regeneration and community infrastructure; and if he will make a statement on the matter. [72834/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/15/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "1226. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and value of projects approved under the Town and Village Renewal Scheme in County Roscommon and County Galway in 2024, 2025 and to date in 2026; broken down by town or village, in tabular form. [85187/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1226/"
-                      },
-                      {
-                        "name": "1237. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of applications submitted by Roscommon County Council and Galway County Council under the town and village renewal scheme in each of the years 2025 and to date in 2026 that did not receive approval; and the principal reasons for those decisions. [85188/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1237/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Rural Recreation Policy",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "1232. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of projects in County Roscommon and County Galway approved under the outdoor recreation infrastructure scheme in each of the years 2024, 2025 and to date in 2026, broken down by project, location and funding amount. [85193/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1232/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Projects",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "1235. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht for a list of projects in County Roscommon and County Galway approved under the Rural Regeneration and Development Fund since 2023; specifying the total approved funding, expenditure to date, project status and anticipated completion date. [85191/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/1235/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Public Expenditure",
             "children": [
               {
@@ -5235,90 +5696,6 @@
                         "name": "81. Deputy Martin Daly asked the Minister for Social Protection for a report on the Strategic Focus Network Summit on Cost of Disability; and if he will make a statement on the matter. [46029/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/81/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Agriculture",
-            "children": [
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "789. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of participating farm holdings in the Suckler Carbon Efficiency Programme in County Roscommon and County Galway in each of the years 2024, 2025 and to date in 2026; and the total payments issued to participants in each county. [85211/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/789/"
-                      },
-                      {
-                        "name": "790. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of approved and completed projects under the targeted agricultural modernisation scheme three in County Roscommon and County Galway since the programme commenced; and the total value of grants approved and paid in each county. [85209/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/790/"
-                      },
-                      {
-                        "name": "791. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of herds in County Roscommon and County Galway subject to bovine tuberculosis movement restrictions in each of the years 2024, 2025 and to date in 2026; and the total compensation paid to affected farmers in each county, in tabular form. [85208/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/791/"
-                      },
-                      {
-                        "name": "792. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway with outstanding payments under the agri-climate rural environment scheme for the 2024 and 2025 scheme years; and the total amount of funding outstanding in each county at the latest date available. [85207/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/792/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Agriculture Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 March",
-                    "date_iso": "2026-03-24",
-                    "children": [
-                      {
-                        "name": "781. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in the Roscommon-Galway constituency awaiting ACRES and other CAP payments; and the average delay in issuing those payments, in tabular form. [22325/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/781/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Farm Inspections",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 March",
-                    "date_iso": "2026-03-24",
-                    "children": [
-                      {
-                        "name": "782. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farm inspections carried out in the Roscommon-Galway constituency in 2025 and 2026 to date; and the backlog currently outstanding, in tabular form. [22326/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-24/782/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Agriculture Supports",
-                "children": [
-                  {
-                    "name": "Thursday, 28 May",
-                    "date_iso": "2026-05-28",
-                    "children": [
-                      {
-                        "name": "468. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the supports available to farmers experiencing losses in silage production or summer grazing due to persistent elevated water levels and flooding in the Shannon Callows. [40959/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/468/"
                       }
                     ]
                   }
@@ -9808,6 +10185,303 @@
           "heading": "Enterprise Policy",
           "question": "338. Deputy Martin Daly asked the Minister for Enterprise, Tourism and Employment the number of people employed by IDA Ireland client companies in County Roscommon and the Ballinasloe area at the end of 2024 and 2025 and at the latest date available in 2026, respectively. [87234/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/338/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 662,
+          "department": "Agriculture",
+          "heading": "Common Agricultural Policy",
+          "question": "662. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine if his Department will publish an assessment of the expected impact of the post-2027 Common Agricultural Policy proposals on low-income suckler and sheep farms in counties such as Roscommon before finalising the State’s negotiating position. [87232/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/662/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 663,
+          "department": "Agriculture",
+          "heading": "Agriculture Supports",
+          "question": "663. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway receiving State-backed farm succession or generational renewal supports in 2026, broken down by the relevant scheme. [87231/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/663/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 664,
+          "department": "Agriculture",
+          "heading": "Agriculture Schemes",
+          "question": "664. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of sheep farmers in County Roscommon and County Galway participating in the 2026 sheep improvement scheme or its successor; and the total payment issued in each county to date. [87230/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/664/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 665,
+          "department": "Agriculture",
+          "heading": "Agriculture Schemes",
+          "question": "665. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine if his Department has assessed the effect of recurrent Shannon Callows flooding on farmers’ ability to meet 2026 agri-environment and land-management scheme conditions; and whether specific flexibility or extensions have been granted. [87229/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/665/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 666,
+          "department": "Agriculture",
+          "heading": "Forestry Sector",
+          "question": "666. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of afforestation and forest road licence applications relating to land in County Roscommon and County Galway awaiting decision for more than six and 12-months at the latest date available. [87228/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/666/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 667,
+          "department": "Agriculture",
+          "heading": "Farm Safety",
+          "question": "667. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farm holdings in County Roscommon and County Galway that received financial assistance under the National Farm Safety Measure 2026; and the total funding paid in each county. [87227/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/667/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 668,
+          "department": "Agriculture",
+          "heading": "Agriculture Schemes",
+          "question": "668. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of applications from County Roscommon and County Galway under the complementary income support for young farmers in 2025 and 2026; and the number approved, respectively. [87226/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/668/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 669,
+          "department": "Agriculture",
+          "heading": "Organic Farming",
+          "question": "669. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of applications from County Roscommon and County Galway to join the organic farming scheme in 2025 and 2026; and the number approved in each year and county. [87225/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/669/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 670,
+          "department": "Agriculture",
+          "heading": "Agriculture Schemes",
+          "question": "670. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway who applied for and received payments under the 2026 areas of natural constraints scheme; and the total amount paid in each county. [87224/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/670/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 671,
+          "department": "Agriculture",
+          "heading": "Agriculture Schemes",
+          "question": "671. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of farmers in County Roscommon and County Galway who applied for and received payments under the 2026 areas of natural constraints scheme; and the total amount paid in each county. [87223/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/671/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 672,
+          "department": "Agriculture",
+          "heading": "Animal Diseases",
+          "question": "672. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of appeals concerning bovine tuberculosis valuation or compensation decisions received from farmers in County Roscommon and County Galway during 2026; and the median processing time. [87222/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/672/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 673,
+          "department": "Agriculture",
+          "heading": "Animal Diseases",
+          "question": "673. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the median time between bovine tuberculosis testing and the issue of formal movement-restriction decisions for affected herds in County Roscommon and County Galway during 2026, by county. [87221/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/673/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 674,
+          "department": "Agriculture",
+          "heading": "Animal Diseases",
+          "question": "674. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the median time between bovine tuberculosis testing and the issue of formal movement-restriction decisions for affected herds in County Roscommon and County Galway during 2026, by county. [87220/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/674/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 675,
+          "department": "Agriculture",
+          "heading": "Animal Diseases",
+          "question": "675. Deputy Martin Daly asked the Minister for Agriculture, Food and the Marine the number of appeals concerning bovine tuberculosis valuation or compensation decisions received from farmers in County Roscommon and County Galway during 2026; and the median processing time. [87219/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/675/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 734,
+          "department": "Children",
+          "heading": "Disability Services",
+          "question": "734. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of people with disabilities in receipt of home support hours in each LHO area as of 1st November 2026 or latest date available, in tabular form; the number of people currently on the waiting list for same in each LHO area, in tabular form; the number waiting 0-3 months; the number waiting 3-6 months; the number waiting 6-12 months; and the number waiting 12 months plus. [87711/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/734/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 737,
+          "department": "Children",
+          "heading": "Disability Services",
+          "question": "737. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of people with disabilities in receipt of personal assistance hours in each LHO area as of 1st November 2026 or latest date available, in tabular form; the number of people currently on the waiting list for same in each LHO area; the number waiting 0-3 months; the number waiting 3-6 months; the number waiting 6-12 months; and the number waiting 12 months plus, in tabular form. [87712/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/737/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 738,
+          "department": "Children",
+          "heading": "Disabilities Assessments",
+          "question": "738. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of children as of 1 November 2026, or latest date available, awaiting a first assessment from CDNT under the 2005 Disability Act, for each local health office area, in tabular form. [87719/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/738/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 739,
+          "department": "Children",
+          "heading": "Disability Services",
+          "question": "739. Deputy Martin Daly asked the Minister for Children, Disability and Equality the number of residential places for people with a disability currently being provided as of 1 November 2026 or latest date available, by CHO area, in tabular form. [87714/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/739/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 943,
+          "department": "Health",
+          "heading": "Health Services Waiting Lists",
+          "question": "943. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy initial treatment waiting lists; the number waiting less than 4, 4-12 and more than 12 months; and if she will indicate for each category the number waiting aged 0-17 years and those aged 18 and above for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87722/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/943/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 944,
+          "department": "Health",
+          "heading": "Health Services Waiting Lists",
+          "question": "944. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy assessment waiting list; and the number waiting less than 4, 4-12 and more than 12 months; and for each category the number waiting aged 0-17 years and those aged 18 and above, for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87721/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/944/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 945,
+          "department": "Health",
+          "heading": "Health Services Waiting Lists",
+          "question": "945. Deputy Martin Daly asked the Minister for Health the number of children as of 1st November 2026, or latest date available, that were awaiting a first assessment in primary care services from the HSE under the Disability Act, 2005 for each local health office area, in tabular form. [87718/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/945/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 946,
+          "department": "Health",
+          "heading": "Health Services Waiting Lists",
+          "question": "946. Deputy Martin Daly asked the Minister for Health the number of people on the speech and language therapy further treatment waiting list; the number waiting less than 4, 4-12 and more than 12 months; and for each category the number waiting, aged 0-17 years and those aged 18 and above, for each local health area, as of 1 November 2026, or latest date available, in tabular form. [87723/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/946/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 947,
+          "department": "Health",
+          "heading": "Health Services Waiting Lists",
+          "question": "947. Deputy Martin Daly asked the Minister for Health the details, for each local health area, as of 1 November 2026 or latest date available, on the number of people on the occupational therapy first time assessment waiting list; the numbers waiting less than four months; the number waiting four-12 months; and the number waiting more than 12 months; and if she would indicate also for each category the numbers waiting aged zero-four years, five-17 years, 18-64 years and aged 65 plus. [87724/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/947/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1020,
+          "department": "Rural",
+          "heading": "Community Development Projects",
+          "question": "1020. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the amount of Departmental capital support approved in 2026 for community-led youth facilities in County Roscommon and eastern County Galway; and whether a further funding call is planned for 2027. [87208/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1020/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1021,
+          "department": "Rural",
+          "heading": "Digital Hubs",
+          "question": "1021. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of publicly supported remote-working or digital hubs in County Roscommon and eastern County Galway that reported occupancy or desk-use data in 2026; and the average utilisation rate recorded by each hub. [87207/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1021/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1022,
+          "department": "Rural",
+          "heading": "Community Development Projects",
+          "question": "1022. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the amount of funding available in 2027 to community organisations developing local emergency response and severe-weather resilience plans; and the eligibility conditions for rural groups in County Roscommon. [87206/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1022/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1023,
+          "department": "Rural",
+          "heading": "Men's Sheds",
+          "question": "1023. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of Men’s Sheds operating in County Roscommon and eastern County Galway that received State support during 2026; and the estimated number of operating sheds without such support. [87205/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1023/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1024,
+          "department": "Rural",
+          "heading": "Local Authorities",
+          "question": "1024. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the 2026 Local Enhancement Programme allocation and amount drawn down by organisations in County Roscommon and County Galway as of 1 November 2026, respectively. [87204/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1024/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1025,
+          "department": "Rural",
+          "heading": "Community Development Projects",
+          "question": "1025. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number and value of approved rural and community development grants for County Roscommon projects that remained unpaid more than 12 months after approval as of 1 November 2026, broken down by programme. [87211/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1025/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1026,
+          "department": "Rural",
+          "heading": "Voluntary Sector",
+          "question": "1026. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht if his Department has assessed the impact of rising insurance, heating and utility costs on voluntary community centres in rural counties; and whether recurring operating-cost supports are planned for 2027. [87203/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1026/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1027,
+          "department": "Rural",
+          "heading": "Community Development Projects",
+          "question": "1027. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of Community Services Programme-supported organisations and subsidised full-time-equivalent posts in County Roscommon and County Galway at the latest date available, respectively. [87202/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1027/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1028,
+          "department": "Rural",
+          "heading": "Social Enterprise Sector",
+          "question": "1028. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of social enterprises based in County Roscommon and eastern County Galway that received a national social enterprise development grant in 2025 and 2026, by the amount awarded to each organisation. [87201/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1028/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-08",
+          "questionNumber": 1029,
+          "department": "Rural",
+          "heading": "Regeneration Projects",
+          "question": "1029. Deputy Martin Daly asked the Minister for Rural and Community Development and the Gaeltacht the number of actions identified in approved Town Centre First Plans in County Roscommon and the Ballinasloe area that have been implemented to date, broken down by town and funding source. [87200/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/1029/",
           "questionType": "written"
         }
       ]
