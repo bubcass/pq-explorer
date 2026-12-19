@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Naoise-Ó-Cearúil.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 487,
+      "count": 515,
       "headingOptions": [
         "Agriculture Schemes",
         "Agriculture Supports",
@@ -68,6 +68,7 @@
         "Education Schemes",
         "Electric Vehicles",
         "Electricity Transmission Network",
+        "Employment Data",
         "Employment Rights",
         "Energy Policy",
         "Energy Prices",
@@ -78,6 +79,7 @@
         "EU Presidency",
         "EU Summits",
         "European Union",
+        "Exports Growth",
         "Financial Instruments",
         "Fiscal Policy",
         "Food Waste",
@@ -152,12 +154,14 @@
         "Social Welfare Rates",
         "Social Welfare Schemes",
         "Special Educational Needs",
+        "Sports Facilities",
         "Sports Funding",
         "Sports Organisations",
         "State Bodies",
         "Strategic Infrastructure",
         "Swimming Pools",
         "Taoiseach's Meetings and Engagements",
+        "Tax Collection",
         "Tax Credits",
         "Teaching Council of Ireland",
         "Third Level Costs",
@@ -171,9 +175,9 @@
       ],
       "insights": {
         "topHeading": "Artificial Intelligence",
-        "topHeadingCount": 76,
+        "topHeadingCount": 77,
         "topDepartment": "Health",
-        "topDepartmentCount": 66
+        "topDepartmentCount": 70
       },
       "packed": {
         "name": "Parliamentary Questions",
@@ -206,11 +210,19 @@
                 "value": 4
               },
               {
+                "name": "Primary Care Services",
+                "value": 4
+              },
+              {
                 "name": "Medical Aids and Appliances",
                 "value": 3
               },
               {
                 "name": "Health Services Staff",
+                "value": 3
+              },
+              {
+                "name": "Medicinal Products",
                 "value": 3
               },
               {
@@ -234,10 +246,6 @@
                 "value": 2
               },
               {
-                "name": "Medicinal Products",
-                "value": 2
-              },
-              {
                 "name": "Healthcare Policy",
                 "value": 2
               },
@@ -255,10 +263,6 @@
               },
               {
                 "name": "Information and Communications Technology",
-                "value": 1
-              },
-              {
-                "name": "Primary Care Services",
                 "value": 1
               },
               {
@@ -319,7 +323,15 @@
                 "value": 3
               },
               {
+                "name": "Information and Communications Technology",
+                "value": 3
+              },
+              {
                 "name": "Oideachas trí Ghaeilge",
+                "value": 2
+              },
+              {
+                "name": "School Accommodation",
                 "value": 2
               },
               {
@@ -343,10 +355,6 @@
                 "value": 1
               },
               {
-                "name": "School Accommodation",
-                "value": 1
-              },
-              {
                 "name": "Departmental Inquiries",
                 "value": 1
               },
@@ -364,12 +372,12 @@
             "name": "Transport",
             "children": [
               {
-                "name": "Bus Services",
-                "value": 13
+                "name": "Public Transport",
+                "value": 14
               },
               {
-                "name": "Public Transport",
-                "value": 12
+                "name": "Bus Services",
+                "value": 13
               },
               {
                 "name": "Rail Network",
@@ -418,18 +426,26 @@
             "children": [
               {
                 "name": "Artificial Intelligence",
-                "value": 25
+                "value": 26
+              },
+              {
+                "name": "Enterprise Policy",
+                "value": 4
+              },
+              {
+                "name": "Business Supports",
+                "value": 2
               },
               {
                 "name": "Small and Medium Enterprises",
                 "value": 2
               },
               {
-                "name": "Economic Growth",
-                "value": 1
+                "name": "Exports Growth",
+                "value": 2
               },
               {
-                "name": "Business Supports",
+                "name": "Economic Growth",
                 "value": 1
               },
               {
@@ -469,7 +485,7 @@
                 "value": 1
               },
               {
-                "name": "Enterprise Policy",
+                "name": "Research and Development",
                 "value": 1
               }
             ]
@@ -479,7 +495,7 @@
             "children": [
               {
                 "name": "Childcare Services",
-                "value": 11
+                "value": 12
               },
               {
                 "name": "Disability Issues",
@@ -645,12 +661,12 @@
                 "value": 6
               },
               {
-                "name": "Public Services Provision",
+                "name": "Capital Expenditure Programme",
                 "value": 3
               },
               {
-                "name": "Capital Expenditure Programme",
-                "value": 2
+                "name": "Public Services Provision",
+                "value": 3
               },
               {
                 "name": "Pension Provisions",
@@ -686,6 +702,55 @@
               },
               {
                 "name": "Economic Growth",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Further and Higher Education",
+            "children": [
+              {
+                "name": "Artificial Intelligence",
+                "value": 8
+              },
+              {
+                "name": "Further and Higher Education",
+                "value": 3
+              },
+              {
+                "name": "Education Policy",
+                "value": 2
+              },
+              {
+                "name": "Research and Development",
+                "value": 2
+              },
+              {
+                "name": "Third Level Costs",
+                "value": 1
+              },
+              {
+                "name": "Departmental Staff",
+                "value": 1
+              },
+              {
+                "name": "Third Level Fees",
+                "value": 1
+              },
+              {
+                "name": "Swimming Pools",
+                "value": 1
+              },
+              {
+                "name": "Education Schemes",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Employment Data",
                 "value": 1
               }
             ]
@@ -793,53 +858,12 @@
             ]
           },
           {
-            "name": "Further and Higher Education",
-            "children": [
-              {
-                "name": "Artificial Intelligence",
-                "value": 8
-              },
-              {
-                "name": "Further and Higher Education",
-                "value": 3
-              },
-              {
-                "name": "Education Policy",
-                "value": 2
-              },
-              {
-                "name": "Third Level Costs",
-                "value": 1
-              },
-              {
-                "name": "Departmental Staff",
-                "value": 1
-              },
-              {
-                "name": "Third Level Fees",
-                "value": 1
-              },
-              {
-                "name": "Swimming Pools",
-                "value": 1
-              },
-              {
-                "name": "Education Schemes",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Research and Development",
-                "value": 1
-              }
-            ]
-          },
-          {
             "name": "Culture",
             "children": [
+              {
+                "name": "Sports Funding",
+                "value": 3
+              },
               {
                 "name": "Online Safety",
                 "value": 2
@@ -857,7 +881,7 @@
                 "value": 2
               },
               {
-                "name": "Sports Funding",
+                "name": "Sports Facilities",
                 "value": 2
               },
               {
@@ -895,7 +919,7 @@
             "children": [
               {
                 "name": "Fiscal Policy",
-                "value": 3
+                "value": 4
               },
               {
                 "name": "Tax Credits",
@@ -911,6 +935,10 @@
               },
               {
                 "name": "Departmental Data",
+                "value": 2
+              },
+              {
+                "name": "Tax Collection",
                 "value": 2
               },
               {
@@ -1465,6 +1493,43 @@
                 ]
               },
               {
+                "name": "Primary Care Services",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "1063. Deputy Naoise Ó Cearúil asked the Minister for Health the current waiting time for children and young people in Kildare North to access primary care psychology services. [89827/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1063/"
+                      },
+                      {
+                        "name": "1064. Deputy Naoise Ó Cearúil asked the Minister for Health the average waiting time for assessment and for commencement of primary care speech and language therapy services. [89825/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1064/"
+                      },
+                      {
+                        "name": "1070. Deputy Naoise Ó Cearúil asked the Minister for Health the current waiting time for a child in Kildare north to access primary care paediatric occupational therapy services. [89821/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1070/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 21 April",
+                    "date_iso": "2026-04-21",
+                    "children": [
+                      {
+                        "name": "209. Deputy Naoise Ó Cearúil asked the Minister for Health the steps being taken to restore staffing to the primary care children's assessment team in CHO7; the interim diagnostic pathways that are available to children who have been informed that no clinicians are currently available to carry out assessments; and if she will make a statement on the matter. [28368/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-21/209/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Medical Aids and Appliances",
                 "children": [
                   {
@@ -1517,6 +1582,44 @@
                         "name": "2108. Deputy Naoise Ó Cearúil asked the Minister for Health the current staffing levels within the primary care occupational therapy service in Celbridge; whether there are plans to enhance capacity in this area to help meet local demand; and if she will make a statement on the matter. [42710/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-06-09/2108/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Medicinal Products",
+                "children": [
+                  {
+                    "name": "Thursday, 11 June",
+                    "date_iso": "2026-06-11",
+                    "children": [
+                      {
+                        "name": "314. Deputy Naoise Ó Cearúil asked the Minister for Health the status of the reimbursement process for givinostat for the treatment of Duchenne muscular dystrophy; the timeline for a decision following consideration by the HSE Drugs Group; the steps being taken to ensure timely access for eligible patients once a decision is made; and if she will make a statement on the matter. [44665/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-11/314/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 24 June",
+                    "date_iso": "2026-06-24",
+                    "children": [
+                      {
+                        "name": "273. Deputy Naoise Ó Cearúil asked the Minister for Health whether consideration will be given, as part of the ongoing review of medicines reimbursement, to strengthen and formalise the role of the Rare Disease Technology Review Committee; whether she will consider ensuring its early, consistent and structured involvement alongside the health technology assessment process in order to improve timely access to orphan medicines; and if she will make a statement on the matter. [48037/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-24/273/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "612. Deputy Naoise Ó Cearúil asked the Minister for Health the status of the HSE assessment of the pricing and reimbursement application for a drug (details supplied) for the treatment of phenylketonuria (PKU); the expected next steps in the assessment process; the anticipated timelines associated with those steps. [90980/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/612/"
                       }
                     ]
                   }
@@ -1652,33 +1755,6 @@
                 ]
               },
               {
-                "name": "Medicinal Products",
-                "children": [
-                  {
-                    "name": "Thursday, 11 June",
-                    "date_iso": "2026-06-11",
-                    "children": [
-                      {
-                        "name": "314. Deputy Naoise Ó Cearúil asked the Minister for Health the status of the reimbursement process for givinostat for the treatment of Duchenne muscular dystrophy; the timeline for a decision following consideration by the HSE Drugs Group; the steps being taken to ensure timely access for eligible patients once a decision is made; and if she will make a statement on the matter. [44665/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-11/314/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 24 June",
-                    "date_iso": "2026-06-24",
-                    "children": [
-                      {
-                        "name": "273. Deputy Naoise Ó Cearúil asked the Minister for Health whether consideration will be given, as part of the ongoing review of medicines reimbursement, to strengthen and formalise the role of the Rare Disease Technology Review Committee; whether she will consider ensuring its early, consistent and structured involvement alongside the health technology assessment process in order to improve timely access to orphan medicines; and if she will make a statement on the matter. [48037/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-24/273/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Healthcare Policy",
                 "children": [
                   {
@@ -1763,22 +1839,6 @@
                         "name": "48. Deputy Naoise Ó Cearúil asked the Minister for Health the timeline for full implementation of the digital and data-driven reforms outlined in the Waiting Time Action Plan 2026, including virtual engagement, electronic referral systems and AI-supported waiting list management; and if she will make a statement on the matter. [17543/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-03-05/48/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Primary Care Services",
-                "children": [
-                  {
-                    "name": "Tuesday, 21 April",
-                    "date_iso": "2026-04-21",
-                    "children": [
-                      {
-                        "name": "209. Deputy Naoise Ó Cearúil asked the Minister for Health the steps being taken to restore staffing to the primary care children's assessment team in CHO7; the interim diagnostic pathways that are available to children who have been informed that no clinicians are currently available to carry out assessments; and if she will make a statement on the matter. [28368/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-21/209/"
                       }
                     ]
                   }
@@ -2295,6 +2355,32 @@
                 ]
               },
               {
+                "name": "Information and Communications Technology",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "462. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth if an assessment has been undertaken of disparities in digital readiness between schools; and the way in which her Department plans to ensure that future ICT funding helps address any identified gaps. [89854/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/462/"
+                      },
+                      {
+                        "name": "463. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the way in which emerging technologies, including artificial intelligence, are being incorporated into planning for the successor to the Digital Strategy for Schools; and the supports being envisaged to ensure schools can adopt such technologies safely and effectively. [89853/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/463/"
+                      },
+                      {
+                        "name": "464. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the way in which her Department will evaluate the impact of ICT grant funding on teaching and learning outcomes; and the evidence from previous rounds of investment that is informing the development of the next digital strategy for schools. [89852/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/464/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Oideachas trí Ghaeilge",
                 "children": [
                   {
@@ -2316,6 +2402,33 @@
                         "name": "157. D'fhiafraigh Deputy Naoise Ó Cearúil den Minister for Education and Youth cad atá á dhéanamh ag a Roinn chun tacú leis an éileamh méadaithe ar rochtain ar oideachas dara leibhéal trí mheán na Gaeilge ar fud na tíre; agus an ndéanfaidh sí ráiteas ina thaobh. [40656/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/157/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "School Accommodation",
+                "children": [
+                  {
+                    "name": "Thursday, 12 February",
+                    "date_iso": "2026-02-12",
+                    "children": [
+                      {
+                        "name": "159. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the timeline for when modular accommodation will be delivered in a school (details supplied), given the ongoing emergency works issues; and if she will make a statement on the matter. [11004/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/159/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "465. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth if her Department has assessed the long-term demand for additional school places in Kilcock and surrounding areas arising from population growth; and the plans that are in place to ensure educational infrastructure keeps pace with future demand. [89836/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/465/"
                       }
                     ]
                   }
@@ -2418,22 +2531,6 @@
                 ]
               },
               {
-                "name": "School Accommodation",
-                "children": [
-                  {
-                    "name": "Thursday, 12 February",
-                    "date_iso": "2026-02-12",
-                    "children": [
-                      {
-                        "name": "159. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the timeline for when modular accommodation will be delivered in a school (details supplied), given the ongoing emergency works issues; and if she will make a statement on the matter. [11004/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/159/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Departmental Inquiries",
                 "children": [
                   {
@@ -2486,6 +2583,123 @@
           {
             "name": "Transport",
             "children": [
+              {
+                "name": "Public Transport",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "289. Deputy Naoise Ó Cearúil asked the Minister for Transport whether the NTA has carried out an assessment of unmet public transport needs in Kildare north; the way in which these findings informed route selection under the Connecting Ireland Rural Mobility Plan;; and if he will make a statement on the matter. [5565/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/289/"
+                      },
+                      {
+                        "name": "290. Deputy Naoise Ó Cearúil asked the Minister for Transport the current status of all Connecting Ireland proposals for Kildare north, including routes in planning and those with approved funding; and if he will make a statement on the matter. [5566/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/290/"
+                      },
+                      {
+                        "name": "291. Deputy Naoise Ó Cearúil asked the Minister for Transport whether additional routes or service enhancements are planned under Connecting Ireland to improve connectivity between Kilcock, Maynooth, Leixlip, and key employment and education centres; and if he will make a statement on the matter. [5567/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/291/"
+                      },
+                      {
+                        "name": "292. Deputy Naoise Ó Cearúil asked the Minister for Transport to detail the NTA’s engagement with local representatives and community groups in Kildare north in identifying priority routes for the Connecting Ireland plan; and if he will make a statement on the matter. [5568/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/292/"
+                      },
+                      {
+                        "name": "293. Deputy Naoise Ó Cearúil asked the Minister for Transport the funding allocated for Connecting Ireland route improvements in Kildare north for 2025; the way this compares with previous years; and if he will make a statement on the matter. [5569/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/293/"
+                      },
+                      {
+                        "name": "294. Deputy Naoise Ó Cearúil asked the Minister for Transport to outline any operational, staffing or funding challenges that may affect the rollout of Connecting Ireland routes in Kildare north; the measures being taken to address them;; and if he will make a statement on the matter. [5570/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/294/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 6 October",
+                    "date_iso": "2026-10-06",
+                    "children": [
+                      {
+                        "name": "55. Deputy Naoise Ó Cearúil asked the Minister for Transport the assessments undertaken by his Department and the National Transport Authority to measure public transport demand in the Kildare North constituency; and the metrics used to assess whether existing public transport capacity is meeting current and projected demand. [70113/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/55/"
+                      },
+                      {
+                        "name": "56. Deputy Naoise Ó Cearúil asked the Minister for Transport the public transport projects currently planned or under construction in the Kildare North constituency and their anticipated delivery timelines. [70112/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/56/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "237. Deputy Naoise Ó Cearúil asked the Minister for Transport the engagement his Department, the National Transport Authority and local stakeholders have had regarding the expansion of public transport services in Kilcock; and whether the introduction or reinstatement of additional Dublin Bus services is under consideration as part of future transport planning. [89832/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/237/"
+                      },
+                      {
+                        "name": "238. Deputy Naoise Ó Cearúil asked the Minister for Transport whether consideration is being given to reinstating a Dublin Bus service to Kilcock; and whether any assessment has been undertaken of current and projected demand for bus services in Kilcock. [89831/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/238/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 18 June",
+                    "date_iso": "2026-06-18",
+                    "children": [
+                      {
+                        "name": "154. Deputy Naoise Ó Cearúil asked the Minister for Transport to outline the measures being taken to improve the public transport services serving Kilcock; and if he will make a statement on the matter. [46311/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/154/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "495. Deputy Naoise Ó Cearúil asked the Minister for Transport if he will provide an update on plans under the Connecting Ireland Rural Mobility Plan to improve public transport services in Ardclough, County Kildare; the current status and anticipated timeline for the proposed route linking Celbridge to Naas General Hospital (details supplied); and if he will make a statement on the matter. [57039/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/495/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 8 October",
+                    "date_iso": "2026-10-08",
+                    "children": [
+                      {
+                        "name": "126. Deputy Naoise Ó Cearúil asked the Minister for Transport the plans to progress additional public transport infrastructure to support Naas and the wider Naas area, including the extension of DART services to Sallins/Naas, the provision of a second railway station and associated Park &amp; Ride facility to serve the Naas area, and the proposed Naas urban bus service; the current status of each proposal. [71336/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/126/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 12 November",
+                    "date_iso": "2026-11-12",
+                    "children": [
+                      {
+                        "name": "131. Deputy Naoise Ó Cearúil asked the Minister for Transport if the National Transport Authority has assessed gaps in public transport inter-connectivity within Kildare north, particularly the availability of direct services between neighbouring towns and key education, employment and service centres. [80177/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/131/"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "name": "Bus Services",
                 "children": [
@@ -2605,107 +2819,6 @@
                         "name": "124. Deputy Naoise Ó Cearúil asked the Minister for Transport the reasoning behind the proposed removal of the direct 126D bus service to Dublin City University as part of the revised 126 corridor; the assessment carried out of the impact on students currently using the service; and whether the National Transport Authority will consider retaining direct peak-time services to DCU where demand exists. [67344/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-24/124/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Public Transport",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "289. Deputy Naoise Ó Cearúil asked the Minister for Transport whether the NTA has carried out an assessment of unmet public transport needs in Kildare north; the way in which these findings informed route selection under the Connecting Ireland Rural Mobility Plan;; and if he will make a statement on the matter. [5565/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/289/"
-                      },
-                      {
-                        "name": "290. Deputy Naoise Ó Cearúil asked the Minister for Transport the current status of all Connecting Ireland proposals for Kildare north, including routes in planning and those with approved funding; and if he will make a statement on the matter. [5566/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/290/"
-                      },
-                      {
-                        "name": "291. Deputy Naoise Ó Cearúil asked the Minister for Transport whether additional routes or service enhancements are planned under Connecting Ireland to improve connectivity between Kilcock, Maynooth, Leixlip, and key employment and education centres; and if he will make a statement on the matter. [5567/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/291/"
-                      },
-                      {
-                        "name": "292. Deputy Naoise Ó Cearúil asked the Minister for Transport to detail the NTA’s engagement with local representatives and community groups in Kildare north in identifying priority routes for the Connecting Ireland plan; and if he will make a statement on the matter. [5568/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/292/"
-                      },
-                      {
-                        "name": "293. Deputy Naoise Ó Cearúil asked the Minister for Transport the funding allocated for Connecting Ireland route improvements in Kildare north for 2025; the way this compares with previous years; and if he will make a statement on the matter. [5569/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/293/"
-                      },
-                      {
-                        "name": "294. Deputy Naoise Ó Cearúil asked the Minister for Transport to outline any operational, staffing or funding challenges that may affect the rollout of Connecting Ireland routes in Kildare north; the measures being taken to address them;; and if he will make a statement on the matter. [5570/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/294/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 6 October",
-                    "date_iso": "2026-10-06",
-                    "children": [
-                      {
-                        "name": "55. Deputy Naoise Ó Cearúil asked the Minister for Transport the assessments undertaken by his Department and the National Transport Authority to measure public transport demand in the Kildare North constituency; and the metrics used to assess whether existing public transport capacity is meeting current and projected demand. [70113/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/55/"
-                      },
-                      {
-                        "name": "56. Deputy Naoise Ó Cearúil asked the Minister for Transport the public transport projects currently planned or under construction in the Kildare North constituency and their anticipated delivery timelines. [70112/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/56/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 18 June",
-                    "date_iso": "2026-06-18",
-                    "children": [
-                      {
-                        "name": "154. Deputy Naoise Ó Cearúil asked the Minister for Transport to outline the measures being taken to improve the public transport services serving Kilcock; and if he will make a statement on the matter. [46311/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-18/154/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "495. Deputy Naoise Ó Cearúil asked the Minister for Transport if he will provide an update on plans under the Connecting Ireland Rural Mobility Plan to improve public transport services in Ardclough, County Kildare; the current status and anticipated timeline for the proposed route linking Celbridge to Naas General Hospital (details supplied); and if he will make a statement on the matter. [57039/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/495/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 8 October",
-                    "date_iso": "2026-10-08",
-                    "children": [
-                      {
-                        "name": "126. Deputy Naoise Ó Cearúil asked the Minister for Transport the plans to progress additional public transport infrastructure to support Naas and the wider Naas area, including the extension of DART services to Sallins/Naas, the provision of a second railway station and associated Park &amp; Ride facility to serve the Naas area, and the proposed Naas urban bus service; the current status of each proposal. [71336/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-08/126/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 12 November",
-                    "date_iso": "2026-11-12",
-                    "children": [
-                      {
-                        "name": "131. Deputy Naoise Ó Cearúil asked the Minister for Transport if the National Transport Authority has assessed gaps in public transport inter-connectivity within Kildare north, particularly the availability of direct services between neighbouring towns and key education, employment and service centres. [80177/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/131/"
                       }
                     ]
                   }
@@ -3207,6 +3320,81 @@
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-10/91/"
                       }
                     ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "308. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the extent to which emerging evidence of weaker employment growth among younger workers in knowledge-intensive sectors is informing his Department's approach to artificial intelligence policy; and the measures being taken to ensure AI adoption enhances rather than reduces entry-level employment opportunities. [89850/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/308/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Enterprise Policy",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "312. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline which remaining actions within the Action Plan on Competitiveness and Productivity, his Department considers most critical to sustaining Ireland’s competitiveness. [89844/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/312/"
+                      },
+                      {
+                        "name": "313. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which the Action Plan on Competitiveness and Productivity is supporting economic growth in regional areas; and the measures that are being taken to ensure smaller enterprises can benefit from the plan's implementation. [89843/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/313/"
+                      },
+                      {
+                        "name": "315. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline the metrics being used to assess the effectiveness of the Action Plan on Competitiveness and Productivity; and the way in which his Department will evaluate whether the measures implemented are translating into improved productivity growth and business competitiveness. [89840/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/315/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "86. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the action he is taking to improve engagement between regulators and the enterprise sector. [90674/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/86/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Business Supports",
+                "children": [
+                  {
+                    "name": "Tuesday, 13 January",
+                    "date_iso": "2026-01-13",
+                    "children": [
+                      {
+                        "name": "143. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment his plans for additional supports for SMEs and investment in overseas in-market promotion to deliver on the Action Plan on Market Diversification; and if he will make a statement on the matter. [1538/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-13/143/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "311. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline the support being provided to Irish companies to diversify their exports into new international markets; and whether any assessment has been undertaken of the impact of these efforts to date. [89845/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/311/"
+                      }
+                    ]
                   }
                 ]
               },
@@ -3238,6 +3426,27 @@
                 ]
               },
               {
+                "name": "Exports Growth",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "309. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which his Department is seeking to improve the resilience of Irish exporters in light of increasing global economic uncertainty; and the role market diversification that is expected to play in that regard. [89847/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/309/"
+                      },
+                      {
+                        "name": "310. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the practical supports that are available to assist SMEs seeking to enter new export markets under the Action Plan for Market Diversification; and whether additional measures are under consideration. [89846/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/310/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Economic Growth",
                 "children": [
                   {
@@ -3248,22 +3457,6 @@
                         "name": "134. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment for a report on the implementation of the new Action Plan on Competitiveness and Productivity; and if he will make a statement on the matter. [1539/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-01-13/134/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Business Supports",
-                "children": [
-                  {
-                    "name": "Tuesday, 13 January",
-                    "date_iso": "2026-01-13",
-                    "children": [
-                      {
-                        "name": "143. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment his plans for additional supports for SMEs and investment in overseas in-market promotion to deliver on the Action Plan on Market Diversification; and if he will make a statement on the matter. [1538/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-13/143/"
                       }
                     ]
                   }
@@ -3414,16 +3607,16 @@
                 ]
               },
               {
-                "name": "Enterprise Policy",
+                "name": "Research and Development",
                 "children": [
                   {
-                    "name": "Thursday, 17 December",
-                    "date_iso": "2026-12-17",
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
                     "children": [
                       {
-                        "name": "86. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the action he is taking to improve engagement between regulators and the enterprise sector. [90674/26]",
+                        "name": "314. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which the research, Development and Innovation Compass is expected to strengthen Ireland’s innovation ecosystem; and the benefits these initiatives are expected to deliver for indigenous enterprises. [89842/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/86/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/314/"
                       }
                     ]
                   }
@@ -3519,6 +3712,17 @@
                         "name": "690. Deputy Naoise Ó Cearúil asked the Minister for Children, Disability and Equality the measures being taken to increase childcare capacity in the Kilshanroe, Johnstownbridge, Carbury and Enfield areas of county Kildare; and whether an assessment has been carried out of childcare demand and available capacity in these rapidly growing communities. [72572/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/690/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "793. Deputy Naoise Ó Cearúil asked the Minister for Children, Disability and Equality the supports available to facilitate the expansion of childcare provision in rapidly growing communities such as Kilcock; and if her Department has identified any capacity gaps requiring intervention. [89835/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/793/"
                       }
                     ]
                   }
@@ -4434,6 +4638,44 @@
                 ]
               },
               {
+                "name": "Capital Expenditure Programme",
+                "children": [
+                  {
+                    "name": "Thursday, 12 February",
+                    "date_iso": "2026-02-12",
+                    "children": [
+                      {
+                        "name": "33. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to outline the core functions and expected outputs of the new centre of excellence within the Major Projects Delivery Service, with reference to project appraisal, governance and cost-management standards; and if he will make a statement on the matter. [10996/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/33/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 22 October",
+                    "date_iso": "2026-10-22",
+                    "children": [
+                      {
+                        "name": "33. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation his assessment of the factors contributing to capital expenditure running below profile in 2026 as outlined in August's Fiscal Monitor; and the implications this may have for the timely delivery of housing, transport, water and energy infrastructure projects. [68544/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/33/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "287. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the way in which projected population growth in Kilcock is being reflected in national infrastructure planning; and whether any targeted investment is planned to address capacity pressures in the town. [89833/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/287/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Public Services Provision",
                 "children": [
                   {
@@ -4466,33 +4708,6 @@
                         "name": "33. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the way in which his Department intends to measure the success of the Public Service Data Strategy 2030, and the contribution that improved data sharing, analytics and data governance are expected to make to more effective policymaking, public service delivery and public sector productivity. [87123/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/33/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Capital Expenditure Programme",
-                "children": [
-                  {
-                    "name": "Thursday, 12 February",
-                    "date_iso": "2026-02-12",
-                    "children": [
-                      {
-                        "name": "33. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to outline the core functions and expected outputs of the new centre of excellence within the Major Projects Delivery Service, with reference to project appraisal, governance and cost-management standards; and if he will make a statement on the matter. [10996/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/33/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 22 October",
-                    "date_iso": "2026-10-22",
-                    "children": [
-                      {
-                        "name": "33. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation his assessment of the factors contributing to capital expenditure running below profile in 2026 as outlined in August's Fiscal Monitor; and the implications this may have for the timely delivery of housing, transport, water and energy infrastructure projects. [68544/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/33/"
                       }
                     ]
                   }
@@ -4669,6 +4884,290 @@
                         "name": "299. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the way in which his Department assesses whether increased levels of public investment are enhancing the productive capacity of the economy and supporting sustainable economic growth over the medium to long term. [87117/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/299/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Further and Higher Education",
+            "children": [
+              {
+                "name": "Artificial Intelligence",
+                "children": [
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "3451. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether any artificial intelligence tools or systems are currently being used within his Department or in agencies under its remit; the purposes for which these tools are being used; whether any departmental guidance or governance structures have been developed to support their responsible use; and if he will make a statement on the matter. [24459/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3451/"
+                      },
+                      {
+                        "name": "3476. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which his Department is aligning skills and training programmes with the Central Bank's recent findings on AI related labour market risks, particularly for workers in roles identified as highly automatable; and if he will make a statement on the matter. [26061/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3476/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 25 November",
+                    "date_iso": "2026-11-25",
+                    "children": [
+                      {
+                        "name": "300. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science his assessment of whether Ireland has a sufficient pipeline of AI researchers, engineers and specialists to meet future demand; and the actions being taken to address identified skills shortages. [83961/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/300/"
+                      },
+                      {
+                        "name": "301. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science his assessment of the impact that artificial intelligence may have on graduate employment opportunities and entry-level professional roles; and the steps being taken to ensure graduates can successfully transition into the workforce as AI adoption increases. [83960/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/301/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 13 May",
+                    "date_iso": "2026-05-13",
+                    "children": [
+                      {
+                        "name": "267. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether universities have been asked to report on the prevalence of generative AI use among students and staff; the risks have been identified for academic integrity and research quality; and if he will make a statement on the matter. [35521/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-13/267/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 28 May",
+                    "date_iso": "2026-05-28",
+                    "children": [
+                      {
+                        "name": "752. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will examine the establishment of a National AI Workplace Transition Programme to proactively support workers whose roles may be significantly altered or displaced by artificial intelligence and automation technologies over the coming years, through measures including retraining supports, employer partnership schemes and targeted upskilling initiatives; and if he will make a statement on the matter. [40673/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/752/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 2 July",
+                    "date_iso": "2026-07-02",
+                    "children": [
+                      {
+                        "name": "113. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the outcomes and next steps arising from the recent AI workforce readiness national skills roundtable; the way in which these findings will inform measures to address AI-related skills needs and strengthen co-ordination across the education and training system, industry, and Government; and if he will make a statement on the matter. [49822/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-02/113/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "1486. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether his Department has assessed the future workforce skills that will be required to support increased adoption of artificial intelligence among Irish businesses over the next five years; and whether new training, apprenticeship or micro-credential programmes are planned to address anticipated gaps. [64244/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1486/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Further and Higher Education",
+                "children": [
+                  {
+                    "name": "Tuesday, 12 May",
+                    "date_iso": "2026-05-12",
+                    "children": [
+                      {
+                        "name": "169. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will review the application of SUSI's \"equivalent or lower qualification\" rule in cases where a Level 9 psychology conversion programme serves as an alternative to an undergraduate psychology degree, resulting in students being ineligible for support for the next required stage of training; and if he will make a statement on the matter. [34846/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-12/169/"
+                      },
+                      {
+                        "name": "180. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way the new Offshore Renewable Energy Career Chart will support delivery of the skills pipeline identified in the Offshore Wind Skills Action Plan 2024, particularly in meeting Ireland’s offshore wind targets; and if he will make a statement on the matter. [34847/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-12/180/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 23 April",
+                    "date_iso": "2026-04-23",
+                    "children": [
+                      {
+                        "name": "231. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the measures being taken to address projected construction-sector labour shortages over the coming years, in order to ensure that national housing and infrastructure delivery targets remain achievable; and if he will make a statement on the matter. [17540/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-23/231/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Education Policy",
+                "children": [
+                  {
+                    "name": "Thursday, 29 January",
+                    "date_iso": "2026-01-29",
+                    "children": [
+                      {
+                        "name": "163. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the implementation of the sustainable funding model for higher education, and when institutions can expect the full funding framework to be in place in 2026; and if he will make a statement on the matter. [6883/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-29/163/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 5 November",
+                    "date_iso": "2026-11-05",
+                    "children": [
+                      {
+                        "name": "201. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the INSPIRE Research Infrastructure Programme; the investment being made available to higher-education institutions; and how the programme will support Irish research, regional development and economic competitiveness. [71713/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/201/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Research and Development",
+                "children": [
+                  {
+                    "name": "Thursday, 5 November",
+                    "date_iso": "2026-11-05",
+                    "children": [
+                      {
+                        "name": "171. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the expansion of the Tyndall National Institute and the Government’s investment in semiconductor research, artificial intelligence, high-performance computing and quantum technologies. [71707/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/171/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "1164. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which the INSPIRE Research Infrastructure Programme is expected to strengthen Ireland’s innovation ecosystem; and the benefits it is expected to deliver for indigenous enterprises. [91023/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1164/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Third Level Costs",
+                "children": [
+                  {
+                    "name": "Thursday, 29 January",
+                    "date_iso": "2026-01-29",
+                    "children": [
+                      {
+                        "name": "89. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the measures being considered for 2026 to support students with accommodation and living costs, including any planned adjustments to SUSI thresholds; and if he will make a statement on the matter. [6882/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-29/89/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Staff",
+                "children": [
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "3465. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the number of civil and public servants in her Department and agencies under its remit who have received training in AI, data literacy, or digital skills in the past year; and if he will make a statement on the matter. [25036/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3465/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Third Level Fees",
+                "children": [
+                  {
+                    "name": "Thursday, 23 April",
+                    "date_iso": "2026-04-23",
+                    "children": [
+                      {
+                        "name": "221. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if supports or grants are available for Irish students undertaking specialist artistic third level training abroad that is not available in Ireland; and if he will make a statement on the matter. [21628/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-23/221/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Swimming Pools",
+                "children": [
+                  {
+                    "name": "Thursday, 2 July",
+                    "date_iso": "2026-07-02",
+                    "children": [
+                      {
+                        "name": "135. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science to clarify the situation regarding the refurbishment of the swimming pool at a location (details supplied). [49823/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-02/135/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Education Schemes",
+                "children": [
+                  {
+                    "name": "Thursday, 9 July",
+                    "date_iso": "2026-07-09",
+                    "children": [
+                      {
+                        "name": "479. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will review the SUSI assessment process for applicants who receive little or no financial support from their parents but are unable to qualify as formally estranged and therefore continue to be assessed on parental income; whether alternative pathways to establish financial independence are being considered; and if he will make a statement on the matter. [52378/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/479/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "2361. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the number of students enrolled in artificial intelligence, machine learning and related courses in higher education institutions in the past five years; and the projected demand for such graduates to 2030. [77255/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2361/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Employment Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "1161. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which recent evidence of weaker employment growth among younger workers is informing future skills planning; and if adjustments are being considered to ensure education and training pathways remain aligned with labour market demand. [89851/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1161/"
                       }
                     ]
                   }
@@ -5240,265 +5739,46 @@
             ]
           },
           {
-            "name": "Further and Higher Education",
-            "children": [
-              {
-                "name": "Artificial Intelligence",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "3451. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether any artificial intelligence tools or systems are currently being used within his Department or in agencies under its remit; the purposes for which these tools are being used; whether any departmental guidance or governance structures have been developed to support their responsible use; and if he will make a statement on the matter. [24459/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3451/"
-                      },
-                      {
-                        "name": "3476. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which his Department is aligning skills and training programmes with the Central Bank's recent findings on AI related labour market risks, particularly for workers in roles identified as highly automatable; and if he will make a statement on the matter. [26061/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3476/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 25 November",
-                    "date_iso": "2026-11-25",
-                    "children": [
-                      {
-                        "name": "300. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science his assessment of whether Ireland has a sufficient pipeline of AI researchers, engineers and specialists to meet future demand; and the actions being taken to address identified skills shortages. [83961/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/300/"
-                      },
-                      {
-                        "name": "301. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science his assessment of the impact that artificial intelligence may have on graduate employment opportunities and entry-level professional roles; and the steps being taken to ensure graduates can successfully transition into the workforce as AI adoption increases. [83960/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-25/301/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 13 May",
-                    "date_iso": "2026-05-13",
-                    "children": [
-                      {
-                        "name": "267. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether universities have been asked to report on the prevalence of generative AI use among students and staff; the risks have been identified for academic integrity and research quality; and if he will make a statement on the matter. [35521/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-13/267/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 28 May",
-                    "date_iso": "2026-05-28",
-                    "children": [
-                      {
-                        "name": "752. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will examine the establishment of a National AI Workplace Transition Programme to proactively support workers whose roles may be significantly altered or displaced by artificial intelligence and automation technologies over the coming years, through measures including retraining supports, employer partnership schemes and targeted upskilling initiatives; and if he will make a statement on the matter. [40673/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/752/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 2 July",
-                    "date_iso": "2026-07-02",
-                    "children": [
-                      {
-                        "name": "113. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the outcomes and next steps arising from the recent AI workforce readiness national skills roundtable; the way in which these findings will inform measures to address AI-related skills needs and strengthen co-ordination across the education and training system, industry, and Government; and if he will make a statement on the matter. [49822/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-02/113/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "1486. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science whether his Department has assessed the future workforce skills that will be required to support increased adoption of artificial intelligence among Irish businesses over the next five years; and whether new training, apprenticeship or micro-credential programmes are planned to address anticipated gaps. [64244/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1486/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Further and Higher Education",
-                "children": [
-                  {
-                    "name": "Tuesday, 12 May",
-                    "date_iso": "2026-05-12",
-                    "children": [
-                      {
-                        "name": "169. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will review the application of SUSI's \"equivalent or lower qualification\" rule in cases where a Level 9 psychology conversion programme serves as an alternative to an undergraduate psychology degree, resulting in students being ineligible for support for the next required stage of training; and if he will make a statement on the matter. [34846/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-12/169/"
-                      },
-                      {
-                        "name": "180. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way the new Offshore Renewable Energy Career Chart will support delivery of the skills pipeline identified in the Offshore Wind Skills Action Plan 2024, particularly in meeting Ireland’s offshore wind targets; and if he will make a statement on the matter. [34847/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-12/180/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 23 April",
-                    "date_iso": "2026-04-23",
-                    "children": [
-                      {
-                        "name": "231. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the measures being taken to address projected construction-sector labour shortages over the coming years, in order to ensure that national housing and infrastructure delivery targets remain achievable; and if he will make a statement on the matter. [17540/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-23/231/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Education Policy",
-                "children": [
-                  {
-                    "name": "Thursday, 29 January",
-                    "date_iso": "2026-01-29",
-                    "children": [
-                      {
-                        "name": "163. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the implementation of the sustainable funding model for higher education, and when institutions can expect the full funding framework to be in place in 2026; and if he will make a statement on the matter. [6883/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-29/163/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 5 November",
-                    "date_iso": "2026-11-05",
-                    "children": [
-                      {
-                        "name": "201. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the INSPIRE Research Infrastructure Programme; the investment being made available to higher-education institutions; and how the programme will support Irish research, regional development and economic competitiveness. [71713/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/201/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Third Level Costs",
-                "children": [
-                  {
-                    "name": "Thursday, 29 January",
-                    "date_iso": "2026-01-29",
-                    "children": [
-                      {
-                        "name": "89. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the measures being considered for 2026 to support students with accommodation and living costs, including any planned adjustments to SUSI thresholds; and if he will make a statement on the matter. [6882/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-29/89/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Staff",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "3465. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the number of civil and public servants in her Department and agencies under its remit who have received training in AI, data literacy, or digital skills in the past year; and if he will make a statement on the matter. [25036/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3465/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Third Level Fees",
-                "children": [
-                  {
-                    "name": "Thursday, 23 April",
-                    "date_iso": "2026-04-23",
-                    "children": [
-                      {
-                        "name": "221. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if supports or grants are available for Irish students undertaking specialist artistic third level training abroad that is not available in Ireland; and if he will make a statement on the matter. [21628/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-23/221/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Swimming Pools",
-                "children": [
-                  {
-                    "name": "Thursday, 2 July",
-                    "date_iso": "2026-07-02",
-                    "children": [
-                      {
-                        "name": "135. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science to clarify the situation regarding the refurbishment of the swimming pool at a location (details supplied). [49823/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-02/135/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Education Schemes",
-                "children": [
-                  {
-                    "name": "Thursday, 9 July",
-                    "date_iso": "2026-07-09",
-                    "children": [
-                      {
-                        "name": "479. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science if he will review the SUSI assessment process for applicants who receive little or no financial support from their parents but are unable to qualify as formally estranged and therefore continue to be assessed on parental income; whether alternative pathways to establish financial independence are being considered; and if he will make a statement on the matter. [52378/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-09/479/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "2361. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the number of students enrolled in artificial intelligence, machine learning and related courses in higher education institutions in the past five years; and the projected demand for such graduates to 2030. [77255/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/2361/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Research and Development",
-                "children": [
-                  {
-                    "name": "Thursday, 5 November",
-                    "date_iso": "2026-11-05",
-                    "children": [
-                      {
-                        "name": "171. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science for an update on the expansion of the Tyndall National Institute and the Government’s investment in semiconductor research, artificial intelligence, high-performance computing and quantum technologies. [71707/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-05/171/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Culture",
             "children": [
+              {
+                "name": "Sports Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "122. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the way in which population growth, existing facility provision and projected demand will be considered in the allocation of sports capital funding provided for under budget 2027, particularly in rapidly growing constituencies such as Kildare North. [74017/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/122/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 17 November",
+                    "date_iso": "2026-11-17",
+                    "children": [
+                      {
+                        "name": "141. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport to outline the specific new initiatives that will be delivered under the International Sports Diplomacy Strategy 2026-2030; and the metrics that will be used to assess their success. [81243/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/141/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "501. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the measures being taken to increase participation in sport among children and young people in Kildare north; and if targeted initiatives are planned for areas experiencing significant population growth. [89837/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/501/"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "name": "Online Safety",
                 "children": [
@@ -5596,27 +5876,21 @@
                 ]
               },
               {
-                "name": "Sports Funding",
+                "name": "Sports Facilities",
                 "children": [
                   {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
                     "children": [
                       {
-                        "name": "122. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the way in which population growth, existing facility provision and projected demand will be considered in the allocation of sports capital funding provided for under budget 2027, particularly in rapidly growing constituencies such as Kildare North. [74017/26]",
+                        "name": "499. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the steps being taken to improve access to sports facilities for communities where existing clubs are experiencing capacity constraints due to increased demand. [89839/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/122/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 17 November",
-                    "date_iso": "2026-11-17",
-                    "children": [
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/499/"
+                      },
                       {
-                        "name": "141. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport to outline the specific new initiatives that will be delivered under the International Sports Diplomacy Strategy 2026-2030; and the metrics that will be used to assess their success. [81243/26]",
+                        "name": "500. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport if an assessment has been undertaken of future demand for sports and recreational facilities in Kildare north; and if so, the way in which this is informing decisions under the National Sports Policy. [89838/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-17/141/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/500/"
                       }
                     ]
                   }
@@ -5768,6 +6042,17 @@
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/269/"
                       }
                     ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "274. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the way in which projected costs associated with population ageing and climate action are being reflected in medium and long-term fiscal planning; and whether he is satisfied that sufficient provision is being made for these. [89861/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/274/"
+                      }
+                    ]
                   }
                 ]
               },
@@ -5866,6 +6151,27 @@
                         "name": "412. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the estimated full-year Exchequer cost of increasing the standard rate income tax band available to recipients of the single person child carer credit from €48,000 to €53,000; and the cost of increasing the value of the single person child carer credit from €1,900 to €1,950. [65104/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/412/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Collection",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "275. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the way in which his Department is seeking to ensure that temporary or volatile revenue sources do not become embedded in permanent spending commitments. [89860/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/275/"
+                      },
+                      {
+                        "name": "276. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the extent to which the concentration of corporation tax receipts among a small number of multinational firms features in the Government's assessment of fiscal risk; and the measures being taken to mitigate that risk. [89859/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/276/"
                       }
                     ]
                   }
@@ -11133,6 +11439,249 @@
           "questionType": "written"
         },
         {
+          "date_iso": "2026-12-15",
+          "questionNumber": 237,
+          "department": "Transport",
+          "heading": "Public Transport",
+          "question": "237. Deputy Naoise Ó Cearúil asked the Minister for Transport the engagement his Department, the National Transport Authority and local stakeholders have had regarding the expansion of public transport services in Kilcock; and whether the introduction or reinstatement of additional Dublin Bus services is under consideration as part of future transport planning. [89832/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/237/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 238,
+          "department": "Transport",
+          "heading": "Public Transport",
+          "question": "238. Deputy Naoise Ó Cearúil asked the Minister for Transport whether consideration is being given to reinstating a Dublin Bus service to Kilcock; and whether any assessment has been undertaken of current and projected demand for bus services in Kilcock. [89831/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/238/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 274,
+          "department": "Finance",
+          "heading": "Fiscal Policy",
+          "question": "274. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the way in which projected costs associated with population ageing and climate action are being reflected in medium and long-term fiscal planning; and whether he is satisfied that sufficient provision is being made for these. [89861/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/274/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 275,
+          "department": "Finance",
+          "heading": "Tax Collection",
+          "question": "275. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the way in which his Department is seeking to ensure that temporary or volatile revenue sources do not become embedded in permanent spending commitments. [89860/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/275/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 276,
+          "department": "Finance",
+          "heading": "Tax Collection",
+          "question": "276. Deputy Naoise Ó Cearúil asked the Tánaiste and Minister for Finance the extent to which the concentration of corporation tax receipts among a small number of multinational firms features in the Government's assessment of fiscal risk; and the measures being taken to mitigate that risk. [89859/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/276/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 287,
+          "department": "Public Expenditure",
+          "heading": "Capital Expenditure Programme",
+          "question": "287. Deputy Naoise Ó Cearúil asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation the way in which projected population growth in Kilcock is being reflected in national infrastructure planning; and whether any targeted investment is planned to address capacity pressures in the town. [89833/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/287/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 308,
+          "department": "Enterprise",
+          "heading": "Artificial Intelligence",
+          "question": "308. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the extent to which emerging evidence of weaker employment growth among younger workers in knowledge-intensive sectors is informing his Department's approach to artificial intelligence policy; and the measures being taken to ensure AI adoption enhances rather than reduces entry-level employment opportunities. [89850/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/308/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 309,
+          "department": "Enterprise",
+          "heading": "Exports Growth",
+          "question": "309. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which his Department is seeking to improve the resilience of Irish exporters in light of increasing global economic uncertainty; and the role market diversification that is expected to play in that regard. [89847/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/309/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 310,
+          "department": "Enterprise",
+          "heading": "Exports Growth",
+          "question": "310. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the practical supports that are available to assist SMEs seeking to enter new export markets under the Action Plan for Market Diversification; and whether additional measures are under consideration. [89846/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/310/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 311,
+          "department": "Enterprise",
+          "heading": "Business Supports",
+          "question": "311. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline the support being provided to Irish companies to diversify their exports into new international markets; and whether any assessment has been undertaken of the impact of these efforts to date. [89845/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/311/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 312,
+          "department": "Enterprise",
+          "heading": "Enterprise Policy",
+          "question": "312. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline which remaining actions within the Action Plan on Competitiveness and Productivity, his Department considers most critical to sustaining Ireland’s competitiveness. [89844/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/312/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 313,
+          "department": "Enterprise",
+          "heading": "Enterprise Policy",
+          "question": "313. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which the Action Plan on Competitiveness and Productivity is supporting economic growth in regional areas; and the measures that are being taken to ensure smaller enterprises can benefit from the plan's implementation. [89843/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/313/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 314,
+          "department": "Enterprise",
+          "heading": "Research and Development",
+          "question": "314. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the way in which the research, Development and Innovation Compass is expected to strengthen Ireland’s innovation ecosystem; and the benefits these initiatives are expected to deliver for indigenous enterprises. [89842/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/314/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 315,
+          "department": "Enterprise",
+          "heading": "Enterprise Policy",
+          "question": "315. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment to outline the metrics being used to assess the effectiveness of the Action Plan on Competitiveness and Productivity; and the way in which his Department will evaluate whether the measures implemented are translating into improved productivity growth and business competitiveness. [89840/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/315/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 462,
+          "department": "Education",
+          "heading": "Information and Communications Technology",
+          "question": "462. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth if an assessment has been undertaken of disparities in digital readiness between schools; and the way in which her Department plans to ensure that future ICT funding helps address any identified gaps. [89854/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/462/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 463,
+          "department": "Education",
+          "heading": "Information and Communications Technology",
+          "question": "463. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the way in which emerging technologies, including artificial intelligence, are being incorporated into planning for the successor to the Digital Strategy for Schools; and the supports being envisaged to ensure schools can adopt such technologies safely and effectively. [89853/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/463/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 464,
+          "department": "Education",
+          "heading": "Information and Communications Technology",
+          "question": "464. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth the way in which her Department will evaluate the impact of ICT grant funding on teaching and learning outcomes; and the evidence from previous rounds of investment that is informing the development of the next digital strategy for schools. [89852/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/464/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 465,
+          "department": "Education",
+          "heading": "School Accommodation",
+          "question": "465. Deputy Naoise Ó Cearúil asked the Minister for Education and Youth if her Department has assessed the long-term demand for additional school places in Kilcock and surrounding areas arising from population growth; and the plans that are in place to ensure educational infrastructure keeps pace with future demand. [89836/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/465/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 499,
+          "department": "Culture",
+          "heading": "Sports Facilities",
+          "question": "499. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the steps being taken to improve access to sports facilities for communities where existing clubs are experiencing capacity constraints due to increased demand. [89839/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/499/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 500,
+          "department": "Culture",
+          "heading": "Sports Facilities",
+          "question": "500. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport if an assessment has been undertaken of future demand for sports and recreational facilities in Kildare north; and if so, the way in which this is informing decisions under the National Sports Policy. [89838/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/500/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 501,
+          "department": "Culture",
+          "heading": "Sports Funding",
+          "question": "501. Deputy Naoise Ó Cearúil asked the Minister for Culture, Communications and Sport the measures being taken to increase participation in sport among children and young people in Kildare north; and if targeted initiatives are planned for areas experiencing significant population growth. [89837/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/501/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 793,
+          "department": "Children",
+          "heading": "Childcare Services",
+          "question": "793. Deputy Naoise Ó Cearúil asked the Minister for Children, Disability and Equality the supports available to facilitate the expansion of childcare provision in rapidly growing communities such as Kilcock; and if her Department has identified any capacity gaps requiring intervention. [89835/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/793/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 1063,
+          "department": "Health",
+          "heading": "Primary Care Services",
+          "question": "1063. Deputy Naoise Ó Cearúil asked the Minister for Health the current waiting time for children and young people in Kildare North to access primary care psychology services. [89827/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1063/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 1064,
+          "department": "Health",
+          "heading": "Primary Care Services",
+          "question": "1064. Deputy Naoise Ó Cearúil asked the Minister for Health the average waiting time for assessment and for commencement of primary care speech and language therapy services. [89825/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1064/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 1070,
+          "department": "Health",
+          "heading": "Primary Care Services",
+          "question": "1070. Deputy Naoise Ó Cearúil asked the Minister for Health the current waiting time for a child in Kildare north to access primary care paediatric occupational therapy services. [89821/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1070/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 1161,
+          "department": "Further and Higher Education",
+          "heading": "Employment Data",
+          "question": "1161. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which recent evidence of weaker employment growth among younger workers is informing future skills planning; and if adjustments are being considered to ensure education and training pathways remain aligned with labour market demand. [89851/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1161/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 1164,
+          "department": "Further and Higher Education",
+          "heading": "Research and Development",
+          "question": "1164. Deputy Naoise Ó Cearúil asked the Minister for Further and Higher Education, Research, Innovation and Science the way in which the INSPIRE Research Infrastructure Programme is expected to strengthen Ireland’s innovation ecosystem; and the benefits it is expected to deliver for indigenous enterprises. [91023/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/1164/",
+          "questionType": "written"
+        },
+        {
           "date_iso": "2026-12-17",
           "questionNumber": 86,
           "department": "Enterprise",
@@ -11140,6 +11689,15 @@
           "question": "86. Deputy Naoise Ó Cearúil asked the Minister for Enterprise, Tourism and Employment the action he is taking to improve engagement between regulators and the enterprise sector. [90674/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/86/",
           "questionType": "oral"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 612,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "612. Deputy Naoise Ó Cearúil asked the Minister for Health the status of the HSE assessment of the pricing and reimbursement application for a drug (details supplied) for the treatment of phenylketonuria (PKU); the expected next steps in the assessment process; the anticipated timelines associated with those steps. [90980/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/612/",
+          "questionType": "written"
         }
       ]
     },

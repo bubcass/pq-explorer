@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Joe-Cooney.D.2024-11-29/image/large",
   "types": {
     "all": {
-      "count": 311,
+      "count": 322,
       "headingOptions": [
         "Agriculture Industry",
         "Agriculture Schemes",
@@ -94,6 +94,7 @@
         "Hospital Admissions",
         "Hospital Appointments Status",
         "Hospital Facilities",
+        "Hospital Overcrowding",
         "Hospital Procedures",
         "Hospital Services",
         "Hospital Staff",
@@ -127,6 +128,7 @@
         "Pupil-Teacher Ratio",
         "Rail Network",
         "Regeneration Projects",
+        "Rental Sector",
         "Revenue Commissioners",
         "Road Network",
         "Road Safety",
@@ -170,7 +172,7 @@
         "topHeading": "Departmental Data",
         "topHeadingCount": 19,
         "topDepartment": "Health",
-        "topDepartmentCount": 67
+        "topDepartmentCount": 73
       },
       "packed": {
         "name": "Parliamentary Questions",
@@ -184,6 +186,10 @@
               },
               {
                 "name": "Ambulance Service",
+                "value": 5
+              },
+              {
+                "name": "Medical Aids and Appliances",
                 "value": 5
               },
               {
@@ -211,7 +217,7 @@
                 "value": 3
               },
               {
-                "name": "Medical Aids and Appliances",
+                "name": "Hospital Staff",
                 "value": 3
               },
               {
@@ -227,10 +233,6 @@
                 "value": 2
               },
               {
-                "name": "Hospital Staff",
-                "value": 2
-              },
-              {
                 "name": "Healthcare Policy",
                 "value": 2
               },
@@ -239,7 +241,15 @@
                 "value": 2
               },
               {
+                "name": "Health Service Executive",
+                "value": 2
+              },
+              {
                 "name": "Departmental Data",
+                "value": 2
+              },
+              {
+                "name": "Hospital Admissions",
                 "value": 2
               },
               {
@@ -287,10 +297,6 @@
                 "value": 1
               },
               {
-                "name": "Health Service Executive",
-                "value": 1
-              },
-              {
                 "name": "Primary Care Services",
                 "value": 1
               },
@@ -311,11 +317,72 @@
                 "value": 1
               },
               {
-                "name": "Hospital Admissions",
+                "name": "Health Services Waiting Lists",
                 "value": 1
               },
               {
-                "name": "Health Services Waiting Lists",
+                "name": "Hospital Overcrowding",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Justice",
+            "children": [
+              {
+                "name": "An Garda Síochána",
+                "value": 14
+              },
+              {
+                "name": "Domestic, Sexual and Gender-based Violence",
+                "value": 3
+              },
+              {
+                "name": "International Protection",
+                "value": 1
+              },
+              {
+                "name": "Ukraine War",
+                "value": 1
+              },
+              {
+                "name": "Tax Code",
+                "value": 1
+              },
+              {
+                "name": "Policing of Events",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Departmental Staff",
+                "value": 1
+              },
+              {
+                "name": "Domestic Violence",
+                "value": 1
+              },
+              {
+                "name": "Family Reunification",
+                "value": 1
+              },
+              {
+                "name": "Citizenship Applications",
+                "value": 1
+              },
+              {
+                "name": "Departmental Schemes",
+                "value": 1
+              },
+              {
+                "name": "Visa Applications",
+                "value": 1
+              },
+              {
+                "name": "Departmental Funding",
                 "value": 1
               }
             ]
@@ -435,72 +502,11 @@
             ]
           },
           {
-            "name": "Justice",
-            "children": [
-              {
-                "name": "An Garda Síochána",
-                "value": 13
-              },
-              {
-                "name": "Domestic, Sexual and Gender-based Violence",
-                "value": 3
-              },
-              {
-                "name": "International Protection",
-                "value": 1
-              },
-              {
-                "name": "Ukraine War",
-                "value": 1
-              },
-              {
-                "name": "Tax Code",
-                "value": 1
-              },
-              {
-                "name": "Policing of Events",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Departmental Staff",
-                "value": 1
-              },
-              {
-                "name": "Domestic Violence",
-                "value": 1
-              },
-              {
-                "name": "Family Reunification",
-                "value": 1
-              },
-              {
-                "name": "Citizenship Applications",
-                "value": 1
-              },
-              {
-                "name": "Departmental Schemes",
-                "value": 1
-              },
-              {
-                "name": "Visa Applications",
-                "value": 1
-              },
-              {
-                "name": "Departmental Funding",
-                "value": 1
-              }
-            ]
-          },
-          {
             "name": "Housing",
             "children": [
               {
                 "name": "Defective Building Materials",
-                "value": 5
+                "value": 6
               },
               {
                 "name": "Departmental Schemes",
@@ -515,6 +521,10 @@
                 "value": 3
               },
               {
+                "name": "Wastewater Treatment",
+                "value": 2
+              },
+              {
                 "name": "Planning Issues",
                 "value": 2
               },
@@ -524,10 +534,6 @@
               },
               {
                 "name": "Weather Events",
-                "value": 1
-              },
-              {
-                "name": "Wastewater Treatment",
                 "value": 1
               },
               {
@@ -606,6 +612,59 @@
             ]
           },
           {
+            "name": "Enterprise",
+            "children": [
+              {
+                "name": "Departmental Data",
+                "value": 4
+              },
+              {
+                "name": "Job Creation",
+                "value": 2
+              },
+              {
+                "name": "Departmental Bodies",
+                "value": 2
+              },
+              {
+                "name": "Rental Sector",
+                "value": 2
+              },
+              {
+                "name": "Tourism Policy",
+                "value": 1
+              },
+              {
+                "name": "Fuel Prices",
+                "value": 1
+              },
+              {
+                "name": "Tourism Promotion",
+                "value": 1
+              },
+              {
+                "name": "Foreign Direct Investment",
+                "value": 1
+              },
+              {
+                "name": "Tourism Industry",
+                "value": 1
+              },
+              {
+                "name": "Enterprise Policy",
+                "value": 1
+              },
+              {
+                "name": "Work Permits",
+                "value": 1
+              },
+              {
+                "name": "Legislative Measures",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Finance",
             "children": [
               {
@@ -662,55 +721,6 @@
               },
               {
                 "name": "Tax Exemptions",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Enterprise",
-            "children": [
-              {
-                "name": "Departmental Data",
-                "value": 4
-              },
-              {
-                "name": "Job Creation",
-                "value": 2
-              },
-              {
-                "name": "Departmental Bodies",
-                "value": 2
-              },
-              {
-                "name": "Tourism Policy",
-                "value": 1
-              },
-              {
-                "name": "Fuel Prices",
-                "value": 1
-              },
-              {
-                "name": "Tourism Promotion",
-                "value": 1
-              },
-              {
-                "name": "Foreign Direct Investment",
-                "value": 1
-              },
-              {
-                "name": "Tourism Industry",
-                "value": 1
-              },
-              {
-                "name": "Enterprise Policy",
-                "value": 1
-              },
-              {
-                "name": "Work Permits",
-                "value": 1
-              },
-              {
-                "name": "Legislative Measures",
                 "value": 1
               }
             ]
@@ -1141,6 +1151,54 @@
                 ]
               },
               {
+                "name": "Medical Aids and Appliances",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "907. Deputy Joe Cooney asked the Minister for Health whether the proposal submitted in October 2025 requesting HIQA to include a health technology assessment (HTA) of continuous glucose monitoring for patients with insulin-dependent diabetes in its workplan includes women diagnosed with gestational diabetes; if not, whether she will ask the HSE to include these groups; and the number of women with gestational diabetes annually, if known. [84445/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/907/"
+                      },
+                      {
+                        "name": "957. Deputy Joe Cooney asked the Minister for Health if she will direct the HSE to record the reason for non-approval as a mandatory structured field in the PCRS online reimbursement application system for continuous glucose monitoring sensors, in order that the number of people with a clinical diagnosis of type 1 diabetes refused due to the fact they did not require insulin from the outset can be reported; and the estimated cost and timeline for this change. [84446/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/957/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "585. Deputy Joe Cooney asked the Minister for Health to provide the basis and on whose recommendation the criterion that patients must have required insulin from the outset to the continuous glucose monitoring reimbursement application system introduced on 1 December 2023; the date of that decision; whether it was approved by the HSE chief clinical officer or senior leadership team; and whether clinical advice, including from the National Clinical Programme for Diabetes, was sought. [90887/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/585/"
+                      },
+                      {
+                        "name": "587. Deputy Joe Cooney asked the Minister for Health to provide the section of the HIQA rapid health technology assessment of continuous glucose monitoring in adults with type 1 diabetes mellitus, published in September 2023, that recommends restricting reimbursement to patients who have required insulin from the outset; and, if it is not contained in that assessment, provide the evidence or rationale on which the criterion is based. [90881/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/587/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "3145. Deputy Joe Cooney asked the Minister for Health her plans to standardise HSE funding for low vision aids across all CHOs to make access to this important support equitable for every resident of the State; and if she will make a statement on the matter. [26106/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3145/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Health Strategies",
                 "children": [
                   {
@@ -1362,32 +1420,38 @@
                 ]
               },
               {
-                "name": "Medical Aids and Appliances",
+                "name": "Hospital Staff",
                 "children": [
                   {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
+                    "name": "Wednesday, 17 June",
+                    "date_iso": "2026-06-17",
                     "children": [
                       {
-                        "name": "907. Deputy Joe Cooney asked the Minister for Health whether the proposal submitted in October 2025 requesting HIQA to include a health technology assessment (HTA) of continuous glucose monitoring for patients with insulin-dependent diabetes in its workplan includes women diagnosed with gestational diabetes; if not, whether she will ask the HSE to include these groups; and the number of women with gestational diabetes annually, if known. [84445/26]",
+                        "name": "196. Deputy Joe Cooney asked the Minister for Health the staffing budget allocation for University Hospital Limerick in each of the years of 2025 and 2026 to date, in tabular form. [46063/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/907/"
-                      },
-                      {
-                        "name": "957. Deputy Joe Cooney asked the Minister for Health if she will direct the HSE to record the reason for non-approval as a mandatory structured field in the PCRS online reimbursement application system for continuous glucose monitoring sensors, in order that the number of people with a clinical diagnosis of type 1 diabetes refused due to the fact they did not require insulin from the outset can be reported; and the estimated cost and timeline for this change. [84446/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/957/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/196/"
                       }
                     ]
                   },
                   {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
                     "children": [
                       {
-                        "name": "3145. Deputy Joe Cooney asked the Minister for Health her plans to standardise HSE funding for low vision aids across all CHOs to make access to this important support equitable for every resident of the State; and if she will make a statement on the matter. [26106/26]",
+                        "name": "1979. Deputy Joe Cooney asked the Minister for Health the number of WTE specialist registrar in ENT surgery based at University Hospital Limerick as of 31 October 2026; if she will provide the same figures as of 31 October 2022, in tabular form. [76518/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/3145/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1979/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "894. Deputy Joe Cooney asked the Minister for Health the number of approved and filled whole-time equivalent psychologist and radiographer posts assigned to, or providing dedicated services to, the Regional Endometriosis Centre at University Hospital Limerick as of 7 December 2026; and the number of vacancies in each grade, in tabular form. [89219/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/894/"
                       }
                     ]
                   }
@@ -1475,33 +1539,6 @@
                 ]
               },
               {
-                "name": "Hospital Staff",
-                "children": [
-                  {
-                    "name": "Wednesday, 17 June",
-                    "date_iso": "2026-06-17",
-                    "children": [
-                      {
-                        "name": "196. Deputy Joe Cooney asked the Minister for Health the staffing budget allocation for University Hospital Limerick in each of the years of 2025 and 2026 to date, in tabular form. [46063/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/196/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "1979. Deputy Joe Cooney asked the Minister for Health the number of WTE specialist registrar in ENT surgery based at University Hospital Limerick as of 31 October 2026; if she will provide the same figures as of 31 October 2022, in tabular form. [76518/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1979/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Healthcare Policy",
                 "children": [
                   {
@@ -1556,6 +1593,33 @@
                 ]
               },
               {
+                "name": "Health Service Executive",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "1101. Deputy Joe Cooney asked the Minister for Health to provide a list of all professional representative organisations that received funding, grants, sponsorship, educational support or service-level funding from the HSE in each of the past five years; the amount provided to each body and the purpose of the funding, in tabular form. [64194/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1101/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "893. Deputy Joe Cooney asked the Minister for Health the estimated full-year cost of recruiting five additional whole-time equivalent principal environmental health officers within the HSE Environmental Health Service; the basic salary, employer PRSI, pension-related employer costs and any other associated employment costs; and the breakdown of these costs. [89218/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/893/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Departmental Data",
                 "children": [
                   {
@@ -1577,6 +1641,33 @@
                         "name": "884. Deputy Joe Cooney asked the Minister for Health the number and location of all palliative care beds in County Clare. [87600/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-08/884/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Hospital Admissions",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 November",
+                    "date_iso": "2026-11-24",
+                    "children": [
+                      {
+                        "name": "733. Deputy Joe Cooney asked the Minister for Health to provide the number of inpatient admissions from emergency departments at each Model 4 hospital by month for the full year 2025 and to date in 2026, broken down by hospital and five-year age bands (0–4, 5–9 and so on, with 85+ separately); and to specify the reporting cut-off date for 2026, in tabular form. [82526/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/733/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "853. Deputy Joe Cooney asked the Minister for Health to provide the number of patients ordinarily resident in County Clare who presented at University Hospital Limerick's emergency department in each of the years from 2021 to 2025 and to date in 2026, by age category; the number subsequently admitted; and the percentage of total presentations and admissions these patients represented. [88842/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/853/"
                       }
                     ]
                   }
@@ -1759,22 +1850,6 @@
                 ]
               },
               {
-                "name": "Health Service Executive",
-                "children": [
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "1101. Deputy Joe Cooney asked the Minister for Health to provide a list of all professional representative organisations that received funding, grants, sponsorship, educational support or service-level funding from the HSE in each of the past five years; the amount provided to each body and the purpose of the funding, in tabular form. [64194/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/1101/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Primary Care Services",
                 "children": [
                   {
@@ -1855,22 +1930,6 @@
                 ]
               },
               {
-                "name": "Hospital Admissions",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 November",
-                    "date_iso": "2026-11-24",
-                    "children": [
-                      {
-                        "name": "733. Deputy Joe Cooney asked the Minister for Health to provide the number of inpatient admissions from emergency departments at each Model 4 hospital by month for the full year 2025 and to date in 2026, broken down by hospital and five-year age bands (0–4, 5–9 and so on, with 85+ separately); and to specify the reporting cut-off date for 2026, in tabular form. [82526/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/733/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "name": "Health Services Waiting Lists",
                 "children": [
                   {
@@ -1881,6 +1940,374 @@
                         "name": "908. Deputy Joe Cooney asked the Minister for Health the number of adults with diabetes attending the adult diabetes clinic at University Hospital Galway who are currently on a waiting list to access insulin pump therapy; the breakdown of those waiting less than twelve months, twelve to twenty-four months and longer than twenty-four months; and if she will make a statement on the matter. [84444/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/908/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Hospital Overcrowding",
+                "children": [
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "851. Deputy Joe Cooney asked the Minister for Health the existing and additional hospital avoidance measures being provided or planned for County Clare to reduce avoidable emergency department presentations at University Hospital Limerick, including medical assessment services, community-based treatment, diagnostics, GP referral pathways and services for older people; and to provide details of the associated investment, staffing and implementation timelines. [88844/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/851/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Justice",
+            "children": [
+              {
+                "name": "An Garda Síochána",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "2166. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of Garda members assigned to each Garda station in County Clare in each of the past five years; and the current sanctioned strength of each station. [55152/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2166/"
+                      },
+                      {
+                        "name": "2167. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of road policing operations carried out in County Clare during each of the past five years; and the number of detections for speeding, drink driving and drug driving. [55153/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2167/"
+                      },
+                      {
+                        "name": "2169. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of Garda recruitment vacancies currently existing in County Clare. [55155/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2169/"
+                      },
+                      {
+                        "name": "2217. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 131 of 17 June 2026, if he has received the relevant information from Garda authorities to answer this PQ. [56295/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2217/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "1267. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 838 of 4 February 2026, if he has received the necessary information from the Garda to answer this parliamentary question. [18663/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1267/"
+                      },
+                      {
+                        "name": "1268. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the percentage of the Garda roads policing motorcycle fleet that are 1250cc. [18664/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1268/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 17 June",
+                    "date_iso": "2026-06-17",
+                    "children": [
+                      {
+                        "name": "130. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the amount spent by An Garda Síochána on purchasing mountain bikes for its fleet in the years of 2025 and to-date in 2026, in tabular form. [46065/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/130/"
+                      },
+                      {
+                        "name": "131. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of new marked and unmarked Garda cars and vans added to the Garda dog unit fleet in each of the years 2024 to 2025 and to-date in 2026; the number of vehicles withdrawn from the fleet during same period, in tabular form. [46066/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/131/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 4 February",
+                    "date_iso": "2026-02-04",
+                    "children": [
+                      {
+                        "name": "838. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of property seizure holding facilities currently available in each Garda division, in tabular form. [8508/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/838/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 14 May",
+                    "date_iso": "2026-05-14",
+                    "children": [
+                      {
+                        "name": "38. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the current strength of An Garda Síochána in the Clare-Tipperary division, by each county, in whole numbers and as a percentage of the national figure; the total number of probationer gardaí allocated to stations in County Clare since January 2025, as a whole number and as a percentage of the total; the plans to increase Garda numbers in the county in line with the programme for Government commitment to recruit at least 5,000 gardaí over the coming five years; and if he will make a statement on the matter. [35404/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/38/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 16 September",
+                    "date_iso": "2026-09-16",
+                    "children": [
+                      {
+                        "name": "966. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the amount spent by An Garda Síochána on purchasing specialist public order equipment to date in 2026. [65784/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/966/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 22 October",
+                    "date_iso": "2026-10-22",
+                    "children": [
+                      {
+                        "name": "359. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the details of each Garda Station in the state that has solar PV panels, batteries and each Garda station that has EV chargers installed to charge electric patrol cars, broken down by county in tabular form; his plans to roll out further solar pv and batteries, and EV charging stations in Garda Stations;. [75018/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/359/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "1320. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 966 on 16 September 2026, if he has received the relevant information from Garda Authorities to answer this PQ. [76512/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1320/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "670. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 966 of 16 September 2026, whether he has received the information requested from An Garda Síochána concerning expenditure on specialist public order equipment; and if he will now provide the information sought. [89216/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/670/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Domestic, Sexual and Gender-based Violence",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "2620. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of additional domestic violence refuge and emergency accommodation spaces that have become fully operational in County Clare since Cuan was established; the number of spaces available when Cuan commenced; the number available currently; the number currently under development; and the expected opening date of any planned facility. [63871/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2620/"
+                      },
+                      {
+                        "name": "2621. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the specific additional services for victims and survivors of domestic, sexual and gender-based violence that have become fully operational in County Clare since the establishment of Cuan. [63870/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2621/"
+                      },
+                      {
+                        "name": "2622. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of incidents of domestic, sexual and gender-based violence that have been reported to the Gardaí in County Clare in each of the years 2023, 2024, 2025 and to date in 2026; and the number of prosecutions that have resulted from these reports. [63869/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2622/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "International Protection",
+                "children": [
+                  {
+                    "name": "Thursday, 19 March",
+                    "date_iso": "2026-03-19",
+                    "children": [
+                      {
+                        "name": "5. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of contracts issued to hotels and-or guest houses to accommodate Ukrainian people, including the total number of beds, by county, at end of both February 2025 and February 2026, in tabular form; and if he will make a statement on the matter. [20884/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/5/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Ukraine War",
+                "children": [
+                  {
+                    "name": "Thursday, 19 March",
+                    "date_iso": "2026-03-19",
+                    "children": [
+                      {
+                        "name": "7. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration for the number of properties in receipt of the ARP, by county, at end of February 2025 and 2026, in tabular form; and if he will make a statement on the matter. [20885/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/7/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tax Code",
+                "children": [
+                  {
+                    "name": "Wednesday, 15 April",
+                    "date_iso": "2026-04-15",
+                    "children": [
+                      {
+                        "name": "285. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration his Departments position on ‘unjust enrichment’; and if he will make a statement on the matter. [27365/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-15/285/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Policing of Events",
+                "children": [
+                  {
+                    "name": "Thursday, 14 May",
+                    "date_iso": "2026-05-14",
+                    "children": [
+                      {
+                        "name": "14. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the Garda resources that have been allocated to County Clare in respect of major events scheduled for 2026, including a tournament (details supplied); whether the staffing required for such events is being drawn from within the existing Clare-Tipperary division complement or from other divisions; the steps being taken to ensure that high-visibility community policing in County Clare is not diminished during periods of major event deployment; and if he will make a statement on the matter. [35405/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/14/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Thursday, 28 May",
+                    "date_iso": "2026-05-28",
+                    "children": [
+                      {
+                        "name": "439. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration for information on the implementation of Grace's Law; the number of arrests made, prosecutions pending and convictions under the new legislation; and if he will make a statement on the matter. [40925/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/439/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Staff",
+                "children": [
+                  {
+                    "name": "Wednesday, 17 June",
+                    "date_iso": "2026-06-17",
+                    "children": [
+                      {
+                        "name": "129. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the staffing levels at the visa office in Beijing and Abu Dhabi; and the number of applications that were received in each of those offices in 2025 and to-date in 2026, in tabular form. [46064/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/129/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Domestic Violence",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "2168. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of domestic violence incidents reported in County Clare during each of the past five years. [55154/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2168/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Family Reunification",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "2491. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration if he will consider reviewing the family reunification rights for healthcare assistants and home care assistants who have completed two years of lawful full-time employment in Ireland in order that they can access family reunification rights similar to those available to critical skills employment permit holders; and if he will make a statement on the matter. [62740/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2491/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Citizenship Applications",
+                "children": [
+                  {
+                    "name": "Thursday, 15 October",
+                    "date_iso": "2026-10-15",
+                    "children": [
+                      {
+                        "name": "620. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration if applications for Irish citizenship by naturalisation that have been lodged before the Irish Nationality and Citizenship (Amendment) Bill 2026 is enacted will be assessed under the rules that applied when they were submitted. [72528/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/620/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Schemes",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "753. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of homeowners in receipt of ARP per county, and by hosting arrangement, for whole properties or sharing a private residence, in 2024, 2025 and to date in 2026, in tabular form. [74178/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/753/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Visa Applications",
+                "children": [
+                  {
+                    "name": "Thursday, 19 November",
+                    "date_iso": "2026-11-19",
+                    "children": [
+                      {
+                        "name": "450. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of WTE staff in the New Delhi visa office; the number of those assigned to long-stay join-family applications; the number of join-family applications awaiting a decision, broken down by sponsor category. [82446/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/450/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Funding",
+                "children": [
+                  {
+                    "name": "Tuesday, 24 November",
+                    "date_iso": "2026-11-24",
+                    "children": [
+                      {
+                        "name": "111. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the funding available through his Department to support community safety initiatives, community CCTV schemes and local voluntary groups working to reduce anti-social behaviour in rural areas. [72552/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/111/"
                       }
                     ]
                   }
@@ -2585,347 +3012,6 @@
             ]
           },
           {
-            "name": "Justice",
-            "children": [
-              {
-                "name": "An Garda Síochána",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "2166. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of Garda members assigned to each Garda station in County Clare in each of the past five years; and the current sanctioned strength of each station. [55152/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2166/"
-                      },
-                      {
-                        "name": "2167. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of road policing operations carried out in County Clare during each of the past five years; and the number of detections for speeding, drink driving and drug driving. [55153/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2167/"
-                      },
-                      {
-                        "name": "2169. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of Garda recruitment vacancies currently existing in County Clare. [55155/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2169/"
-                      },
-                      {
-                        "name": "2217. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 131 of 17 June 2026, if he has received the relevant information from Garda authorities to answer this PQ. [56295/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2217/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "1267. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 838 of 4 February 2026, if he has received the necessary information from the Garda to answer this parliamentary question. [18663/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1267/"
-                      },
-                      {
-                        "name": "1268. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the percentage of the Garda roads policing motorcycle fleet that are 1250cc. [18664/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1268/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 17 June",
-                    "date_iso": "2026-06-17",
-                    "children": [
-                      {
-                        "name": "130. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the amount spent by An Garda Síochána on purchasing mountain bikes for its fleet in the years of 2025 and to-date in 2026, in tabular form. [46065/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/130/"
-                      },
-                      {
-                        "name": "131. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of new marked and unmarked Garda cars and vans added to the Garda dog unit fleet in each of the years 2024 to 2025 and to-date in 2026; the number of vehicles withdrawn from the fleet during same period, in tabular form. [46066/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/131/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 4 February",
-                    "date_iso": "2026-02-04",
-                    "children": [
-                      {
-                        "name": "838. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of property seizure holding facilities currently available in each Garda division, in tabular form. [8508/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/838/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 14 May",
-                    "date_iso": "2026-05-14",
-                    "children": [
-                      {
-                        "name": "38. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the current strength of An Garda Síochána in the Clare-Tipperary division, by each county, in whole numbers and as a percentage of the national figure; the total number of probationer gardaí allocated to stations in County Clare since January 2025, as a whole number and as a percentage of the total; the plans to increase Garda numbers in the county in line with the programme for Government commitment to recruit at least 5,000 gardaí over the coming five years; and if he will make a statement on the matter. [35404/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/38/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 16 September",
-                    "date_iso": "2026-09-16",
-                    "children": [
-                      {
-                        "name": "966. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the amount spent by An Garda Síochána on purchasing specialist public order equipment to date in 2026. [65784/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-16/966/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thursday, 22 October",
-                    "date_iso": "2026-10-22",
-                    "children": [
-                      {
-                        "name": "359. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the details of each Garda Station in the state that has solar PV panels, batteries and each Garda station that has EV chargers installed to charge electric patrol cars, broken down by county in tabular form; his plans to roll out further solar pv and batteries, and EV charging stations in Garda Stations;. [75018/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-22/359/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "1320. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 966 on 16 September 2026, if he has received the relevant information from Garda Authorities to answer this PQ. [76512/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1320/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Domestic, Sexual and Gender-based Violence",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "2620. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of additional domestic violence refuge and emergency accommodation spaces that have become fully operational in County Clare since Cuan was established; the number of spaces available when Cuan commenced; the number available currently; the number currently under development; and the expected opening date of any planned facility. [63871/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2620/"
-                      },
-                      {
-                        "name": "2621. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the specific additional services for victims and survivors of domestic, sexual and gender-based violence that have become fully operational in County Clare since the establishment of Cuan. [63870/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2621/"
-                      },
-                      {
-                        "name": "2622. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of incidents of domestic, sexual and gender-based violence that have been reported to the Gardaí in County Clare in each of the years 2023, 2024, 2025 and to date in 2026; and the number of prosecutions that have resulted from these reports. [63869/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2622/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "International Protection",
-                "children": [
-                  {
-                    "name": "Thursday, 19 March",
-                    "date_iso": "2026-03-19",
-                    "children": [
-                      {
-                        "name": "5. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of contracts issued to hotels and-or guest houses to accommodate Ukrainian people, including the total number of beds, by county, at end of both February 2025 and February 2026, in tabular form; and if he will make a statement on the matter. [20884/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/5/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Ukraine War",
-                "children": [
-                  {
-                    "name": "Thursday, 19 March",
-                    "date_iso": "2026-03-19",
-                    "children": [
-                      {
-                        "name": "7. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration for the number of properties in receipt of the ARP, by county, at end of February 2025 and 2026, in tabular form; and if he will make a statement on the matter. [20885/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-19/7/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tax Code",
-                "children": [
-                  {
-                    "name": "Wednesday, 15 April",
-                    "date_iso": "2026-04-15",
-                    "children": [
-                      {
-                        "name": "285. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration his Departments position on ‘unjust enrichment’; and if he will make a statement on the matter. [27365/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-15/285/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Policing of Events",
-                "children": [
-                  {
-                    "name": "Thursday, 14 May",
-                    "date_iso": "2026-05-14",
-                    "children": [
-                      {
-                        "name": "14. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the Garda resources that have been allocated to County Clare in respect of major events scheduled for 2026, including a tournament (details supplied); whether the staffing required for such events is being drawn from within the existing Clare-Tipperary division complement or from other divisions; the steps being taken to ensure that high-visibility community policing in County Clare is not diminished during periods of major event deployment; and if he will make a statement on the matter. [35405/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-14/14/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Thursday, 28 May",
-                    "date_iso": "2026-05-28",
-                    "children": [
-                      {
-                        "name": "439. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration for information on the implementation of Grace's Law; the number of arrests made, prosecutions pending and convictions under the new legislation; and if he will make a statement on the matter. [40925/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/439/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Staff",
-                "children": [
-                  {
-                    "name": "Wednesday, 17 June",
-                    "date_iso": "2026-06-17",
-                    "children": [
-                      {
-                        "name": "129. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the staffing levels at the visa office in Beijing and Abu Dhabi; and the number of applications that were received in each of those offices in 2025 and to-date in 2026, in tabular form. [46064/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-06-17/129/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Domestic Violence",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "2168. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of domestic violence incidents reported in County Clare during each of the past five years. [55154/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/2168/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Family Reunification",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "2491. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration if he will consider reviewing the family reunification rights for healthcare assistants and home care assistants who have completed two years of lawful full-time employment in Ireland in order that they can access family reunification rights similar to those available to critical skills employment permit holders; and if he will make a statement on the matter. [62740/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/2491/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Citizenship Applications",
-                "children": [
-                  {
-                    "name": "Thursday, 15 October",
-                    "date_iso": "2026-10-15",
-                    "children": [
-                      {
-                        "name": "620. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration if applications for Irish citizenship by naturalisation that have been lodged before the Irish Nationality and Citizenship (Amendment) Bill 2026 is enacted will be assessed under the rules that applied when they were submitted. [72528/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-15/620/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Schemes",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
-                    "children": [
-                      {
-                        "name": "753. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of homeowners in receipt of ARP per county, and by hosting arrangement, for whole properties or sharing a private residence, in 2024, 2025 and to date in 2026, in tabular form. [74178/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/753/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Visa Applications",
-                "children": [
-                  {
-                    "name": "Thursday, 19 November",
-                    "date_iso": "2026-11-19",
-                    "children": [
-                      {
-                        "name": "450. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the number of WTE staff in the New Delhi visa office; the number of those assigned to long-stay join-family applications; the number of join-family applications awaiting a decision, broken down by sponsor category. [82446/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/450/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Funding",
-                "children": [
-                  {
-                    "name": "Tuesday, 24 November",
-                    "date_iso": "2026-11-24",
-                    "children": [
-                      {
-                        "name": "111. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration the funding available through his Department to support community safety initiatives, community CCTV schemes and local voluntary groups working to reduce anti-social behaviour in rural areas. [72552/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/111/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Housing",
             "children": [
               {
@@ -2977,6 +3063,17 @@
                         "name": "156. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage his plans to ensure the Defective Concrete Block Appeals Panel is adequately resourced to ensure it can deal with the expected increase in appeals arising from the recent amendments to the scheme. [81757/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-19/156/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "414. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage when he expects to commence Section 17 of the Remediation of Dwellings Damaged by the Use of Defective Concrete Blocks (Amendment) Act 2025; and when the necessary regulations will be finalised to allow homeowners to apply for a review of their approved remediation option. [90993/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/414/"
                       }
                     ]
                   }
@@ -3095,6 +3192,33 @@
                 ]
               },
               {
+                "name": "Wastewater Treatment",
+                "children": [
+                  {
+                    "name": "Wednesday, 18 February",
+                    "date_iso": "2026-02-18",
+                    "children": [
+                      {
+                        "name": "203. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage when the guidelines for certified modular wastewater treatment systems will be published; and if he will make a statement on the matter. [13278/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-18/203/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "570. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage for an update on the implementation of the Developer-Led Wastewater Services Infrastructure Initiative introduced in March 2026; the number of applications, project proposals received to date; the number of each approved, refused, withdrawn or awaiting determination; the number of projects that have received planning permission, commenced construction or become operational; the number of housing units involved; and if he will provide a county-by-county breakdown of these figures, in tabular form. [89745/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/570/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Planning Issues",
                 "children": [
                   {
@@ -3147,22 +3271,6 @@
                         "name": "88. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage the costs incurred, by each local authority as a result of storm Éowyn; and the amount each local authority has been reimbursed, in tabular form; and if he will make a statement on the matter. [2573/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-01-14/88/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Wastewater Treatment",
-                "children": [
-                  {
-                    "name": "Wednesday, 18 February",
-                    "date_iso": "2026-02-18",
-                    "children": [
-                      {
-                        "name": "203. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage when the guidelines for certified modular wastewater treatment systems will be published; and if he will make a statement on the matter. [13278/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-18/203/"
                       }
                     ]
                   }
@@ -3497,6 +3605,239 @@
             ]
           },
           {
+            "name": "Enterprise",
+            "children": [
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "1003. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of new businesses registered in County Clare in each of the past five years. [56177/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1003/"
+                      },
+                      {
+                        "name": "1005. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of businesses in County Clare exporting goods and services with support from Enterprise Ireland. [56179/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1005/"
+                      },
+                      {
+                        "name": "1007. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of vacant industrial units in County Clare currently owned by State agencies. [56181/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1007/"
+                      },
+                      {
+                        "name": "1008. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if he will provide a breakdown of IDA Ireland visits to Clare, Galway, North Tipperary and Limerick in 2025 and to date in 2026 by county, in tabular form. [56291/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1008/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Job Creation",
+                "children": [
+                  {
+                    "name": "Thursday, 28 May",
+                    "date_iso": "2026-05-28",
+                    "children": [
+                      {
+                        "name": "301. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if there are job creation targets at county and/or municipal district level for agencies under his Department; and if he will make a statement on the matter. [40924/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/301/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "1006. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the measures his Department is taking to create jobs in County Clare; and if he will make a statement on the matter. [56180/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1006/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Bodies",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "630. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of WTE digital accounts executives employed by IDA Ireland as of 12 October 2026, in tabular form. [76514/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/630/"
+                      },
+                      {
+                        "name": "631. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of WTE digital accounts executives employed by Enterprise Ireland as of 12 October 2026, in tabular form. [76513/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/631/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Rental Sector",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "115. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if a homeowner who lets their principal private residence on a once-off basis through a disclosed accommodation agent, rather than an online booking platform, is required to register under the Short-Term Letting and Tourism Act 2026. [90031/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/115/"
+                      },
+                      {
+                        "name": "132. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if the registration requirements under the Short-Term Letting and Tourism Act 2026 apply to homeowners who let their principal private residence on a once-off basis during major international sporting event. [90086/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/132/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tourism Policy",
+                "children": [
+                  {
+                    "name": "Thursday, 19 February",
+                    "date_iso": "2026-02-19",
+                    "children": [
+                      {
+                        "name": "56. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment his plans to encourage much-needed private investment into the serviced tourism accommodation sector; and if he will make a statement on the matter. [12773/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-19/56/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Fuel Prices",
+                "children": [
+                  {
+                    "name": "Wednesday, 15 April",
+                    "date_iso": "2026-04-15",
+                    "children": [
+                      {
+                        "name": "222. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the plans his Department has to address public concerns in relation to the lack of pricing transparency on fuel station forecourts; and if he will make a statement on the matter. [27358/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-15/222/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tourism Promotion",
+                "children": [
+                  {
+                    "name": "Thursday, 28 May",
+                    "date_iso": "2026-05-28",
+                    "children": [
+                      {
+                        "name": "302. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment to consider implementing a dedicated tourism marketing support package for those towns and villages transitioning from housing BOTBs back to tourism; and if he will make a statement on the matter. [40927/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/302/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Foreign Direct Investment",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "1002. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of IDA-supported jobs in County Clare in each of the past five years. [56176/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1002/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tourism Industry",
+                "children": [
+                  {
+                    "name": "Tuesday, 28 July",
+                    "date_iso": "2026-07-28",
+                    "children": [
+                      {
+                        "name": "1004. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the total value of tourism capital funding allocated to attractions in County Clare during each of the past ten years. [56178/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1004/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Enterprise Policy",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "1050. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the supports provided by his Department and its agencies to assist Shannon-based companies in accessing new international markets; and if he will make a statement on the matter. [61982/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1050/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Work Permits",
+                "children": [
+                  {
+                    "name": "Tuesday, 22 September",
+                    "date_iso": "2026-09-22",
+                    "children": [
+                      {
+                        "name": "43. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if the proposed flexibility on the 50:50 rule for the health and social care sector will include all homecare providers, disability services, and nursing homes equally; if he has engaged with the Department of Children, Disability and Equality on how this reform will impact on the existing recruitment and retention pressures in Section 39-funded organisations. [66541/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/43/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Legislative Measures",
+                "children": [
+                  {
+                    "name": "Tuesday, 22 September",
+                    "date_iso": "2026-09-22",
+                    "children": [
+                      {
+                        "name": "69. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the current status of the Bill to amend the 50:50 rule under the Employment Permits Act 2024 for the health and social care sector; when he expects this general scheme to go to Government; and the expected timeline for enactment. [66539/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/69/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Finance",
             "children": [
               {
@@ -3745,218 +4086,6 @@
                         "name": "52. Deputy Joe Cooney asked the Tánaiste and Minister for Finance if he will consider introducing a temporary Capital Gains Tax exemption for owners of vacant and derelict properties. [82683/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-12-03/52/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Enterprise",
-            "children": [
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "1003. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of new businesses registered in County Clare in each of the past five years. [56177/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1003/"
-                      },
-                      {
-                        "name": "1005. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of businesses in County Clare exporting goods and services with support from Enterprise Ireland. [56179/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1005/"
-                      },
-                      {
-                        "name": "1007. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of vacant industrial units in County Clare currently owned by State agencies. [56181/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1007/"
-                      },
-                      {
-                        "name": "1008. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if he will provide a breakdown of IDA Ireland visits to Clare, Galway, North Tipperary and Limerick in 2025 and to date in 2026 by county, in tabular form. [56291/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1008/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Job Creation",
-                "children": [
-                  {
-                    "name": "Thursday, 28 May",
-                    "date_iso": "2026-05-28",
-                    "children": [
-                      {
-                        "name": "301. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if there are job creation targets at county and/or municipal district level for agencies under his Department; and if he will make a statement on the matter. [40924/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/301/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "1006. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the measures his Department is taking to create jobs in County Clare; and if he will make a statement on the matter. [56180/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1006/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Bodies",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "630. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of WTE digital accounts executives employed by IDA Ireland as of 12 October 2026, in tabular form. [76514/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/630/"
-                      },
-                      {
-                        "name": "631. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of WTE digital accounts executives employed by Enterprise Ireland as of 12 October 2026, in tabular form. [76513/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/631/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tourism Policy",
-                "children": [
-                  {
-                    "name": "Thursday, 19 February",
-                    "date_iso": "2026-02-19",
-                    "children": [
-                      {
-                        "name": "56. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment his plans to encourage much-needed private investment into the serviced tourism accommodation sector; and if he will make a statement on the matter. [12773/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-19/56/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Fuel Prices",
-                "children": [
-                  {
-                    "name": "Wednesday, 15 April",
-                    "date_iso": "2026-04-15",
-                    "children": [
-                      {
-                        "name": "222. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the plans his Department has to address public concerns in relation to the lack of pricing transparency on fuel station forecourts; and if he will make a statement on the matter. [27358/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-15/222/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tourism Promotion",
-                "children": [
-                  {
-                    "name": "Thursday, 28 May",
-                    "date_iso": "2026-05-28",
-                    "children": [
-                      {
-                        "name": "302. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment to consider implementing a dedicated tourism marketing support package for those towns and villages transitioning from housing BOTBs back to tourism; and if he will make a statement on the matter. [40927/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-05-28/302/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Foreign Direct Investment",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "1002. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the number of IDA-supported jobs in County Clare in each of the past five years. [56176/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1002/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Tourism Industry",
-                "children": [
-                  {
-                    "name": "Tuesday, 28 July",
-                    "date_iso": "2026-07-28",
-                    "children": [
-                      {
-                        "name": "1004. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the total value of tourism capital funding allocated to attractions in County Clare during each of the past ten years. [56178/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-07-28/1004/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Enterprise Policy",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "1050. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the supports provided by his Department and its agencies to assist Shannon-based companies in accessing new international markets; and if he will make a statement on the matter. [61982/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1050/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Work Permits",
-                "children": [
-                  {
-                    "name": "Tuesday, 22 September",
-                    "date_iso": "2026-09-22",
-                    "children": [
-                      {
-                        "name": "43. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if the proposed flexibility on the 50:50 rule for the health and social care sector will include all homecare providers, disability services, and nursing homes equally; if he has engaged with the Department of Children, Disability and Equality on how this reform will impact on the existing recruitment and retention pressures in Section 39-funded organisations. [66541/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/43/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Legislative Measures",
-                "children": [
-                  {
-                    "name": "Tuesday, 22 September",
-                    "date_iso": "2026-09-22",
-                    "children": [
-                      {
-                        "name": "69. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment the current status of the Bill to amend the 50:50 rule under the Employment Permits Act 2024 for the health and social care sector; when he expects this general scheme to go to Government; and the expected timeline for enactment. [66539/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-22/69/"
                       }
                     ]
                   }
@@ -7990,6 +8119,105 @@
           "heading": "Energy Policy",
           "question": "55. Deputy Joe Cooney asked the Minister for Climate, Energy and the Environment the work that has been undertaken to quantify the number of oil-heated homes, particularly in rural Ireland, where the cost or technical requirements of retrofitting make a transition to heat pumps impractical under existing grant schemes. [89471/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/55/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 570,
+          "department": "Housing",
+          "heading": "Wastewater Treatment",
+          "question": "570. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage for an update on the implementation of the Developer-Led Wastewater Services Infrastructure Initiative introduced in March 2026; the number of applications, project proposals received to date; the number of each approved, refused, withdrawn or awaiting determination; the number of projects that have received planning permission, commenced construction or become operational; the number of housing units involved; and if he will provide a county-by-county breakdown of these figures, in tabular form. [89745/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/570/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 670,
+          "department": "Justice",
+          "heading": "An Garda Síochána",
+          "question": "670. Deputy Joe Cooney asked the Minister for Justice, Home Affairs and Migration further to Parliamentary Question No. 966 of 16 September 2026, whether he has received the information requested from An Garda Síochána concerning expenditure on specialist public order equipment; and if he will now provide the information sought. [89216/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/670/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 851,
+          "department": "Health",
+          "heading": "Hospital Overcrowding",
+          "question": "851. Deputy Joe Cooney asked the Minister for Health the existing and additional hospital avoidance measures being provided or planned for County Clare to reduce avoidable emergency department presentations at University Hospital Limerick, including medical assessment services, community-based treatment, diagnostics, GP referral pathways and services for older people; and to provide details of the associated investment, staffing and implementation timelines. [88844/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/851/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 853,
+          "department": "Health",
+          "heading": "Hospital Admissions",
+          "question": "853. Deputy Joe Cooney asked the Minister for Health to provide the number of patients ordinarily resident in County Clare who presented at University Hospital Limerick's emergency department in each of the years from 2021 to 2025 and to date in 2026, by age category; the number subsequently admitted; and the percentage of total presentations and admissions these patients represented. [88842/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/853/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 893,
+          "department": "Health",
+          "heading": "Health Service Executive",
+          "question": "893. Deputy Joe Cooney asked the Minister for Health the estimated full-year cost of recruiting five additional whole-time equivalent principal environmental health officers within the HSE Environmental Health Service; the basic salary, employer PRSI, pension-related employer costs and any other associated employment costs; and the breakdown of these costs. [89218/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/893/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 894,
+          "department": "Health",
+          "heading": "Hospital Staff",
+          "question": "894. Deputy Joe Cooney asked the Minister for Health the number of approved and filled whole-time equivalent psychologist and radiographer posts assigned to, or providing dedicated services to, the Regional Endometriosis Centre at University Hospital Limerick as of 7 December 2026; and the number of vacancies in each grade, in tabular form. [89219/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/894/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 115,
+          "department": "Enterprise",
+          "heading": "Rental Sector",
+          "question": "115. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if a homeowner who lets their principal private residence on a once-off basis through a disclosed accommodation agent, rather than an online booking platform, is required to register under the Short-Term Letting and Tourism Act 2026. [90031/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/115/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 132,
+          "department": "Enterprise",
+          "heading": "Rental Sector",
+          "question": "132. Deputy Joe Cooney asked the Minister for Enterprise, Tourism and Employment if the registration requirements under the Short-Term Letting and Tourism Act 2026 apply to homeowners who let their principal private residence on a once-off basis during major international sporting event. [90086/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/132/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 414,
+          "department": "Housing",
+          "heading": "Defective Building Materials",
+          "question": "414. Deputy Joe Cooney asked the Minister for Housing, Local Government and Heritage when he expects to commence Section 17 of the Remediation of Dwellings Damaged by the Use of Defective Concrete Blocks (Amendment) Act 2025; and when the necessary regulations will be finalised to allow homeowners to apply for a review of their approved remediation option. [90993/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/414/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 585,
+          "department": "Health",
+          "heading": "Medical Aids and Appliances",
+          "question": "585. Deputy Joe Cooney asked the Minister for Health to provide the basis and on whose recommendation the criterion that patients must have required insulin from the outset to the continuous glucose monitoring reimbursement application system introduced on 1 December 2023; the date of that decision; whether it was approved by the HSE chief clinical officer or senior leadership team; and whether clinical advice, including from the National Clinical Programme for Diabetes, was sought. [90887/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/585/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 587,
+          "department": "Health",
+          "heading": "Medical Aids and Appliances",
+          "question": "587. Deputy Joe Cooney asked the Minister for Health to provide the section of the HIQA rapid health technology assessment of continuous glucose monitoring in adults with type 1 diabetes mellitus, published in September 2023, that recommends restricting reimbursement to patients who have required insulin from the outset; and, if it is not contained in that assessment, provide the evidence or rationale on which the criterion is based. [90881/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/587/",
           "questionType": "written"
         }
       ]

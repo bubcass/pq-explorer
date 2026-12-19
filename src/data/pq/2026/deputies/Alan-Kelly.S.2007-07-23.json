@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Alan-Kelly.S.2007-07-23/image/large",
   "types": {
     "all": {
-      "count": 250,
+      "count": 273,
       "headingOptions": [
         "An Garda Síochána",
         "Animal Culls",
@@ -26,6 +26,7 @@
         "Cybersecurity Policy",
         "Defective Building Materials",
         "Defence Forces",
+        "Departmental Bodies",
         "Departmental Communications",
         "Departmental Data",
         "Departmental Expenditure",
@@ -39,6 +40,7 @@
         "Departmental Strategies",
         "Disability Issues",
         "Disability Services",
+        "Disease Management",
         "Drug and Alcohol Testing",
         "Dublin Airport Authority",
         "Employment Data",
@@ -78,11 +80,16 @@
         "Road Network",
         "Road Safety",
         "School Accommodation",
+        "School Funding",
         "Schools Building Projects",
+        "Schools Refurbishment",
+        "Semi-State Bodies",
         "Social Welfare Benefits",
         "Social Welfare Payments",
         "Social Welfare Rates",
         "Sports Funding",
+        "Sports Organisations",
+        "State Bodies",
         "State Pensions",
         "Student Accommodation",
         "Tax Yield",
@@ -172,16 +179,16 @@
             "name": "Health",
             "children": [
               {
+                "name": "Medicinal Products",
+                "value": 12
+              },
+              {
                 "name": "Health Services Staff",
                 "value": 11
               },
               {
                 "name": "Hospital Staff",
                 "value": 7
-              },
-              {
-                "name": "Medicinal Products",
-                "value": 3
               },
               {
                 "name": "Hospital Waiting Lists",
@@ -246,6 +253,10 @@
               {
                 "name": "Departmental Programmes",
                 "value": 1
+              },
+              {
+                "name": "Disease Management",
+                "value": 1
               }
             ]
           },
@@ -254,7 +265,7 @@
             "children": [
               {
                 "name": "Schools Building Projects",
-                "value": 5
+                "value": 7
               },
               {
                 "name": "Ministerial Communications",
@@ -290,6 +301,18 @@
               },
               {
                 "name": "Protected Disclosures",
+                "value": 1
+              },
+              {
+                "name": "Schools Refurbishment",
+                "value": 1
+              },
+              {
+                "name": "School Funding",
+                "value": 1
+              },
+              {
+                "name": "Departmental Bodies",
                 "value": 1
               }
             ]
@@ -377,6 +400,10 @@
               {
                 "name": "Protected Disclosures",
                 "value": 1
+              },
+              {
+                "name": "State Bodies",
+                "value": 1
               }
             ]
           },
@@ -418,6 +445,10 @@
               {
                 "name": "Passport Services",
                 "value": 1
+              },
+              {
+                "name": "Semi-State Bodies",
+                "value": 1
               }
             ]
           },
@@ -425,12 +456,12 @@
             "name": "Culture",
             "children": [
               {
-                "name": "Sports Funding",
+                "name": "Departmental Expenditure",
                 "value": 2
               },
               {
-                "name": "Departmental Expenditure",
-                "value": 1
+                "name": "Sports Funding",
+                "value": 2
               },
               {
                 "name": "Pension Provisions",
@@ -451,26 +482,9 @@
               {
                 "name": "Protected Disclosures",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Finance",
-            "children": [
-              {
-                "name": "Tax Yield",
-                "value": 4
               },
               {
-                "name": "Departmental Expenditure",
-                "value": 1
-              },
-              {
-                "name": "Departmental Meetings",
-                "value": 1
-              },
-              {
-                "name": "Protected Disclosures",
+                "name": "Sports Organisations",
                 "value": 1
               }
             ]
@@ -505,6 +519,31 @@
               {
                 "name": "Protected Disclosures",
                 "value": 1
+              },
+              {
+                "name": "Departmental Bodies",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "children": [
+              {
+                "name": "Tax Yield",
+                "value": 4
+              },
+              {
+                "name": "Departmental Expenditure",
+                "value": 1
+              },
+              {
+                "name": "Departmental Meetings",
+                "value": 1
+              },
+              {
+                "name": "Protected Disclosures",
+                "value": 1
               }
             ]
           },
@@ -525,6 +564,64 @@
               },
               {
                 "name": "Protected Disclosures",
+                "value": 1
+              },
+              {
+                "name": "Departmental Bodies",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "children": [
+              {
+                "name": "Departmental Expenditure",
+                "value": 1
+              },
+              {
+                "name": "Industrial Development",
+                "value": 1
+              },
+              {
+                "name": "Trade Missions",
+                "value": 1
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Protected Disclosures",
+                "value": 1
+              },
+              {
+                "name": "Departmental Bodies",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Housing",
+            "children": [
+              {
+                "name": "Departmental Expenditure",
+                "value": 2
+              },
+              {
+                "name": "Departmental Data",
+                "value": 1
+              },
+              {
+                "name": "Defective Building Materials",
+                "value": 1
+              },
+              {
+                "name": "Protected Disclosures",
+                "value": 1
+              },
+              {
+                "name": "Local Authorities",
                 "value": 1
               }
             ]
@@ -600,56 +697,6 @@
               },
               {
                 "name": "Protected Disclosures",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Enterprise",
-            "children": [
-              {
-                "name": "Departmental Expenditure",
-                "value": 1
-              },
-              {
-                "name": "Industrial Development",
-                "value": 1
-              },
-              {
-                "name": "Trade Missions",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Protected Disclosures",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Housing",
-            "children": [
-              {
-                "name": "Departmental Expenditure",
-                "value": 1
-              },
-              {
-                "name": "Departmental Data",
-                "value": 1
-              },
-              {
-                "name": "Defective Building Materials",
-                "value": 1
-              },
-              {
-                "name": "Protected Disclosures",
-                "value": 1
-              },
-              {
-                "name": "Local Authorities",
                 "value": 1
               }
             ]
@@ -1440,6 +1487,89 @@
             "name": "Health",
             "children": [
               {
+                "name": "Medicinal Products",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 December",
+                    "date_iso": "2026-12-16",
+                    "children": [
+                      {
+                        "name": "416. Deputy Alan Kelly asked the Minister for Health if the HSE has commenced a health technology assessment of sephience (sepiapterin); the timeframe within which such an assessment is expected to conclude; and if she will make a statement on the matter. [90106/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/416/"
+                      },
+                      {
+                        "name": "417. Deputy Alan Kelly asked the Minister for Health if managed access, conditional reimbursement or any other early-access mechanisms are being considered by the HSE in respect of sephience (sepiapterin) pending completion of the full reimbursement process; and if she will make a statement on the matter. [90104/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/417/"
+                      },
+                      {
+                        "name": "418. Deputy Alan Kelly asked the Minister for Health the way in which the assessment of sephience (sepiapterin) aligns with the objectives of Ireland's National Rare Disease Strategy 2025-2030 in respect of improving access to innovative therapies for persons living with rare diseases; and if she will make a statement on the matter. [90102/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/418/"
+                      },
+                      {
+                        "name": "419. Deputy Alan Kelly asked the Minister for Health the estimated number of adults and children living with phenylketonuria in Ireland who may be eligible for treatment with sephience (sepiapterin) should it receive reimbursement approval; and if she will make a statement on the matter. [90098/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/419/"
+                      },
+                      {
+                        "name": "421. Deputy Alan Kelly asked the Minister for Health her assessment of the potential clinical benefits of sephience (sepiapterin) for eligible patients living with phenylketonuria; the extent to which these benefits will be considered during the reimbursement process; and if she will make a statement on the matter. [90111/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/421/"
+                      },
+                      {
+                        "name": "422. Deputy Alan Kelly asked the Minister for Health if the reimbursement application submitted by a company (details supplied) for sephience (sepiapterin) was received by the HSE on 27 November 2026; the actions taken on foot of the application to date; and if she will make a statement on the matter. [90110/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/422/"
+                      },
+                      {
+                        "name": "424. Deputy Alan Kelly asked the Minister for Health the expected timeline for the completion of the HSE assessment of the reimbursement application for a medication (details supplied) for patients living with phenylketonuria; when a reimbursement decision is expected; and if she will make a statement on the matter. [90097/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/424/"
+                      },
+                      {
+                        "name": "425. Deputy Alan Kelly asked the Minister for Health the measures being taken to ensure that persons living with rare diseases, including phenylketonuria, are not disadvantaged in the medicines reimbursement process as a result of small patient populations and limited clinical evidence bases; and if she will make a statement on the matter. [90109/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/425/"
+                      },
+                      {
+                        "name": "429. Deputy Alan Kelly asked the Minister for Health the current status of the pricing and reimbursement application for a medication (details supplied) for the treatment of phenylketonuria (PKU); the stage the application is currently at within the HSE assessment process; and if she will make a statement on the matter. [90093/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/429/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 5 March",
+                    "date_iso": "2026-03-05",
+                    "children": [
+                      {
+                        "name": "538. Deputy Alan Kelly asked the Minister for Health if she will intervene to ensure that the HSE prioritises a conclusion to the Skyclarys reimbursement negotiations, given that it is the only available treatment for this progressive disease, which currently can be classed as having an ‘unmet need’ as outlined in the National Rare Disease Strategy 2025 – 2030; and if she will make a statement on the matter. [17958/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-05/538/"
+                      },
+                      {
+                        "name": "539. Deputy Alan Kelly asked the Minister for Health her views on whether the current delay regarding the Skyclarys reimbursement negotiations aligns with the \"equitable access\" promised in the newly launched National Rare Disease Strategy 2025-2030; and if she will make a statement on the matter. [17959/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-05/539/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wednesday, 18 March",
+                    "date_iso": "2026-03-18",
+                    "children": [
+                      {
+                        "name": "1886. Deputy Alan Kelly asked the Minister for Health if she will commit to make the treatment omaveloxolone available for suffers of Friedreich’s ataxia; and if she will make a statement on the matter. [19427/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1886/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Health Services Staff",
                 "children": [
                   {
@@ -1612,38 +1742,6 @@
                         "name": "3538. Deputy Alan Kelly asked the Minister for Health the number of WTE consultant endocrinologists posts filled at Cork University Hospital as of 14 August 2026, in tabular form. [61678/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/3538/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Medicinal Products",
-                "children": [
-                  {
-                    "name": "Thursday, 5 March",
-                    "date_iso": "2026-03-05",
-                    "children": [
-                      {
-                        "name": "538. Deputy Alan Kelly asked the Minister for Health if she will intervene to ensure that the HSE prioritises a conclusion to the Skyclarys reimbursement negotiations, given that it is the only available treatment for this progressive disease, which currently can be classed as having an ‘unmet need’ as outlined in the National Rare Disease Strategy 2025 – 2030; and if she will make a statement on the matter. [17958/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-05/538/"
-                      },
-                      {
-                        "name": "539. Deputy Alan Kelly asked the Minister for Health her views on whether the current delay regarding the Skyclarys reimbursement negotiations aligns with the \"equitable access\" promised in the newly launched National Rare Disease Strategy 2025-2030; and if she will make a statement on the matter. [17959/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-05/539/"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Wednesday, 18 March",
-                    "date_iso": "2026-03-18",
-                    "children": [
-                      {
-                        "name": "1886. Deputy Alan Kelly asked the Minister for Health if she will commit to make the treatment omaveloxolone available for suffers of Friedreich’s ataxia; and if she will make a statement on the matter. [19427/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-18/1886/"
                       }
                     ]
                   }
@@ -1959,6 +2057,22 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Disease Management",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 December",
+                    "date_iso": "2026-12-16",
+                    "children": [
+                      {
+                        "name": "414. Deputy Alan Kelly asked the Minister for Health the engagement that has taken place between the HSE, patient organisations, families affected by phenylketonuria and relevant clinical specialists regarding the assessment of sephience (sepiapterin); and if she will make a statement on the matter. [90101/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/414/"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2002,6 +2116,28 @@
                         "name": "151. Deputy Alan Kelly asked the Minister for Education and Youth the timeframe for the construction of the new secondary school in Roscrea (details supplied). [8210/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-12/151/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "469. Deputy Alan Kelly asked the Minister for Education and Youth the current status of the new build for a school (details supplied); and when the new build will commence for this school; and if she will make a statement on the matter. [89939/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/469/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "351. Deputy Alan Kelly asked the Minister for Education and Youth the status of the provision of a new school (details supplied). [91205/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/351/"
                       }
                     ]
                   }
@@ -2181,6 +2317,54 @@
                         "name": "520. Deputy Alan Kelly asked the Minister for Education and Youth when her Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74434/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/520/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Schools Refurbishment",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "350. Deputy Alan Kelly asked the Minister for Education and Youth if she will grant funding for the refurbishment of classrooms that has been requested by a school (details supplied). [91208/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/350/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "School Funding",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "358. Deputy Alan Kelly asked the Minister for Education and Youth if she will grant funding for additional classrooms in a school (details supplied). [91212/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/358/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "364. Deputy Alan Kelly asked the Minister for Education and Youth if any State body, semi-State body or other public body under the aegis of her Department provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91244/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/364/"
                       }
                     ]
                   }
@@ -2607,6 +2791,22 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "State Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "228. Deputy Alan Kelly asked the Minister for Transport if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91234/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/228/"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2756,12 +2956,55 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Semi-State Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "173. Deputy Alan Kelly asked the Minister for Foreign Affairs and Trade if any State body, semi-State body or other public body under the aegis of her Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91238/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/173/"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
           {
             "name": "Culture",
             "children": [
+              {
+                "name": "Departmental Expenditure",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "580. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5532/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/580/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "398. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91245/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/398/"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "name": "Sports Funding",
                 "children": [
@@ -2778,22 +3021,6 @@
                         "name": "625. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport the breakdown of all sports capital funding given to rowing clubs across the country, by club, in each of the years since 2016, in tabular form. [8228/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/625/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Expenditure",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "580. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5532/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/580/"
                       }
                     ]
                   }
@@ -2878,86 +3105,18 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "name": "Finance",
-            "children": [
-              {
-                "name": "Tax Yield",
-                "children": [
-                  {
-                    "name": "Wednesday, 25 March",
-                    "date_iso": "2026-03-25",
-                    "children": [
-                      {
-                        "name": "52. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the total revenue generated by the domicile levy for each year since its introduction to date; the number of individuals who paid the levy in each of those years; the total amount of Irish income tax paid by non-resident Irish-domiciled individuals for each year from 2008 to date in 2026, in tabular form; and if he will make a statement on the matter. [23018/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/52/"
-                      },
-                      {
-                        "name": "53. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the number of individuals who were liable for and paid the domicile levy in the years 2020 to 2025 inclusive who also held a designated directorship or a position in senior office as defined under the Ethics in Public Office Acts during the same period or any other appointment to the board of a body under the aegis of a Government Department or who were nominated or supported by the Government for a renumerated or voluntary position within or outside of the State, in tabular form; and if he will make a statement on the matter. [23021/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/53/"
-                      },
-                      {
-                        "name": "54. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the number of late or non-payments of the domicile levy by individuals liable for it in each of the years 2020 to 2025, in tabular form. [23022/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/54/"
-                      },
-                      {
-                        "name": "55. Deputy Alan Kelly asked the Tánaiste and Minister for Finance to provide a list of countries outside of Ireland where those who were liable for the domicile levy listed as their addresses in 2025. [23023/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/55/"
-                      }
-                    ]
-                  }
-                ]
               },
               {
-                "name": "Departmental Expenditure",
+                "name": "Sports Organisations",
                 "children": [
                   {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
                     "children": [
                       {
-                        "name": "378. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5536/26]",
+                        "name": "390. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport the dates of meetings his Department had with Sport Ireland regarding safeguarding in sport since 1 January 2025. [91196/26]",
                         "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/378/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Meetings",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "1015. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the dates and attendees of all meeting he or his Department have had with an association (details supplied) since he took office. [27289/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1015/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Protected Disclosures",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
-                    "children": [
-                      {
-                        "name": "402. Deputy Alan Kelly asked the Tánaiste and Minister for Finance when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74431/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/402/"
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/390/"
                       }
                     ]
                   }
@@ -3079,6 +3238,106 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Departmental Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "456. Deputy Alan Kelly asked the Minister for Social Protection if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91247/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/456/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Finance",
+            "children": [
+              {
+                "name": "Tax Yield",
+                "children": [
+                  {
+                    "name": "Wednesday, 25 March",
+                    "date_iso": "2026-03-25",
+                    "children": [
+                      {
+                        "name": "52. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the total revenue generated by the domicile levy for each year since its introduction to date; the number of individuals who paid the levy in each of those years; the total amount of Irish income tax paid by non-resident Irish-domiciled individuals for each year from 2008 to date in 2026, in tabular form; and if he will make a statement on the matter. [23018/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/52/"
+                      },
+                      {
+                        "name": "53. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the number of individuals who were liable for and paid the domicile levy in the years 2020 to 2025 inclusive who also held a designated directorship or a position in senior office as defined under the Ethics in Public Office Acts during the same period or any other appointment to the board of a body under the aegis of a Government Department or who were nominated or supported by the Government for a renumerated or voluntary position within or outside of the State, in tabular form; and if he will make a statement on the matter. [23021/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/53/"
+                      },
+                      {
+                        "name": "54. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the number of late or non-payments of the domicile levy by individuals liable for it in each of the years 2020 to 2025, in tabular form. [23022/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/54/"
+                      },
+                      {
+                        "name": "55. Deputy Alan Kelly asked the Tánaiste and Minister for Finance to provide a list of countries outside of Ireland where those who were liable for the domicile levy listed as their addresses in 2025. [23023/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-25/55/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Expenditure",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "378. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5536/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/378/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Meetings",
+                "children": [
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "1015. Deputy Alan Kelly asked the Tánaiste and Minister for Finance the dates and attendees of all meeting he or his Department have had with an association (details supplied) since he took office. [27289/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1015/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Protected Disclosures",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "402. Deputy Alan Kelly asked the Tánaiste and Minister for Finance when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74431/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/402/"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3166,6 +3425,219 @@
                         "name": "427. Deputy Alan Kelly asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74432/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/427/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "291. Deputy Alan Kelly asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91242/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/291/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "children": [
+              {
+                "name": "Departmental Expenditure",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "423. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5535/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/423/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Industrial Development",
+                "children": [
+                  {
+                    "name": "Wednesday, 4 February",
+                    "date_iso": "2026-02-04",
+                    "children": [
+                      {
+                        "name": "455. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment to name all IDA Ireland client companies with operations in Tipperary. [8303/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/455/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Trade Missions",
+                "children": [
+                  {
+                    "name": "Monday, 7 September",
+                    "date_iso": "2026-09-07",
+                    "children": [
+                      {
+                        "name": "1030. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the number of companies from Tipperary that participated in Enterprise Ireland supported trade missions in each of the years 2024, 2025 and to date in 2026; the countries visited; and the sectors represented, in tabular form. [61680/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1030/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 6 October",
+                    "date_iso": "2026-10-06",
+                    "children": [
+                      {
+                        "name": "174. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the number of WTE staff vacancies, by job title and location at Tourism Ireland; and the estimated timeframe for filling each of those vacancies, in tabular form. [69814/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/174/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Protected Disclosures",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "452. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74433/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/452/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Bodies",
+                "children": [
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "315. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91243/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/315/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Housing",
+            "children": [
+              {
+                "name": "Departmental Expenditure",
+                "children": [
+                  {
+                    "name": "Tuesday, 27 January",
+                    "date_iso": "2026-01-27",
+                    "children": [
+                      {
+                        "name": "611. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5540/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/611/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thursday, 17 December",
+                    "date_iso": "2026-12-17",
+                    "children": [
+                      {
+                        "name": "422. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91246/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/422/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Departmental Data",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 March",
+                    "date_iso": "2026-03-03",
+                    "children": [
+                      {
+                        "name": "589. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage the number of WTE qualified entomologists employed by his Department as of 24 February 2026, in tabular form. [16507/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/589/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Defective Building Materials",
+                "children": [
+                  {
+                    "name": "Tuesday, 14 April",
+                    "date_iso": "2026-04-14",
+                    "children": [
+                      {
+                        "name": "1747. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if there are plans to have Tipperary homeowners with pyrite damage to be included in the pyrite remediation scheme; and if he will make a statement on the matter. [25711/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1747/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Protected Disclosures",
+                "children": [
+                  {
+                    "name": "Tuesday, 20 October",
+                    "date_iso": "2026-10-20",
+                    "children": [
+                      {
+                        "name": "604. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74436/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/604/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Local Authorities",
+                "children": [
+                  {
+                    "name": "Thursday, 12 November",
+                    "date_iso": "2026-11-12",
+                    "children": [
+                      {
+                        "name": "282. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if he will consider increasing central funding for Tipperary County Council for 2027. [80385/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/282/"
                       }
                     ]
                   }
@@ -3443,176 +3915,6 @@
                         "name": "253. Deputy Alan Kelly asked the Minister for Defence when her Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74429/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/253/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Enterprise",
-            "children": [
-              {
-                "name": "Departmental Expenditure",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "423. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5535/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/423/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Industrial Development",
-                "children": [
-                  {
-                    "name": "Wednesday, 4 February",
-                    "date_iso": "2026-02-04",
-                    "children": [
-                      {
-                        "name": "455. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment to name all IDA Ireland client companies with operations in Tipperary. [8303/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-02-04/455/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Trade Missions",
-                "children": [
-                  {
-                    "name": "Monday, 7 September",
-                    "date_iso": "2026-09-07",
-                    "children": [
-                      {
-                        "name": "1030. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the number of companies from Tipperary that participated in Enterprise Ireland supported trade missions in each of the years 2024, 2025 and to date in 2026; the countries visited; and the sectors represented, in tabular form. [61680/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-09-07/1030/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 6 October",
-                    "date_iso": "2026-10-06",
-                    "children": [
-                      {
-                        "name": "174. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment the number of WTE staff vacancies, by job title and location at Tourism Ireland; and the estimated timeframe for filling each of those vacancies, in tabular form. [69814/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-06/174/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Protected Disclosures",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
-                    "children": [
-                      {
-                        "name": "452. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74433/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/452/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Housing",
-            "children": [
-              {
-                "name": "Departmental Expenditure",
-                "children": [
-                  {
-                    "name": "Tuesday, 27 January",
-                    "date_iso": "2026-01-27",
-                    "children": [
-                      {
-                        "name": "611. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage the amount his Department has spent on legal fees for each of the years 2020-2025, in tabular form. [5540/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-01-27/611/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Departmental Data",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 March",
-                    "date_iso": "2026-03-03",
-                    "children": [
-                      {
-                        "name": "589. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage the number of WTE qualified entomologists employed by his Department as of 24 February 2026, in tabular form. [16507/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-03-03/589/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Defective Building Materials",
-                "children": [
-                  {
-                    "name": "Tuesday, 14 April",
-                    "date_iso": "2026-04-14",
-                    "children": [
-                      {
-                        "name": "1747. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if there are plans to have Tipperary homeowners with pyrite damage to be included in the pyrite remediation scheme; and if he will make a statement on the matter. [25711/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-04-14/1747/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Protected Disclosures",
-                "children": [
-                  {
-                    "name": "Tuesday, 20 October",
-                    "date_iso": "2026-10-20",
-                    "children": [
-                      {
-                        "name": "604. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage when his Department last reviewed its policies, operations and handling of protected disclosures under all relevant protected disclosures legislation. [74436/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-10-20/604/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Local Authorities",
-                "children": [
-                  {
-                    "name": "Thursday, 12 November",
-                    "date_iso": "2026-11-12",
-                    "children": [
-                      {
-                        "name": "282. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if he will consider increasing central funding for Tipperary County Council for 2027. [80385/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-12/282/"
                       }
                     ]
                   }
@@ -6063,6 +6365,213 @@
           "question": "73. Deputy Alan Kelly asked the Minister for Justice, Home Affairs and Migration the improvements and safeguards he has made in relation to how his Department handles protected disclosures it receives. [83577/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/73/",
           "questionType": "oral"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 469,
+          "department": "Education",
+          "heading": "Schools Building Projects",
+          "question": "469. Deputy Alan Kelly asked the Minister for Education and Youth the current status of the new build for a school (details supplied); and when the new build will commence for this school; and if she will make a statement on the matter. [89939/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/469/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 414,
+          "department": "Health",
+          "heading": "Disease Management",
+          "question": "414. Deputy Alan Kelly asked the Minister for Health the engagement that has taken place between the HSE, patient organisations, families affected by phenylketonuria and relevant clinical specialists regarding the assessment of sephience (sepiapterin); and if she will make a statement on the matter. [90101/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/414/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 416,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "416. Deputy Alan Kelly asked the Minister for Health if the HSE has commenced a health technology assessment of sephience (sepiapterin); the timeframe within which such an assessment is expected to conclude; and if she will make a statement on the matter. [90106/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/416/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 417,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "417. Deputy Alan Kelly asked the Minister for Health if managed access, conditional reimbursement or any other early-access mechanisms are being considered by the HSE in respect of sephience (sepiapterin) pending completion of the full reimbursement process; and if she will make a statement on the matter. [90104/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/417/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 418,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "418. Deputy Alan Kelly asked the Minister for Health the way in which the assessment of sephience (sepiapterin) aligns with the objectives of Ireland's National Rare Disease Strategy 2025-2030 in respect of improving access to innovative therapies for persons living with rare diseases; and if she will make a statement on the matter. [90102/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/418/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 419,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "419. Deputy Alan Kelly asked the Minister for Health the estimated number of adults and children living with phenylketonuria in Ireland who may be eligible for treatment with sephience (sepiapterin) should it receive reimbursement approval; and if she will make a statement on the matter. [90098/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/419/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 421,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "421. Deputy Alan Kelly asked the Minister for Health her assessment of the potential clinical benefits of sephience (sepiapterin) for eligible patients living with phenylketonuria; the extent to which these benefits will be considered during the reimbursement process; and if she will make a statement on the matter. [90111/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/421/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 422,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "422. Deputy Alan Kelly asked the Minister for Health if the reimbursement application submitted by a company (details supplied) for sephience (sepiapterin) was received by the HSE on 27 November 2026; the actions taken on foot of the application to date; and if she will make a statement on the matter. [90110/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/422/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 424,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "424. Deputy Alan Kelly asked the Minister for Health the expected timeline for the completion of the HSE assessment of the reimbursement application for a medication (details supplied) for patients living with phenylketonuria; when a reimbursement decision is expected; and if she will make a statement on the matter. [90097/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/424/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 425,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "425. Deputy Alan Kelly asked the Minister for Health the measures being taken to ensure that persons living with rare diseases, including phenylketonuria, are not disadvantaged in the medicines reimbursement process as a result of small patient populations and limited clinical evidence bases; and if she will make a statement on the matter. [90109/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/425/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 429,
+          "department": "Health",
+          "heading": "Medicinal Products",
+          "question": "429. Deputy Alan Kelly asked the Minister for Health the current status of the pricing and reimbursement application for a medication (details supplied) for the treatment of phenylketonuria (PKU); the stage the application is currently at within the HSE assessment process; and if she will make a statement on the matter. [90093/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/429/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 173,
+          "department": "Foreign",
+          "heading": "Semi-State Bodies",
+          "question": "173. Deputy Alan Kelly asked the Minister for Foreign Affairs and Trade if any State body, semi-State body or other public body under the aegis of her Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91238/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/173/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 228,
+          "department": "Transport",
+          "heading": "State Bodies",
+          "question": "228. Deputy Alan Kelly asked the Minister for Transport if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91234/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/228/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 291,
+          "department": "Public Expenditure",
+          "heading": "Departmental Bodies",
+          "question": "291. Deputy Alan Kelly asked the Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91242/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/291/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 315,
+          "department": "Enterprise",
+          "heading": "Departmental Bodies",
+          "question": "315. Deputy Alan Kelly asked the Minister for Enterprise, Tourism and Employment if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91243/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/315/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 350,
+          "department": "Education",
+          "heading": "Schools Refurbishment",
+          "question": "350. Deputy Alan Kelly asked the Minister for Education and Youth if she will grant funding for the refurbishment of classrooms that has been requested by a school (details supplied). [91208/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/350/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 351,
+          "department": "Education",
+          "heading": "Schools Building Projects",
+          "question": "351. Deputy Alan Kelly asked the Minister for Education and Youth the status of the provision of a new school (details supplied). [91205/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/351/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 358,
+          "department": "Education",
+          "heading": "School Funding",
+          "question": "358. Deputy Alan Kelly asked the Minister for Education and Youth if she will grant funding for additional classrooms in a school (details supplied). [91212/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/358/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 364,
+          "department": "Education",
+          "heading": "Departmental Bodies",
+          "question": "364. Deputy Alan Kelly asked the Minister for Education and Youth if any State body, semi-State body or other public body under the aegis of her Department provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91244/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/364/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 390,
+          "department": "Culture",
+          "heading": "Sports Organisations",
+          "question": "390. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport the dates of meetings his Department had with Sport Ireland regarding safeguarding in sport since 1 January 2025. [91196/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/390/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 398,
+          "department": "Culture",
+          "heading": "Departmental Expenditure",
+          "question": "398. Deputy Alan Kelly asked the Minister for Culture, Communications and Sport if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91245/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/398/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 422,
+          "department": "Housing",
+          "heading": "Departmental Expenditure",
+          "question": "422. Deputy Alan Kelly asked the Minister for Housing, Local Government and Heritage if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91246/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/422/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-17",
+          "questionNumber": 456,
+          "department": "Social",
+          "heading": "Departmental Bodies",
+          "question": "456. Deputy Alan Kelly asked the Minister for Social Protection if any State body, semi-State body or other public body under the aegis of his Department, provided, paid for or reimbursed any taxable benefit, allowance or personal expense for its chief executive or any person performing the equivalent role (details supplied), in each of the years from 2022 to date, in tabular form. [91247/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-17/456/",
+          "questionType": "written"
         }
       ]
     },

@@ -9,7 +9,7 @@
   "imageUrl": "https://data.oireachtas.ie/ie/oireachtas/member/id/Daniel-Ennis.D.2026-05-25/image/large",
   "types": {
     "all": {
-      "count": 85,
+      "count": 89,
       "headingOptions": [
         "An Garda Síochána",
         "Artists' Remuneration",
@@ -19,6 +19,7 @@
         "Children in Care",
         "Defence Forces",
         "Departmental Communications",
+        "Departmental Correspondence",
         "Departmental Data",
         "Departmental Expenditure",
         "Departmental Funding",
@@ -46,6 +47,8 @@
         "Regeneration Projects",
         "Road Safety",
         "Schools Refurbishment",
+        "Social Welfare Appeals",
+        "Social Welfare Benefits",
         "Social Welfare Code",
         "Special Educational Needs",
         "Sport and Recreational Development",
@@ -185,6 +188,10 @@
               {
                 "name": "Health Services",
                 "value": 1
+              },
+              {
+                "name": "Departmental Correspondence",
+                "value": 1
               }
             ]
           },
@@ -192,15 +199,15 @@
             "name": "Housing",
             "children": [
               {
+                "name": "Local Authorities",
+                "value": 2
+              },
+              {
                 "name": "Departmental Data",
                 "value": 1
               },
               {
                 "name": "Homeless Persons Supports",
-                "value": 1
-              },
-              {
-                "name": "Local Authorities",
                 "value": 1
               },
               {
@@ -269,6 +276,23 @@
             ]
           },
           {
+            "name": "Social",
+            "children": [
+              {
+                "name": "Social Welfare Code",
+                "value": 1
+              },
+              {
+                "name": "Social Welfare Appeals",
+                "value": 1
+              },
+              {
+                "name": "Social Welfare Benefits",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Agriculture",
             "children": [
               {
@@ -291,15 +315,6 @@
             "children": [
               {
                 "name": "Defence Forces",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Social",
-            "children": [
-              {
-                "name": "Social Welfare Code",
                 "value": 1
               }
             ]
@@ -1016,12 +1031,55 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Departmental Correspondence",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 December",
+                    "date_iso": "2026-12-16",
+                    "children": [
+                      {
+                        "name": "613. Deputy Daniel Ennis asked the Minister for Health the options available to an individual following matters raised in correspondence (details supplied); and if she will make a statement on the matter. [90132/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/613/"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
           {
             "name": "Housing",
             "children": [
+              {
+                "name": "Local Authorities",
+                "children": [
+                  {
+                    "name": "Tuesday, 3 November",
+                    "date_iso": "2026-11-03",
+                    "children": [
+                      {
+                        "name": "1063. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage the capital funding available to local authorities to install, upgrade and maintain gates and access control systems in local authority flat complexes; whether such works are eligible under existing refurbishment or estate regeneration programmes; the amount drawn down by Dublin City Council for such works in each of the years 2024 to 2026; and if he will consider a dedicated funding stream to improve security for local authority tenants affected by anti-social behaviour. [76188/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1063/"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Tuesday, 15 December",
+                    "date_iso": "2026-12-15",
+                    "children": [
+                      {
+                        "name": "555. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage to outline the funding options that are available specifically to local authorities in which significant repairs and regeneration are required across a large portion of the housing stock, but cannot cover the cost of the works due to the extensive nature of the works required; and if he will make a statement on the matter. [89251/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/555/"
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "name": "Departmental Data",
                 "children": [
@@ -1049,22 +1107,6 @@
                         "name": "97. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage the position regarding the development of the child and family homelessness action plan. [74695/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-10-21/97/"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Local Authorities",
-                "children": [
-                  {
-                    "name": "Tuesday, 3 November",
-                    "date_iso": "2026-11-03",
-                    "children": [
-                      {
-                        "name": "1063. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage the capital funding available to local authorities to install, upgrade and maintain gates and access control systems in local authority flat complexes; whether such works are eligible under existing refurbishment or estate regeneration programmes; the amount drawn down by Dublin City Council for such works in each of the years 2024 to 2026; and if he will consider a dedicated funding stream to improve security for local authority tenants affected by anti-social behaviour. [76188/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-11-03/1063/"
                       }
                     ]
                   }
@@ -1290,6 +1332,59 @@
             ]
           },
           {
+            "name": "Social",
+            "children": [
+              {
+                "name": "Social Welfare Code",
+                "children": [
+                  {
+                    "name": "Tuesday, 1 December",
+                    "date_iso": "2026-12-01",
+                    "children": [
+                      {
+                        "name": "665. Deputy Daniel Ennis asked the Minister for Social Protection if persons in receipt of the cost of disability payment will no longer be eligible past the age of 66 years of age. [85657/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/665/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Social Welfare Appeals",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 December",
+                    "date_iso": "2026-12-16",
+                    "children": [
+                      {
+                        "name": "289. Deputy Daniel Ennis asked the Minister for Social Protection to advise on matters raised in correspondence (details supplied); and if he will make a statement on the matter. [90184/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/289/"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Social Welfare Benefits",
+                "children": [
+                  {
+                    "name": "Wednesday, 16 December",
+                    "date_iso": "2026-12-16",
+                    "children": [
+                      {
+                        "name": "312. Deputy Daniel Ennis asked the Minister for Social Protection to clarify if a person qualifies for the Christmas bonus (details supplied); and if he will make a statement on the matter. [90633/26]",
+                        "value": 1,
+                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/312/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Agriculture",
             "children": [
               {
@@ -1345,27 +1440,6 @@
                         "name": "205. Deputy Daniel Ennis asked the Minister for Defence the nature of refurbishment works carried out at McKee Barracks in each of the years of 2025 and to date in 2026; and if each capital works project is still ongoing or completed, in tabular form. [82539/26]",
                         "value": 1,
                         "url": "https://www.oireachtas.ie/en/debates/question/2026-11-24/205/"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Social",
-            "children": [
-              {
-                "name": "Social Welfare Code",
-                "children": [
-                  {
-                    "name": "Tuesday, 1 December",
-                    "date_iso": "2026-12-01",
-                    "children": [
-                      {
-                        "name": "665. Deputy Daniel Ennis asked the Minister for Social Protection if persons in receipt of the cost of disability payment will no longer be eligible past the age of 66 years of age. [85657/26]",
-                        "value": 1,
-                        "url": "https://www.oireachtas.ie/en/debates/question/2026-12-01/665/"
                       }
                     ]
                   }
@@ -2139,6 +2213,42 @@
           "heading": "Departmental Funding",
           "question": "162. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage to consider providing capital funding for the upgrade and maintenance of social housing stock that is older than 30 years old; and if he will make a statement on the matter. [86303/26]",
           "url": "https://www.oireachtas.ie/en/debates/question/2026-12-02/162/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-15",
+          "questionNumber": 555,
+          "department": "Housing",
+          "heading": "Local Authorities",
+          "question": "555. Deputy Daniel Ennis asked the Minister for Housing, Local Government and Heritage to outline the funding options that are available specifically to local authorities in which significant repairs and regeneration are required across a large portion of the housing stock, but cannot cover the cost of the works due to the extensive nature of the works required; and if he will make a statement on the matter. [89251/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-15/555/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 289,
+          "department": "Social",
+          "heading": "Social Welfare Appeals",
+          "question": "289. Deputy Daniel Ennis asked the Minister for Social Protection to advise on matters raised in correspondence (details supplied); and if he will make a statement on the matter. [90184/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/289/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 312,
+          "department": "Social",
+          "heading": "Social Welfare Benefits",
+          "question": "312. Deputy Daniel Ennis asked the Minister for Social Protection to clarify if a person qualifies for the Christmas bonus (details supplied); and if he will make a statement on the matter. [90633/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/312/",
+          "questionType": "written"
+        },
+        {
+          "date_iso": "2026-12-16",
+          "questionNumber": 613,
+          "department": "Health",
+          "heading": "Departmental Correspondence",
+          "question": "613. Deputy Daniel Ennis asked the Minister for Health the options available to an individual following matters raised in correspondence (details supplied); and if she will make a statement on the matter. [90132/26]",
+          "url": "https://www.oireachtas.ie/en/debates/question/2026-12-16/613/",
           "questionType": "written"
         }
       ]
